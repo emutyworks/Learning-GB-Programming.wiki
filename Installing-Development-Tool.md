@@ -22,3 +22,8 @@ make install
 ## Installing BGB
 BGB is a GameBoy emulator/debugger which runs on Windows and Wine. 
 * [Homepage](https://bgb.bircd.org/)
+
+## Installing VS Code 
+* [Homepage](https://code.visualstudio.com/)
+* [RGBDS Z80](https://marketplace.visualstudio.com/items?itemName=donaldhays.rgbds-z80)  
+This extension provides support for the RGBDS flavor of the Game Boy's Z80 variant assembly language in Visual Studio Code.
