@@ -7,7 +7,7 @@ apt-get install make cmake pkg-config bison libpng-dev
 
 ## Installing RGBDS
 RGBDS (Rednex Game Boy Development System) is a free assembler/linker package for the Game Boy and Game Boy Color. 
-* [RGBDS](https://github.com/gbdev/rgbds)  
+* [GitHub](https://github.com/gbdev/rgbds)  
 * [Building RGBDS from source](https://rgbds.gbdev.io/install/source)  
 https://rgbds.gbdev.io/docs/v0.4.2/  
 https://github.com/gbdev/rgbds/releases/v0.4.2
@@ -18,3 +18,7 @@ cd rgbds
 make
 make install
 ```
+
+## Installing BGB
+BGB is a GameBoy emulator/debugger which runs on Windows and Wine. 
+* [Homepage](https://bgb.bircd.org/)
