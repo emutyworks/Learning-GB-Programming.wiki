@@ -1,4 +1,4 @@
 [[Home]]  
 [[Installing Development Tool]]  
-[[Hello World!]]  
+[[Hello World]]  
 [[Reference]]  
