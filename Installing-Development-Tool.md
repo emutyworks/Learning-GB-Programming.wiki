@@ -1,9 +1,5 @@
 ## Installing WSL2 and Ubuntu
 * [Windows Subsystem for Linux Installation Guide for Windows 10](https://docs.microsoft.com/en-us/windows/wsl/install-win10)  
-```
-apt-get update
-apt-get install make cmake pkg-config bison libpng-dev 
-```
 
 ## Installing RGBDS
 RGBDS (Rednex Game Boy Development System) is a free assembler/linker package for the Game Boy and Game Boy Color. 
@@ -12,6 +8,9 @@ RGBDS (Rednex Game Boy Development System) is a free assembler/linker package fo
 https://rgbds.gbdev.io/docs/v0.4.2/  
 https://github.com/gbdev/rgbds/releases/v0.4.2
 ```
+apt-get update
+apt-get install make pkg-config bison libpng-dev 
+
 wget https://github.com/gbdev/rgbds/releases/download/v0.4.2/rgbds-0.4.2.tar.gz
 tar -xvf rgbds-0.4.2.tar.gz
 cd rgbds
