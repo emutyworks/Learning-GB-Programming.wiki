@@ -10,4 +10,5 @@
 * [Instruction Set](https://gbdev.io/pandocs/#instruction-set)
 * [hardware.inc](https://github.com/gbdev/hardware.inc)  
 Standard include file containing Game Boy hardware definitions for use in RGBDS projects.
-* [gbdev: Resources: asm](https://gbdev.io/list.html#asm)
+* [gbdev: Software Development: Assemblers](https://gbdev.io/list.html#assemblers)
+* [gbdev: Programming: asm](https://gbdev.io/list.html#asm)
