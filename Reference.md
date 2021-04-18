@@ -1,5 +1,6 @@
 ## Community
 * [gbdev](https://gbdev.io/)
+* [gbdev: Resources](https://gbdev.io/list.html)
 
 ## Documents
 * [GB/GBC Development resources](https://github.com/gbdev/awesome-gbdev)
