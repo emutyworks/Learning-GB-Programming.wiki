@@ -9,10 +9,10 @@ https://rgbds.gbdev.io/docs/v0.5.0/
 https://github.com/gbdev/rgbds/releases/v0.5.0  
 ```
 apt-get update
-apt-get install make pkg-config bison libpng-dev 
+apt-get install pkg-config bison libpng-dev build-essential 
 
 wget https://github.com/gbdev/rgbds/releases/download/v0.5.0/rgbds-0.5.0.tar.gz
-tar -xvf rgbds-0.4.2.tar.gz
+tar -xvf rgbds-0.5.0.tar.gz
 cd rgbds
 make
 make install
