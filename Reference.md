@@ -12,3 +12,5 @@
 * [gbdev: Programming: asm](https://gbdev.io/list.html#asm)
 * [hardware.inc](https://github.com/gbdev/hardware.inc)  
 Standard include file containing Game Boy hardware definitions for use in RGBDS projects.
+* [gb-starter-kit](https://github.com/ISSOtm/gb-starter-kit)  
+A customizable and ready-to-compile bundle for Game Boy RGBDS projects. Contains your bread and butter, guaranteed 100% kitchen sink-free.
