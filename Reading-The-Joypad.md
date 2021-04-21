@@ -12,4 +12,5 @@ rgbasm -o main.o main.asm
 rgblink -o readin_joypad.gb main.o
 rgbfix -v -p 0 readin_joypad.gb
 ```
-* Result
+* Result  
+[![Learning Game Boy programming: Reading The Joypad](https://img.youtube.com/vi/RwlQish3zBY/0.jpg)](https://www.youtube.com/watch?v=RwlQish3zBY)
