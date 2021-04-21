@@ -1,7 +1,6 @@
 ## Reference
 * [The Game Boy, a hardware autopsy - Part 2: memory mapping (From 6:19)](https://www.youtube.com/watch?v=ecTQVa42sJc&t=378s)
 * [The Cycle-Accurate Game Boy Docs (p25: 7. Joypad)](https://github.com/AntonioND/giibiiadvance/blob/master/docs/TCAGBD.pdf)
-* [RGBDS home page](https://rgbds.gbdev.io/)
 
 ## Programming
 * Download this file.  
