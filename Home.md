@@ -9,6 +9,7 @@ Standard include file containing Game Boy hardware definitions for use in RGBDS 
 
 1. [[Installing Development Tool]]
 2. [[Hello World]]
+3. [[Reading The Joypad]]
 
 ## Reference
 * [gbdev](https://gbdev.io/) Game Boy Development community.
