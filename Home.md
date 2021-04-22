@@ -13,7 +13,10 @@ Standard include file containing Game Boy hardware definitions for use in RGBDS 
 
 ## Reference
 * [gbdev](https://gbdev.io/) Game Boy Development community.
-* [GB ASM Programming Tutorial](https://eldred.fr/gb-asm-tutorial/)
 * [The Cycle-Accurate Game Boy Docs](https://github.com/AntonioND/giibiiadvance/blob/master/docs/TCAGBD.pdf)  
 A precise documentation by AntonioND to make a cycle-accurate Game Boy emulator.
+
+### Assembly 
+* [GB ASM Programming Tutorial](https://eldred.fr/gb-asm-tutorial/)
 * [CPU (LR35902) instruction set](http://www.cochoy.fr/gb-doc/gameboy-opcodes.html)
+* [Pan Docs: Instruction Set](https://gbdev.io/pandocs/#instruction-set)
