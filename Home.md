@@ -21,5 +21,6 @@ A precise documentation by AntonioND to make a cycle-accurate Game Boy emulator.
 
 ### Assembly 
 * [GB ASM Programming Tutorial](https://eldred.fr/gb-asm-tutorial/)
-* [CPU (LR35902) instruction set](http://www.cochoy.fr/gb-doc/gameboy-opcodes.html)
+* [GB ASM Programming Tutorial: Instruction cheat sheet](https://eldred.fr/gb-asm-tutorial/instructions.html)
 * [Pan Docs: Instruction Set](https://gbdev.io/pandocs/#instruction-set)
+* [CPU (LR35902) instruction set](http://www.cochoy.fr/gb-doc/gameboy-opcodes.html)
