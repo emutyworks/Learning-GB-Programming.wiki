@@ -1,0 +1,18 @@
+## Reference
+* [The Ultimate Game Boy Talk (33c3) (From 33:56)](https://www.youtube.com/watch?v=HyzD8pNlpwI&t=2036s) 
+* [Pan Docs: Video Display](https://gbdev.io/pandocs/#video-display)
+* [OAM DMA tutorial](https://gbdev.gg8.se/wiki/articles/OAM_DMA_tutorial)
+
+## Tools
+* [Gameboy Tile Designer (GBTD)](http://www.devrs.com/gb/hmgd/gbtd.html)
+
+## Programming
+* Download this file.  
+[hardware.inc](https://raw.githubusercontent.com/gbdev/hardware.inc/master/hardware.inc) ([GitHub](https://github.com/gbdev/hardware.inc/blob/master/hardware.inc))  
+[source (2 files)](https://github.com/emutyworks/Learning-GB-Programming/tree/main/move_sprite)  
+```
+rgbasm -o main.o main.asm
+rgblink -o move_sprite.gb main.o
+rgbfix -v -p 0 move_sprite.gb
+```
+* Result  
