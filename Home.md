@@ -3,13 +3,13 @@ Learning Game Boy programming step by step.
 * [[Documents to check first]]
 
 ## Programming
-* Programming Base File  
-[hardware.inc](https://github.com/gbdev/hardware.inc)  
-Standard include file containing Game Boy hardware definitions for use in RGBDS projects.
-
 1. [[Installing Development Tool]]
 2. [[Hello World]]
 3. [[Reading The Joypad]]
+
+* Programming Base File  
+[hardware.inc](https://github.com/gbdev/hardware.inc)  
+Standard include file containing Game Boy hardware definitions for use in RGBDS projects.
 
 ***
 
