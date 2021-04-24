@@ -6,6 +6,7 @@ Learning Game Boy programming step by step.
 1. [[Installing Development Tool]]
 2. [[Hello World]]
 3. [[Reading The Joypad]]
+4. [[Move Sprite]]
 
 * Programming Base File  
 [hardware.inc](https://github.com/gbdev/hardware.inc)  
