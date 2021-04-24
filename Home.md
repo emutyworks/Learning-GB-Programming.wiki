@@ -11,6 +11,8 @@ Standard include file containing Game Boy hardware definitions for use in RGBDS 
 2. [[Hello World]]
 3. [[Reading The Joypad]]
 
+***
+
 ## Reference
 * [gbdev](https://gbdev.io/)  
 Game Boy Development community.
@@ -25,3 +27,6 @@ A precise documentation by AntonioND to make a cycle-accurate Game Boy emulator.
 * [RGBDS opcodes reference](https://rednex.github.io/rgbds/gbz80.7.html)  
 * [Pan Docs: Instruction Set](https://gbdev.io/pandocs/#instruction-set)
 * [CPU (LR35902) instruction set](http://www.cochoy.fr/gb-doc/gameboy-opcodes.html)
+
+### Tools
+* [Gameboy Tile Designer (GBTD)](http://www.devrs.com/gb/hmgd/gbtd.html)
