@@ -16,3 +16,4 @@ rgblink -o move_sprite.gb main.o
 rgbfix -v -p 0 move_sprite.gb
 ```
 * Result  
+[![Learning GB Programming: Move Sprite](https://img.youtube.com/vi/fF2DH7ny2QY/0.jpg)](https://www.youtube.com/watch?v=fF2DH7ny2QY)
