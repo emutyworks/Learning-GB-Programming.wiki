@@ -9,7 +9,8 @@
 ## Programming
 * Download this file.  
 [hardware.inc](https://raw.githubusercontent.com/gbdev/hardware.inc/master/hardware.inc) ([GitHub](https://github.com/gbdev/hardware.inc/blob/master/hardware.inc))  
-[source (2 files)](https://github.com/emutyworks/Learning-GB-Programming/tree/main/move_sprite)  
+[main.asm](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/move_sprite/main.asm) ([GitHub](https://github.com/emutyworks/Learning-GB-Programming/blob/main/move_sprite/main.asm))  
+[sprite.bin](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/move_sprite/sprite.bin) ([GitHub](https://github.com/emutyworks/Learning-GB-Programming/blob/main/move_sprite/sprite.bin))  
 ```
 rgbasm -o main.o main.asm
 rgblink -o move_sprite.gb main.o
