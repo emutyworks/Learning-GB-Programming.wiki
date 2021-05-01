@@ -15,4 +15,4 @@ rgblink -o scroll1.gb main.o
 rgbfix -v -p 0 scroll1.gb
 ```
 * Result  
-[![Learning Game Boy programming: Reading The Joypad](https://img.youtube.com/vi/MsKPfue_qmI/0.jpg)](https://www.youtube.com/watch?v=MsKPfue_qmI)
+[![Learning Game Boy programming: Editing Scrolling1](https://img.youtube.com/vi/MsKPfue_qmI/0.jpg)](https://www.youtube.com/watch?v=MsKPfue_qmI)
