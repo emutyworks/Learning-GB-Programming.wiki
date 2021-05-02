@@ -7,3 +7,4 @@ Programming
  3. [[Reading The Joypad]]
  4. [[Move Sprite]]
  5. [[Scrolling1]]
+ 6. [[Scrolling2]]
