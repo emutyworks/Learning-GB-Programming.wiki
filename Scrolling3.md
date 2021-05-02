@@ -6,17 +6,17 @@
 [Gameboy Tile Designer (GBTD)](http://www.devrs.com/gb/hmgd/gbtd.html)  
 [Gameboy Map Builder (GBMB)](http://www.devrs.com/gb/hmgd/gbmb.html)  
 * Create and save tile data in GBTD.  
-<img src="https://raw.githubusercontent.com/emutyworks/emutyworks.github.io/master/Learning-GB-Programming/scrolling3-GBTD.png" width="">
+<img src="https://raw.githubusercontent.com/emutyworks/emutyworks.github.io/master/Learning-GB-Programming/scrolling3-GBTD.png">
 
 * Loading tile data in GBMB.  
-<img src="https://raw.githubusercontent.com/emutyworks/emutyworks.github.io/master/Learning-GB-Programming/scrolling3-GBMB-1.png" width="">
+<img src="https://raw.githubusercontent.com/emutyworks/emutyworks.github.io/master/Learning-GB-Programming/scrolling3-GBMB-1.png">
 
 * Creating map data.  
-<img src="https://raw.githubusercontent.com/emutyworks/emutyworks.github.io/master/Learning-GB-Programming/scrolling3-GBMB-2.png" width="">
+<img src="https://raw.githubusercontent.com/emutyworks/emutyworks.github.io/master/Learning-GB-Programming/scrolling3-GBMB-2.png">
 
 * Exporting map data.  
-<img src="https://raw.githubusercontent.com/emutyworks/emutyworks.github.io/master/Learning-GB-Programming/scrolling3-GBMB-3.png" width="">
-<img src="https://raw.githubusercontent.com/emutyworks/emutyworks.github.io/master/Learning-GB-Programming/scrolling3-GBMB-4.png" width="">
+<img src="https://raw.githubusercontent.com/emutyworks/emutyworks.github.io/master/Learning-GB-Programming/scrolling3-GBMB-3.png">
+<img src="https://raw.githubusercontent.com/emutyworks/emutyworks.github.io/master/Learning-GB-Programming/scrolling3-GBMB-4.png">
 
 ## Programming
 * Download this file.  
