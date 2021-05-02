@@ -24,7 +24,7 @@
 https://github.com/emutyworks/Learning-GB-Programming/tree/main/scrolling3  
 [main.asm](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/scrolling3/main.asm)  
 [tiles.bin](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/scrolling3/tiles.bin)  
-[map.bin](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/scrolling3/tiles.bin)  
+[map.bin](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/scrolling3/map.bin)  
 ```
 rgbasm -o main.o main.asm
 rgblink -o scroll3.gb main.o
