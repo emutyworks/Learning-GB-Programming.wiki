@@ -31,4 +31,4 @@ rgblink -o scroll3.gb main.o
 rgbfix -v -p 0 scroll3.gb
 ```
 * Result  
-[![Learning Game Boy programming: Scrolling3](https://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=)
+[![Learning Game Boy programming: Scrolling3](https://img.youtube.com/vi/QDDlF-TBJ5U/0.jpg)](https://www.youtube.com/watch?v=QDDlF-TBJ5U)
