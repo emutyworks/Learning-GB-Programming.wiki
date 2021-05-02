@@ -1,7 +1,7 @@
 * Read this and run it.  
 [GB ASM Programming Tutorial: Hello World!](https://eldred.fr/gb-asm-tutorial/hello-world.html)
 * Screen capture of result.  
-<a href="https://raw.githubusercontent.com/emutyworks/emutyworks.github.io/master/wiki/Learning-GB-Programming/HelloWorld.png"><img src="https://raw.githubusercontent.com/emutyworks/emutyworks.github.io/master/wiki/Learning-GB-Programming/HelloWorld.png" width="700"></a>
+<a href="https://raw.githubusercontent.com/emutyworks/emutyworks.github.io/master/Learning-GB-Programming/HelloWorld.png"><img src="https://raw.githubusercontent.com/emutyworks/emutyworks.github.io/master/Learning-GB-Programming/HelloWorld.png" width="700"></a>
 
 ## Shell Script
 Save as filename "a.sh".  
