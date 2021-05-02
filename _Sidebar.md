@@ -8,3 +8,4 @@ Programming
  4. [[Move Sprite]]
  5. [[Scrolling1]]
  6. [[Scrolling2]]
+ 7. [[Scrolling3]]
