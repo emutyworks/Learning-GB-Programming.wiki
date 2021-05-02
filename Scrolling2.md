@@ -4,6 +4,7 @@
 
 ## Tools
 * [Emulicious](https://emulicious.net/)  
+Provides accurate emulation and includes powerful tools such as a profiler and source-level debugging for ASM and C via a VS Code debug adapter.
 
 ## Programming
 * Download this file.  
