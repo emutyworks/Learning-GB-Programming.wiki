@@ -37,3 +37,5 @@ RGBDS is a free assembler/linker package for the Game Boy and Game Boy Color.
 Provides accurate emulation and includes powerful tools such as a profiler and source-level debugging for ASM and C via a VS Code debug adapter.
 * [Gameboy Tile Designer (GBTD)](http://www.devrs.com/gb/hmgd/gbtd.html)  
 With the Gameboy Tile Designer ("GBTD"), you can draw tiles which you can incorporate in your own Gameboy productions.
+* [Gameboy Map Builder (GBMB)](http://www.devrs.com/gb/hmgd/gbmb.html)  
+With the Gameboy Map Builder ("GBMB"), you can make maps which you can incorporate in your own Gameboy productions.
