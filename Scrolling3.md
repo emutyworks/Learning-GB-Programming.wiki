@@ -11,7 +11,7 @@
 * Loading tile data in GBMB.  
 <img src="https://raw.githubusercontent.com/emutyworks/emutyworks.github.io/master/Learning-GB-Programming/scrolling3-GBMB-1.png" width="">
 
-* Creating Map Data.  
+* Creating map data.  
 <img src="https://raw.githubusercontent.com/emutyworks/emutyworks.github.io/master/Learning-GB-Programming/scrolling3-GBMB-2.png" width="">
 
 * Exporting map data.  
