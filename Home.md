@@ -9,6 +9,7 @@ Learning Game Boy programming step by step.
 4. [[Move Sprite]]
 5. [[Scrolling1]]
 6. [[Scrolling2]]
+7. [[Scrolling3]]
 
 * Programming Base File  
 [hardware.inc](https://github.com/gbdev/hardware.inc)  
