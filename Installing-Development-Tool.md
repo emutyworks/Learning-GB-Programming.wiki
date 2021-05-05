@@ -19,10 +19,10 @@ make install
 ```
 
 ## Installing Emulator
-* [Emulicious](https://emulicious.net/)  
-Provides accurate emulation and includes powerful tools such as a profiler and source-level debugging for ASM and C via a VS Code debug adapter.
 * [BGB](https://bgb.bircd.org/)  
 BGB is a GameBoy emulator/debugger which runs on Windows and Wine. 
+* [Emulicious](https://emulicious.net/)  
+Provides accurate emulation and includes powerful tools such as a profiler and source-level debugging for ASM and C via a VS Code debug adapter.
 
 ## Installing VS Code 
 * [VS Code](https://code.visualstudio.com/)
