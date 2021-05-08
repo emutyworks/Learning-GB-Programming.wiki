@@ -10,7 +10,7 @@ Learning Game Boy programming step by step.
 5. [[Scrolling1]]
 6. [[Scrolling2]]
 7. [[Scrolling3]]
-8. [[Collision0.5]]
+8. [[Collision1]]
 
 * Programming Base File  
 [hardware.inc](https://github.com/gbdev/hardware.inc)  
