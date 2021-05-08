@@ -17,4 +17,4 @@ rgblink -o collision1.gb main.o
 rgbfix -v -p 0 collision1.gb
 ```
 * Result  
-[![Learning Game Boy programming: Collision1](https://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=)
+[![Learning Game Boy programming: Collision1](https://img.youtube.com/vi/wTaMioX5Ark/0.jpg)](https://www.youtube.com/watch?v=wTaMioX5Ark)
