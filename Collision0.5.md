@@ -1,4 +1,4 @@
-*There is a bug, I will fix it next time. I uploaded it for your reference. :)  
+*Fixed. Please check [[Collision1]]
 
 ## Reference
 * [The Ultimate Game Boy Talk (33c3) (From 32:07)](https://www.youtube.com/watch?v=HyzD8pNlpwI&t=1926s) 
