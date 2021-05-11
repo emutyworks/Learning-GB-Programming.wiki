@@ -1,5 +1,6 @@
 [[Home]]  
 [[Documents to check first]]  
+[[BGB Setting]]  
 
 Programming  
  1. [[Installing Development Tool]]  
@@ -10,3 +11,4 @@ Programming
  6. [[Scrolling2]]
  7. [[Scrolling3]]
  8. [[Collision1]]
+
