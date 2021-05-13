@@ -6,23 +6,27 @@ With the Gameboy Map Builder ("GBMB"), you can make maps which you can incorpora
 
 ## Creating Map Data
 * Create and save tile data in GBTD.  
+
 File > Save As > "tiles.gbr"  
-<img src="creatingmapdata-GBTD-1.png">  
+<img src="https://raw.githubusercontent.com/emutyworks/emutyworks.github.io/master/Learning-GB-Programming/creatingmapdata-GBTD-1.png">  
+
 File > Export to > "tiles.bin"  
-<img src="creatingmapdata-GBTD-2.png">
-<img src="creatingmapdata-GBTD-3.png">  
+<img src="https://raw.githubusercontent.com/emutyworks/emutyworks.github.io/master/Learning-GB-Programming/creatingmapdata-GBTD-2.png">
+<img src="https://raw.githubusercontent.com/emutyworks/emutyworks.github.io/master/Learning-GB-Programming/creatingmapdata-GBTD-3.png">  
 
 * Loading tile data in GBMB.  
+
 File > Map properties...  
-<img src="creatingmapdata-GBMB-1.png">
+<img src="https://raw.githubusercontent.com/emutyworks/emutyworks.github.io/master/Learning-GB-Programming/creatingmapdata-GBMB-1.png">
 
 * Creating map data.  
-<img src="creatingmapdata-GBMB-2.png">
+<img src="https://raw.githubusercontent.com/emutyworks/emutyworks.github.io/master/Learning-GB-Programming/creatingmapdata-GBMB-2.png">
 
 * Exporting map data.  
+
 File > Export to > "map.bin"  
-<img src="creatingmapdata-GBMB-3.png">
-<img src="creatingmapdata-GBMB-4.png">
+<img src="https://raw.githubusercontent.com/emutyworks/emutyworks.github.io/master/Learning-GB-Programming/creatingmapdata-GBMB-3.png">
+<img src="https://raw.githubusercontent.com/emutyworks/emutyworks.github.io/master/Learning-GB-Programming/creatingmapdata-GBMB-4.png">
 
 * Add to "main.asm"  
 https://github.com/emutyworks/Learning-GB-Programming/tree/main/collision1
