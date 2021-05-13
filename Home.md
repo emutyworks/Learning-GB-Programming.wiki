@@ -16,8 +16,11 @@ Learning Game Boy programming step by step.
 [hardware.inc](https://github.com/gbdev/hardware.inc)  
 Standard include file containing Game Boy hardware definitions for use in RGBDS projects.
 
+* [[Creating Map Data]]  
+Create map data with GBTD and GBMB.
+
 * [[BGB Setting]]  
-Register the color of GBTD to BGB
+Register the color of GBTD to BGB.
 
 ***
 
