@@ -1,4 +1,4 @@
-Learning Game Boy programming step by step.
+Learning Game Boy programming step by step. Let's start game programming with Assembly language! :D
 
 * [[Documents to check first]]
 
