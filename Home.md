@@ -33,9 +33,9 @@ The single, most comprehensive technical reference to Game Boy available to the 
 A precise documentation by AntonioND to make a cycle-accurate Game Boy emulator.
 
 ### Assembly 
-* [RGBDS (Rednex Game Boy Development System)](https://rgbds.gbdev.io/docs/v0.5.0/)  
+* [RGBDS (Rednex Game Boy Development System)](https://rgbds.gbdev.io/docs/v0.5.1/)  
 RGBDS is a free assembler/linker package for the Game Boy and Game Boy Color.   
-[GBZ80 CPU instruction set description](https://rgbds.gbdev.io/docs/v0.5.0/gbz80.7)
+[GBZ80 CPU instruction set description](https://rgbds.gbdev.io/docs/v0.5.1/gbz80.7)
 * [GB ASM Programming Tutorial](https://eldred.fr/gb-asm-tutorial/)  
 [Instruction cheat sheet](https://eldred.fr/gb-asm-tutorial/instructions.html)
 * [Pan Docs: Instruction Set](https://gbdev.io/pandocs/#instruction-set)
