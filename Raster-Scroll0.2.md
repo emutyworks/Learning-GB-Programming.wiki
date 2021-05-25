@@ -17,4 +17,4 @@ rgblink -o raster_scroll02.gb main.o
 rgbfix -v -p 0 raster_scroll02.gb
 ```
 * Result  
-[![Learning Game Boy programming: raster_scroll0.2](https://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=)
+[![Learning Game Boy programming: raster_scroll0.2](https://img.youtube.com/vi/2j1DhjtPKcM/0.jpg)](https://www.youtube.com/watch?v=2j1DhjtPKcM)
