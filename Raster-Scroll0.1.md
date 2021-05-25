@@ -1,4 +1,4 @@
-*This program will not work properly with emulators other than Emulicious. We plan to fix it soon. :)
+*Fixed. Please check [[Raster Scroll0.2]]. 
 
 ## Reference
 * [The Ultimate Game Boy Talk (33c3) (From 41:01)](https://www.youtube.com/watch?v=HyzD8pNlpwI&t=2460s) 
