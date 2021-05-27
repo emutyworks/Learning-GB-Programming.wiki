@@ -1,6 +1,6 @@
 ## Reference
 * [The Ultimate Game Boy Talk (33c3) (From 41:01)](https://www.youtube.com/watch?v=HyzD8pNlpwI&t=2460s) 
-* [Pan Docs: Interrupts](https://gbdev.io/pandocs/#interrupts)
+* [Pan Docs: Interrupts](https://gbdev.io/pandocs/Interrupts.html)
 * [Dead C Scroll](https://github.com/BlitterObjectBob/DeadCScroll)  
 An assembly tutorial for Game Boy showing how the scroll registers can be exploited to create some nice and interesting effects.
 
