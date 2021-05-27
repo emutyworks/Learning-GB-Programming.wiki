@@ -1,6 +1,6 @@
 ## Reference
 * [The Ultimate Game Boy Talk (33c3) (From 33:20)](https://www.youtube.com/watch?v=HyzD8pNlpwI&t=2000s) 
-* [Pan Docs: Video Display](https://gbdev.io/pandocs/#video-display)
+* [Pan Docs: Scrolling](https://gbdev.io/pandocs/Scrolling.htm)
 
 ## Tools
 * [Emulicious](https://emulicious.net/)  
