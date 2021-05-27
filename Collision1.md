@@ -1,6 +1,6 @@
 ## Reference
 * [The Ultimate Game Boy Talk (33c3) (From 34:42)](https://www.youtube.com/watch?v=HyzD8pNlpwI&t=2082s) 
-* [Pan Docs: Video Display](https://gbdev.io/pandocs/#video-display)
+* [Pan Docs: Memory Map](https://gbdev.io/pandocs/Memory_Map.html)
 * Calculate memory address from X/Y potiton.  
 <a href="https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/collision1/CalculateMemoryAddressFromXY.png"><img src="https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/collision1/CalculateMemoryAddressFromXY.png" width="700"></a>
 
