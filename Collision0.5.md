@@ -2,7 +2,7 @@
 
 ## Reference
 * [The Ultimate Game Boy Talk (33c3) (From 32:07)](https://www.youtube.com/watch?v=HyzD8pNlpwI&t=1926s) 
-* [Pan Docs: Video Display](https://gbdev.io/pandocs/#video-display)
+* [Pan Docs: Memory Map](https://gbdev.io/pandocs/Memory_Map.html)
 
 ## Programming
 * Download this file.  
