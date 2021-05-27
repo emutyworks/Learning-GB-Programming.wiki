@@ -1,6 +1,6 @@
 ## Reference
 * [The Ultimate Game Boy Talk (33c3) (From 33:56)](https://www.youtube.com/watch?v=HyzD8pNlpwI&t=2036s) 
-* [Pan Docs: Video Display](https://gbdev.io/pandocs/#video-display)
+* [Pan Docs: OAM](https://gbdev.io/pandocs/OAM.html)
 * [OAM DMA tutorial](https://gbdev.gg8.se/wiki/articles/OAM_DMA_tutorial)
 
 ## Tools
