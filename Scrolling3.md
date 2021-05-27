@@ -1,6 +1,6 @@
 ## Reference
 * [The Ultimate Game Boy Talk (33c3) (From 32:07)](https://www.youtube.com/watch?v=HyzD8pNlpwI&t=1926s) 
-* [Pan Docs: Video Display](https://gbdev.io/pandocs/#video-display)
+* [Pan Docs: Scrolling](https://gbdev.io/pandocs/Scrolling.html)
 
 ## Programming
 * Download this file.  
