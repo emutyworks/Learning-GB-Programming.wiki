@@ -28,7 +28,7 @@ Register the color of GBTD to BGB.
 ## Reference
 * [gbdev](https://gbdev.io/)  
 Game Boy Development community.
-* [Pan Docs](https://gbdev.github.io/pandocs/)  
+* [Pan Docs](https://gbdev.io/pandocs/)  
 The single, most comprehensive technical reference to Game Boy available to the public. Corrected, updated and maintained by the community.
 * [The Cycle-Accurate Game Boy Docs](https://github.com/AntonioND/giibiiadvance/blob/master/docs/TCAGBD.pdf)  
 A precise documentation by AntonioND to make a cycle-accurate Game Boy emulator.
