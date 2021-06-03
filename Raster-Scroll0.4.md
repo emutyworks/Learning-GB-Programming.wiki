@@ -19,4 +19,4 @@ rgbfix -v -p 0 raster_scroll04.gb
 * Demo version ROM: [raster_scroll04.gb](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/raster_scroll0.4/raster_scroll04.gb)  
 
 * Result  
-[![Learning Game Boy programming: raster_scroll0.4](https://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=)
+[![Learning Game Boy programming: raster_scroll0.4](https://img.youtube.com/vi/KQCqSQ6HITs/0.jpg)](https://www.youtube.com/watch?v=KQCqSQ6HITs)
