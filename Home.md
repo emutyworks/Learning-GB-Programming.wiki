@@ -11,7 +11,7 @@ Learning Game Boy programming step by step. Let's start game programming with As
 6. [[Scrolling2]]
 7. [[Scrolling3]]
 8. [[Collision1]]
-9. [[Raster Scroll0.5]]
+9. [[Raster Scroll1]]
 
 * Programming Base File  
 [hardware.inc](https://github.com/gbdev/hardware.inc)  
