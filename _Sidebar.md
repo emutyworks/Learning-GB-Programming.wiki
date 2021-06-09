@@ -10,7 +10,7 @@ Programming
  6. [[Scrolling2]]
  7. [[Scrolling3]]
  8. [[Collision1]]
- 9. [[Raster Scroll0.5]]
+ 9. [[Raster Scroll1]]
 
 [[Creating Map Data]]  
 [[BGB Setting]]  
