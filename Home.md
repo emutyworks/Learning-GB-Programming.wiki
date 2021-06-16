@@ -4,7 +4,7 @@ Learning Game Boy programming step by step. Let's start game programming with As
 
 |Last updated|Demo version ROM|
 |---|---|
-|[[Raster Scroll1]]|[download](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/raster_scroll1/raster_scroll1.gb)|
+|[[Move Speed Control]]|[download](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/move_speed_control/move_speed_control.gb)|
 
 ## Programming
 1. [[Installing Development Tool]]
@@ -16,6 +16,7 @@ Learning Game Boy programming step by step. Let's start game programming with As
 7. [[Scrolling3]]
 8. [[Collision1]]
 9. [[Raster Scroll1]]
+10. [[Move Speed Control]]
 
 * Programming Base File  
 [hardware.inc](https://github.com/gbdev/hardware.inc)  
