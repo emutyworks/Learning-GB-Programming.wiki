@@ -17,4 +17,4 @@ rgbfix -v -p 0 move_speed_control.gb
 * Demo version ROM: [move_speed_control.gb](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/move_speed_control/move_speed_control.gb)  
 
 * Result  
-[![Learning Game Boy programming: move_speed_control](https://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=)
+[![Learning Game Boy programming: move_speed_control](https://img.youtube.com/vi/X5ma4r0QYR4/0.jpg)](https://www.youtube.com/watch?v=X5ma4r0QYR4)
