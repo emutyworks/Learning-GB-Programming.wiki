@@ -8,14 +8,14 @@ RGBDS (Rednex Game Boy Development System) is a free assembler/linker package fo
 https://rgbds.gbdev.io/docs/v0.5.2/  
 https://github.com/gbdev/rgbds/releases/v0.5.2  
 ```
-apt-get update
-apt-get install pkg-config bison libpng-dev build-essential 
+$ sudo apt-get update
+$ sudo apt-get install pkg-config bison libpng-dev build-essential 
 
-wget https://github.com/gbdev/rgbds/releases/download/v0.5.2/rgbds-0.5.2.tar.gz
-tar -xvf rgbds-0.5.2.tar.gz
-cd rgbds
-make
-make install
+$ wget https://github.com/gbdev/rgbds/releases/download/v0.5.2/rgbds-0.5.2.tar.gz
+$ tar -xvf rgbds-0.5.2.tar.gz
+$ cd rgbds
+$ make
+$ sudo make install
 ```
 
 ## Installing Emulator
