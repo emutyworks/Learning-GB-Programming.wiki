@@ -17,6 +17,7 @@ Learning Game Boy programming step by step. Let's start game programming with As
 8. [[Collision1]]
 9. [[Raster Scroll1]]
 10. [[Move Speed Control]]
+11. [[Rotation of the object 1]]
 
 * Programming Base File  
 [hardware.inc](https://github.com/gbdev/hardware.inc)  
