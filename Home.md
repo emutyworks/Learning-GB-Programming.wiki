@@ -5,6 +5,7 @@ Learning Game Boy programming step by step. Let's start game programming with As
 |Last updated|Demo version ROM|
 |---|---|
 |[[Move Speed Control]]|[download](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/move_speed_control/move_speed_control.gb)|
+|[[Rotation of the object 1]]|[download](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/rotation_object1/rotation_object1.gb)|
 
 ## Programming
 1. [[Installing Development Tool]]
