@@ -16,4 +16,4 @@ rgbfix -v -p 0 rotation_object1.gb
 * Demo version ROM: [rotation_object1.gb](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/rotation_object1/rotation_object1.gb)  
 
 * Result  
-[![Learning Game Boy programming: Rotation of the object 1](https://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=)
+[![Learning Game Boy programming: Rotation of the object 1](https://img.youtube.com/vi/HT9dkaTyiow/0.jpg)](https://www.youtube.com/watch?v=HT9dkaTyiow)
