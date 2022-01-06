@@ -13,6 +13,7 @@ Programming
  9. [[Raster Scroll1]]
  10. [[Move Speed Control]]
  11. [[Rotation of the object 1]]
+ 12. [[Rotation of the object 1]]
 
 [[Creating Map Data]]  
 [[BGB Setting]]  
