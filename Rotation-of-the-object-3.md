@@ -1,4 +1,4 @@
-This is a color version of [[Rotation of the object 2]] :D
+This is GBC version of [[Rotation of the object 2]] :D
 
 ## Reference
 * [Lesson H9- Hello World on the Gameboy and Gameboy Color](https://www.chibiakumas.com/z80/helloworld.php#LessonH9)
