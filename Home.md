@@ -20,7 +20,7 @@ Learning Game Boy programming step by step. Let's start game programming with As
 10. [[Move Speed Control]]
 11. [[Rotation of the object 1]]
 12. [[Rotation of the object 2]]
-13. [[Rotation of the object 3]] (GBC) *This is GBC version of [[Rotation of the object 2]].
+13. [[Rotation of the object 3]] (GBC)
 
 * Programming Base File  
 [hardware.inc](https://github.com/gbdev/hardware.inc)  
