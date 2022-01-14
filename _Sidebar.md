@@ -16,5 +16,6 @@ Programming
  12. [[Rotation of the object 2]]
  13. [[Rotation of the object 3]] (GBC)
 
+[[Edit GBC data with GBTD and GBMB]]  
 [[Creating Map Data]]  
 [[BGB Setting]]  
