@@ -29,6 +29,9 @@ Standard include file containing Game Boy hardware definitions for use in RGBDS 
 * [[Creating Map Data]]  
 Create map data with GBTD and GBMB.
 
+* [[Edit GBC data]]  
+Edit GBC data with GBTD and GBMB.
+
 * [[BGB Setting]]  
 Register the color of GBTD to BGB.
 
