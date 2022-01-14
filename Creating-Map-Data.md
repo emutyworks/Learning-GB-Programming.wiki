@@ -5,7 +5,7 @@ With the Gameboy Tile Designer ("GBTD"), you can draw tiles which you can incorp
 With the Gameboy Map Builder ("GBMB"), you can make maps which you can incorporate in your own Gameboy productions.
 
 ## Create map data with GBTD and GBMB
-* Create and save tile data in GBTD.  
+* Create and save tile data with GBTD.  
 
 File > Save As > "tiles.gbr"  
 <img src="https://raw.githubusercontent.com/emutyworks/emutyworks.github.io/master/Learning-GB-Programming/creatingmapdata-GBTD-1.png">  
@@ -14,7 +14,7 @@ File > Export to > "tiles.bin"
 <img src="https://raw.githubusercontent.com/emutyworks/emutyworks.github.io/master/Learning-GB-Programming/creatingmapdata-GBTD-2.png">
 <img src="https://raw.githubusercontent.com/emutyworks/emutyworks.github.io/master/Learning-GB-Programming/creatingmapdata-GBTD-3.png">  
 
-* Loading tile data in GBMB.  
+* Loading tile data with GBMB.  
 
 File > Map properties...  
 <img src="https://raw.githubusercontent.com/emutyworks/emutyworks.github.io/master/Learning-GB-Programming/creatingmapdata-GBMB-1.png">
