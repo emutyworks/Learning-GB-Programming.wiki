@@ -4,7 +4,7 @@ With the Gameboy Tile Designer ("GBTD"), you can draw tiles which you can incorp
 * [Gameboy Map Builder (GBMB)](http://www.devrs.com/gb/hmgd/gbmb.html)  
 With the Gameboy Map Builder ("GBMB"), you can make maps which you can incorporate in your own Gameboy productions.
 
-## Creating Map Data
+## Create map data with GBTD and GBMB
 * Create and save tile data in GBTD.  
 
 File > Save As > "tiles.gbr"  
