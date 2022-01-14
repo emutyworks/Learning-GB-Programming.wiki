@@ -7,7 +7,7 @@ With the Gameboy Tile Designer ("GBTD"), you can draw tiles which you can incorp
 With the Gameboy Map Builder ("GBMB"), you can make maps which you can incorporate in your own Gameboy productions.
 
 ## Edit GBC data with GBTD and GBMB.
-* Select Gameboy Color set in GBTD.  
+* Select Gameboy Color set with GBTD.  
 
 <img src="https://raw.githubusercontent.com/emutyworks/emutyworks.github.io/master/Learning-GB-Programming/SelectGameboyColor-GBTD.png">
 
@@ -16,6 +16,6 @@ With the Gameboy Map Builder ("GBMB"), you can make maps which you can incorpora
 <img src="https://raw.githubusercontent.com/emutyworks/emutyworks.github.io/master/Learning-GB-Programming/SelectPalette-1-GBTD.png"><br>
 <img src="https://raw.githubusercontent.com/emutyworks/emutyworks.github.io/master/Learning-GB-Programming/SelectPalette-2-GBTD.png">
 
-* Select Gameboy Color set in GBMB.  
+* Select Gameboy Color set with GBMB.  
 
 <img src="https://raw.githubusercontent.com/emutyworks/emutyworks.github.io/master/Learning-GB-Programming/SelectGameboyColor-GBMB.png">
