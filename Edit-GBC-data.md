@@ -19,3 +19,18 @@ With the Gameboy Map Builder ("GBMB"), you can make maps which you can incorpora
 * Select Gameboy Color set with GBMB.  
 
 <img src="https://raw.githubusercontent.com/emutyworks/emutyworks.github.io/master/Learning-GB-Programming/SelectGameboyColor-GBMB.png">
+
+## Export GBTD palette data to assembly code
+
+File > Export to > Advanced > Select "CGB palettes: Constant per entry"  
+<img src="https://raw.githubusercontent.com/emutyworks/emutyworks.github.io/master/Learning-GB-Programming/ExportGBTDpalette-1.png">
+
+File > Export to > Standard > Select "File Type: RGBDS Assembly file (*.z80)"  
+<img src="https://raw.githubusercontent.com/emutyworks/emutyworks.github.io/master/Learning-GB-Programming/ExportGBTDpalette-2.png">
+
+Open "tiles.inc" and Copy Palette data.  
+<img src="https://raw.githubusercontent.com/emutyworks/emutyworks.github.io/master/Learning-GB-Programming/ExportGBTDpalette-3.png">
+
+Paste to main.asm and edit.  
+https://github.com/emutyworks/Learning-GB-Programming/tree/main/rotation_object3  
+<img src="https://raw.githubusercontent.com/emutyworks/emutyworks.github.io/master/Learning-GB-Programming/ExportGBTDpalette-4.png">
