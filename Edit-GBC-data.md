@@ -25,7 +25,7 @@ With the Gameboy Map Builder ("GBMB"), you can make maps which you can incorpora
 File > Export to > Advanced > Select "CGB palettes: Constant per entry"  
 <img src="https://raw.githubusercontent.com/emutyworks/emutyworks.github.io/master/Learning-GB-Programming/ExportGBTDpalette-1.png">
 
-File > Export to > Standard > Select "File Type: RGBDS Assembly file (*.z80)"  
+Standard > Select "File Type: RGBDS Assembly file (*.z80)"  
 <img src="https://raw.githubusercontent.com/emutyworks/emutyworks.github.io/master/Learning-GB-Programming/ExportGBTDpalette-2.png">
 
 Open "tiles.inc" and Copy Palette data.  
