@@ -22,10 +22,6 @@ Learning Game Boy programming step by step. Let's start game programming with As
 12. [[Rotation of the object 2]]
 13. [[Rotation of the object 3]] (GBC)
 
-* Programming Base File  
-[hardware.inc](https://github.com/gbdev/hardware.inc)  
-Standard include file containing Game Boy hardware definitions for use in RGBDS projects.
-
 * [[Edit GBC data]]  
 Edit GBC data with GBTD and GBMB.
 
@@ -34,6 +30,10 @@ Create map data with GBTD and GBMB.
 
 * [[BGB Setting]]  
 Register the color of GBTD to BGB.
+
+* Programming Base File  
+[hardware.inc](https://github.com/gbdev/hardware.inc)  
+Standard include file containing Game Boy hardware definitions for use in RGBDS projects.
 
 ***
 
