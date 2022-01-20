@@ -7,6 +7,8 @@ Learning Game Boy programming step by step. Let's start game programming with As
 |[[Move Speed Control]]|[download](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/move_speed_control/move_speed_control.gb)|
 |[[Rotation of the object 3]] (GBC)|[download](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/rotation_object3/rotation_object3.gbc)|
 
+[![Learning Game Boy programming: move_speed_control](https://img.youtube.com/vi/X5ma4r0QYR4/0.jpg)](https://www.youtube.com/watch?v=X5ma4r0QYR4)
+
 ## Programming
 1. [[Installing Development Tool]]
 2. [[Hello World]]
