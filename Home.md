@@ -11,18 +11,16 @@ Learning Game Boy programming step by step. Let's start game programming with As
 
 ## Programming
 1. [[Installing Development Tool]]
-2. [[Hello World]]
-3. [[Reading The Joypad]]
-4. [[Move Sprite]]
-5. [[Scrolling1]]
-6. [[Scrolling2]]
-7. [[Scrolling3]]
-8. [[Collision1]]
-9. [[Raster Scroll1]]
-10. [[Move Speed Control]]
-11. [[Rotation of the object 1]]
-12. [[Rotation of the object 2]]
-13. [[Rotation of the object 3]] (GBC)
+2. [[Move Sprite]]
+3. [[Scrolling1]]
+4. [[Scrolling2]]
+5. [[Scrolling3]]
+6. [[Collision1]]
+7. [[Raster Scroll1]]
+8. [[Move Speed Control]]
+9. [[Rotation of the object 1]]
+10. [[Rotation of the object 2]]
+11. [[Rotation of the object 3]] (GBC)
 
 * [[Edit GBC data]]  
 Edit GBC data with GBTD and GBMB.
@@ -51,8 +49,6 @@ A precise documentation by AntonioND to make a cycle-accurate Game Boy emulator.
 * [RGBDS (Rednex Game Boy Development System)](https://rgbds.gbdev.io/docs/v0.5.2/)  
 RGBDS is a free assembler/linker package for the Game Boy and Game Boy Color.   
 [GBZ80 CPU instruction set description](https://rgbds.gbdev.io/docs/v0.5.2/gbz80.7)
-* [GB ASM Programming Tutorial](https://eldred.fr/gb-asm-tutorial/)  
-[Instruction cheat sheet](https://eldred.fr/gb-asm-tutorial/instructions.html)
 * [Pan Docs: Instruction Set](https://gbdev.io/pandocs/CPU_Instruction_Set.html)
 * [CPU (LR35902) instruction set](http://www.cochoy.fr/gb-doc/gameboy-opcodes.html)
 
