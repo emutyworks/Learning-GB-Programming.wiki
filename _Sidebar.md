@@ -3,18 +3,16 @@
 
 Programming  
  1. [[Installing Development Tool]]  
- 2. [[Hello World]]
- 3. [[Reading The Joypad]]
- 4. [[Move Sprite]]
- 5. [[Scrolling1]]
- 6. [[Scrolling2]]
- 7. [[Scrolling3]]
- 8. [[Collision1]]
- 9. [[Raster Scroll1]]
- 10. [[Move Speed Control]]
- 11. [[Rotation of the object 1]]
- 12. [[Rotation of the object 2]]
- 13. [[Rotation of the object 3]] (GBC)
+ 2. [[Move Sprite]]
+ 3. [[Scrolling1]]
+ 4. [[Scrolling2]]
+ 5. [[Scrolling3]]
+ 6. [[Collision1]]
+ 7. [[Raster Scroll1]]
+ 8. [[Move Speed Control]]
+ 9. [[Rotation of the object 1]]
+ 10. [[Rotation of the object 2]]
+ 11. [[Rotation of the object 3]] (GBC)
 
 [[Edit GBC data]]  
 [[Creating Map Data]]  
