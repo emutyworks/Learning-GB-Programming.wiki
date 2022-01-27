@@ -61,5 +61,7 @@ Provides accurate emulation and includes powerful tools such as a profiler and s
 With the Gameboy Tile Designer ("GBTD"), you can draw tiles which you can incorporate in your own Gameboy productions.
 * [Gameboy Map Builder (GBMB)](http://www.devrs.com/gb/hmgd/gbmb.html)  
 With the Gameboy Map Builder ("GBMB"), you can make maps which you can incorporate in your own Gameboy productions.
+* [Aseprite](https://aseprite.org/)  
+Aseprite lets you create 2D animations for videogames. From sprites, to pixel-art, retro style graphics, and whatever you like about the 8-bit and 16-bit era.
 * [DefleMask](https://www.deflemask.com/)  
 DefleMask is a cross-platform chiptune music tracker. You can produce video game music for many soundchips and old school game-consoles and computers.
