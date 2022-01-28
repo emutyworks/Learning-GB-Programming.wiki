@@ -44,6 +44,7 @@ Game Boy Development community.
 The single, most comprehensive technical reference to Game Boy available to the public. Corrected, updated and maintained by the community.
 * [The Cycle-Accurate Game Boy Docs](https://github.com/AntonioND/giibiiadvance/blob/master/docs/TCAGBD.pdf)  
 A precise documentation by AntonioND to make a cycle-accurate Game Boy emulator.
+* [OAM DMA tutorial](https://gbdev.gg8.se/wiki/articles/OAM_DMA_tutorial)
 
 ### Assembly 
 * [RGBDS (Rednex Game Boy Development System)](https://rgbds.gbdev.io/docs/v0.5.2/)  
