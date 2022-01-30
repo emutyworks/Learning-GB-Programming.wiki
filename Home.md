@@ -5,7 +5,7 @@ It's a game I'm currently developing, and I'll update it from time to time. :D
 |---|---|
 |Latest version|[car_game_v01.gbc](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/car_game/car_game_v01.gbc)|
 
-[![Learning Game Boy programming: Car Game Ver 0.1](https://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=)
+[![Learning Game Boy programming: Car Game Ver 0.1](https://img.youtube.com/vi/NGf4zJPioTA/0.jpg)](https://www.youtube.com/watch?v=NGf4zJPioTA)
 
 ## Learning GB/GBC Programming
 Learning Game Boy programming step by step. Let's start game programming with Assembly language! :D
