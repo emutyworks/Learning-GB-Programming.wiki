@@ -1,8 +1,6 @@
 [[Home]]  
 
 Learning GB/GBC Programming  
-
-[[Documents to check first]]  
  1. [[Installing Development Tool]]  
  2. [[Move Sprite]]
  3. [[Scrolling1]]
@@ -14,6 +12,8 @@ Learning GB/GBC Programming
  9. [[Rotation of the object 1]]
  10. [[Rotation of the object 2]]
  11. [[Rotation of the object 3]] (GBC)
+
+[[Documents to check first]]  
 
 [[Edit GBC data]]  
 [[Creating Map Data]]  
