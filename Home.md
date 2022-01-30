@@ -1,14 +1,18 @@
 ## Car game
 It's a game I'm currently developing, and I'll update it from time to time. :D  
 
-(Will be published soon)
+||Demo version ROM|
+|---|---|
+|Latest version|[car_game_v01.gbc](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/car_game/car_game_v01.gbc)|
+
+[![Learning Game Boy programming: Car Game Ver 0.1](https://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=)
 
 ## Learning GB/GBC Programming
 Learning Game Boy programming step by step. Let's start game programming with Assembly language! :D
 
 * [[Documents to check first]]
 
-|Last updated|Demo version ROM|
+||Demo version ROM|
 |---|---|
 |[[Move Speed Control]]|[download](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/move_speed_control/move_speed_control.gb)|
 |[[Rotation of the object 3]] (GBC)|[download](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/rotation_object3/rotation_object3.gbc)|
