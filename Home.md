@@ -1,5 +1,5 @@
 ## Car game
-It's a game I'm currently developing, and I'll update it from time to time. :D  
+This is a game for Game Boy Color that I am currently developing, and I will update it from time to time. :D 
 
 ||Demo version ROM|
 |---|---|
