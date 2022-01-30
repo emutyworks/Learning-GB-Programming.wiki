@@ -1,7 +1,8 @@
 [[Home]]  
-[[Documents to check first]]  
 
-Programming  
+Learning GB/GBC Programming  
+
+[[Documents to check first]]  
  1. [[Installing Development Tool]]  
  2. [[Move Sprite]]
  3. [[Scrolling1]]
