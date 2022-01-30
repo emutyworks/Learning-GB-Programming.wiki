@@ -1,8 +1,9 @@
 ## Car game
 This is a game for Game Boy Color that I am currently developing, and I will update it from time to time. :D 
 
-* [[Car Game]]
-* Demo version ROM: [car_game_v01.gbc](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/car_game/car_game_v01.gbc)
+|Demo version ROM||
+|---|---|
+|[car_game_v01.gbc](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/car_game/car_game_v01.gbc)|[Wiki](https://github.com/emutyworks/Learning-GB-Programming/wiki/Car-Game) [Source](https://github.com/emutyworks/Learning-GB-Programming/tree/main/car_game)|
 
 [![Learning Game Boy programming: Car Game Ver 0.1](https://img.youtube.com/vi/NGf4zJPioTA/0.jpg)](https://www.youtube.com/watch?v=NGf4zJPioTA)
 
