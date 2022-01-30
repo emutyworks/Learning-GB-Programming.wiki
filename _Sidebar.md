@@ -1,5 +1,7 @@
 [[Home]]  
 
+[[Car Game]]
+
 Learning GB/GBC Programming  
  1. [[Installing Development Tool]]  
  2. [[Move Sprite]]
