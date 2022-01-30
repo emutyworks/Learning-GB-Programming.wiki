@@ -1,3 +1,9 @@
+## Car game
+It's a game I'm currently developing, and I'll update it from time to time. :D  
+
+(Will be published soon)
+
+## Learning GB/GBC Programming
 Learning Game Boy programming step by step. Let's start game programming with Assembly language! :D
 
 * [[Documents to check first]]
@@ -9,7 +15,6 @@ Learning Game Boy programming step by step. Let's start game programming with As
 
 [![Learning Game Boy programming: move_speed_control](https://img.youtube.com/vi/X5ma4r0QYR4/0.jpg)](https://www.youtube.com/watch?v=X5ma4r0QYR4)
 
-## Programming
 1. [[Installing Development Tool]]
 2. [[Move Sprite]]
 3. [[Scrolling1]]
