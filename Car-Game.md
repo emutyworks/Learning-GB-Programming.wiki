@@ -4,7 +4,7 @@ This is a game for Game Boy Color that I am currently developing, and I will upd
 |---|---|
 |[car_game_v03.gbc](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/car_game/car_game_v03.gbc)|Added engine sound!|
 
-[![Learning Game Boy programming: Car Game Ver 0.2](https://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=)
+[![Learning Game Boy programming: Car Game Ver 0.2](https://img.youtube.com/vi/efpZtZNLVJM/0.jpg)](https://www.youtube.com/watch?v=efpZtZNLVJM)
 
 ## Programming
 * Download this file.  
