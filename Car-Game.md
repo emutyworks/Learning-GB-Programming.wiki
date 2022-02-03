@@ -2,9 +2,9 @@ This is a game for Game Boy Color that I am currently developing, and I will upd
 
 |Demo version ROM||
 |---|---|
-|[car_game_v02.gbc](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/car_game/car_game_v02.gbc)|Latest version|
+|[car_game_v03.gbc](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/car_game/car_game_v03.gbc)|Added engine sound!|
 
-[![Learning Game Boy programming: Car Game Ver 0.2](https://img.youtube.com/vi/rm2nI8JW7_c/0.jpg)](https://www.youtube.com/watch?v=rm2nI8JW7_c)
+[![Learning Game Boy programming: Car Game Ver 0.2](https://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=)
 
 ## Programming
 * Download this file.  
