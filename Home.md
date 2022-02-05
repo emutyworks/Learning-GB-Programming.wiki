@@ -1,9 +1,9 @@
 ## Car game
-This is a game for Game Boy Color that I am currently developing in Assembler. :D
-
-|Demo version ROM|||
+This is a game for Game Boy Color that I am currently developing in Assembler. :D  
+||Demo version ROM|Notes|
 |---|---|---|
-|[car_game_v03.gbc](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/car_game/car_game_v02.gbc) Added engine sound! (Tone & Sweep)|[Wiki](https://github.com/emutyworks/Learning-GB-Programming/wiki/Car-Game)|[Source](https://github.com/emutyworks/Learning-GB-Programming/tree/main/car_game)|
+|[Wiki](https://github.com/emutyworks/Learning-GB-Programming/wiki/Car-Game) / [Source](https://github.com/emutyworks/Learning-GB-Programming/tree/main/car_game)|[car_game_v03.gbc](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/car_game/car_game_v02.gbc)|[Youtube](https://www.youtube.com/watch?v=efpZtZNLVJM) / Added engine sound! (Tone & Sweep)|
+||[car_game_v02.gbc](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/car_game/car_game_v02.gbc)|[Youtube](https://www.youtube.com/watch?v=rm2nI8JW7_c) / A test that overlays objects and sprites|
 
 [![Learning Game Boy programming: Car Game Ver 0.3](https://img.youtube.com/vi/efpZtZNLVJM/0.jpg)](https://www.youtube.com/watch?v=efpZtZNLVJM)
 
