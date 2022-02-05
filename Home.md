@@ -9,7 +9,7 @@ This is a game for Game Boy Color that I am currently developing in Assembler. :
 [![Learning Game Boy programming: Car Game](https://img.youtube.com/vi/91JG0NmrhvI/0.jpg)](https://www.youtube.com/watch?v=91JG0NmrhvI)
 
 ## Learning GB/GBC Programming
-Learning Game Boy programming step by step. Let's start game programming with Assembly language! :D
+Learning Game Boy programming step by step. Let's start game programming with Assembly language. :D
 
 * [[Documents to check first]]
 
