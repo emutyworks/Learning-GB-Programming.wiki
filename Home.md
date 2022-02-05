@@ -2,11 +2,11 @@
 This is a game for Game Boy Color that I am currently developing in Assembler. :D  
 ||Demo version ROM|Notes|
 |---|---|---|
-|[Wiki](https://github.com/emutyworks/Learning-GB-Programming/wiki/Car-Game) / [Source](https://github.com/emutyworks/Learning-GB-Programming/tree/main/car_game)|[car_game_v04.gbc](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/car_game/car_game_v04.gbc)|[Youtube](https://www.youtube.com/watch?v=efpZtZNLVJM) / Added engine sound! (Wave Output)|
+|[Wiki](https://github.com/emutyworks/Learning-GB-Programming/wiki/Car-Game) / [Source](https://github.com/emutyworks/Learning-GB-Programming/tree/main/car_game)|[car_game_v04.gbc](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/car_game/car_game_v04.gbc)|Added engine sound! (Wave Output)|
 ||[car_game_v03.gbc](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/car_game/car_game_v03.gbc)|[Youtube](https://www.youtube.com/watch?v=efpZtZNLVJM) / Added engine sound! (Tone & Sweep)|
 ||[car_game_v02.gbc](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/car_game/car_game_v02.gbc)|[Youtube](https://www.youtube.com/watch?v=rm2nI8JW7_c) / A test that overlays objects and sprites|
 
-[![Learning Game Boy programming: Car Game](https://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=)
+[![Learning Game Boy programming: Car Game](https://img.youtube.com/vi/91JG0NmrhvI/0.jpg)](https://www.youtube.com/watch?v=91JG0NmrhvI)
 
 ## Learning GB/GBC Programming
 Learning Game Boy programming step by step. Let's start game programming with Assembly language! :D
