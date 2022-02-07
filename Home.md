@@ -75,4 +75,6 @@ With the Gameboy Map Builder ("GBMB"), you can make maps which you can incorpora
 * [Aseprite](https://aseprite.org/)  
 Aseprite lets you create 2D animations for videogames. From sprites, to pixel-art, retro style graphics, and whatever you like about the 8-bit and 16-bit era.
 * [DefleMask](https://www.deflemask.com/)  
-DefleMask is a cross-platform chiptune music tracker. You can produce video game music for many soundchips and old school game-consoles and computers.
+DefleMask is a cross-platform chiptune music tracker. You can produce video game music for many soundchips and old school game-consoles and computers.  
+[-DeflemaskGBVGM-](https://github.com/Pegmode/-DeflemaskGBVGM-)  
+Custom Deflemask .vgm based playback engine for the Nintendo Game Boy. Now the official Deflemask ROM exporter.
