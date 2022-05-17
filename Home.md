@@ -1,5 +1,5 @@
-* [GBPixelEditor](https://github.com/emutyworks/GBPixelEditor/wiki)  
-Editor to create Sprite/Tile data for Game Boy.
+* [Twitter Moments: Learning Game Boy programming step by step. Let's start game programming with Assembly language. :D](https://twitter.com/i/events/1466346217642754051?s=20)
+
 ## Car game
 This is a game for Game Boy Color that I am currently developing in Assembler. :D  
 ||Demo version ROM|Notes|
