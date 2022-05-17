@@ -1,4 +1,4 @@
-* [Twitter Moments](https://twitter.com/i/events/1466346217642754051?s=20)
+* [Twitter Moments](https://twitter.com/i/events/1466346217642754051)
 
 ## Car game
 This is a game for Game Boy Color that I am currently developing in Assembler. :D  
