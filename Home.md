@@ -1,7 +1,7 @@
 * [Twitter Moments](https://twitter.com/i/events/1466346217642754051)
 
 ## Car game
-This is a game for Game Boy Color that I am currently developing in Assembler. :D  
+This is a game for Game Boy Color that I am currently developing in Assembly. :D  
 ||Demo version ROM|Notes|
 |---|---|---|
 |[Wiki](https://github.com/emutyworks/Learning-GB-Programming/wiki/Car-Game) / [Source](https://github.com/emutyworks/Learning-GB-Programming/tree/main/car_game)|[car_game_v04.gbc](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/car_game/car_game_v04.gbc)|Added engine sound! (Wave Output)|
