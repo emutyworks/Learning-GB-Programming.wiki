@@ -1,4 +1,4 @@
-This is a game for Game Boy Color that I am currently developing in Assembler. :D
+This is a game for Game Boy Color that I am currently developing in Assembly language. :D
 
 |Demo version ROM||
 |---|---|
