@@ -4,9 +4,7 @@
 ## Installing RGBDS
 RGBDS (Rednex Game Boy Development System) is a free assembler/linker package for the Game Boy and Game Boy Color. 
 * [GitHub](https://github.com/gbdev/rgbds)  
-* [Building RGBDS from source](https://rgbds.gbdev.io/install/source)  
-https://rgbds.gbdev.io/docs/v0.5.2/  
-https://github.com/gbdev/rgbds/releases/v0.5.2  
+* https://rgbds.gbdev.io/docs/v0.5.2/  
 ```
 $ sudo apt-get update
 $ sudo apt-get install pkg-config bison libpng-dev build-essential 
