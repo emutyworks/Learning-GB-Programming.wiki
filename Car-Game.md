@@ -6,6 +6,8 @@ This is a game for Game Boy Color that I am currently developing in Assembly lan
 
 [![Learning Game Boy programming: Car Game](https://img.youtube.com/vi/uEQOJy9g-sg/0.jpg)](https://www.youtube.com/watch?v=uEQOJy9g-sg)
 
+<a href="https://pbs.twimg.com/media/Fjq2IlAVUAAT_qB?format=png&name=large"><img src="https://pbs.twimg.com/media/Fjq2IlAVUAAT_qB?format=png&name=large" width="600"></a>
+
 ## Programming
 * Download this file.  
 [hardware.inc](https://raw.githubusercontent.com/gbdev/hardware.inc/master/hardware.inc) ([GitHub](https://github.com/gbdev/hardware.inc/blob/master/hardware.inc))  
