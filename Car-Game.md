@@ -2,9 +2,9 @@ This is a game for Game Boy Color that I am currently developing in Assembly lan
 
 |Demo version ROM||
 |---|---|
-|[car_game_v04.gbc](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/car_game/car_game_v04.gbc)|Added engine sound! (Wave Output)|
+|[car_game_v05.gbc](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/car_game/rom/car_game_v04.gbc)|Supports 8-direction movement.|
 
-[![Learning Game Boy programming: Car Game](https://img.youtube.com/vi/91JG0NmrhvI/0.jpg)](https://www.youtube.com/watch?v=91JG0NmrhvI)
+[![Learning Game Boy programming: Car Game](https://img.youtube.com/vi/uEQOJy9g-sg/0.jpg)](https://www.youtube.com/watch?v=uEQOJy9g-sg)
 
 ## Programming
 * Download this file.  
