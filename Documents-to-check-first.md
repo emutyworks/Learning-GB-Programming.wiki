@@ -1,4 +1,4 @@
-* [gbdev: Introduction](https://gbdev.io/list.html#introduction)
+* [gbdev: Introduction](https://gbdev.io/resources.html#introduction)
 * Explanation of hardware structure and assembly programming (YouTube)  
 [The Game Boy, a hardware autopsy (Part 1)](https://www.youtube.com/watch?v=RZUDEaLa5Nw&list=PLu3xpmdUP-GRDp8tknpXC_Y4RUQtMMqEu)  
 [Part 1.5: a few mistakes and register F](https://www.youtube.com/watch?v=t0V-D2YMhrs&list=PLu3xpmdUP-GRDp8tknpXC_Y4RUQtMMqEu&index=2)  
