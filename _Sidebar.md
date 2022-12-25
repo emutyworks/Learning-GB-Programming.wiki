@@ -1,6 +1,7 @@
 [[Home]]  
 
 [[Car Game]]  
+[[Sound]]  
 [GBPixelEditor](https://github.com/emutyworks/GBPixelEditor)
 
 Learning GB/GBC Programming  
