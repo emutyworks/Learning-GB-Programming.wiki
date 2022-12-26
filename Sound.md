@@ -10,6 +10,9 @@ https://www.youtube.com/watch?v=LCPLGkYJk5M
 * [DefleMask](https://www.deflemask.com/)  
 DefleMask is a cross-platform chiptune music tracker. You can produce video game music for many soundchips and old school game-consoles and computers. 
 
+## Musical Scale
+<img src="https://raw.githubusercontent.com/emutyworks/emutyworks.github.io/master/Learning-GB-Programming/sound/musical_scale_list.png"> 
+
 ## Convert DefleMask to Assembly
 [FF12: Channel 1 volume & envelope](https://gbdev.io/pandocs/Audio_Registers.html#ff12--nr12-channel-1-volume--envelope)  
 <img src="https://raw.githubusercontent.com/emutyworks/emutyworks.github.io/master/Learning-GB-Programming/sound/volume_envelope.png">  
