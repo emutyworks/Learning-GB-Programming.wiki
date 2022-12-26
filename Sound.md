@@ -13,6 +13,7 @@ DefleMask is a cross-platform chiptune music tracker. You can produce video game
 ## Musical Scale
 <img src="https://raw.githubusercontent.com/emutyworks/emutyworks.github.io/master/Learning-GB-Programming/sound/musical_scale_list.png"> 
 
+[(source) GameBoy Sound Table](http://www.devrs.com/gb/files/sndtab.html)  
 [musical_scale_list.xlsx](https://raw.githubusercontent.com/emutyworks/emutyworks.github.io/master/Learning-GB-Programming/sound/musical_scale_list.xlsx)  
 [musical_scale_list.csv](https://raw.githubusercontent.com/emutyworks/emutyworks.github.io/master/Learning-GB-Programming/sound/musical_scale_list.csv)
 
