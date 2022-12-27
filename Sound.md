@@ -4,6 +4,8 @@
 * [Chibiakumas: Lesson P21 - Sound on the Gameboy and GBC](https://www.chibiakumas.com/z80/platform3.php#LessonP21)  
 https://www.youtube.com/watch?v=LCPLGkYJk5M
 * [Pan Docs: Audio](https://gbdev.io/pandocs/Audio.html)
+* [GameBoy Sound Table](http://www.devrs.com/gb/files/sndtab.html)  
+* [Music Note To Frequency Chart](https://mixbutton.com/mixing-articles/music-note-to-frequency-chart/)  
 
 ## Tools
 * [DefleMask](https://www.deflemask.com/)  
@@ -13,7 +15,6 @@ DefleMask is a cross-platform chiptune music tracker. You can produce video game
 [Channel 1 wavelength low](https://gbdev.io/pandocs/Audio_Registers.html#ff13--nr13-channel-1-wavelength-low-write-only)  
 <img src="https://raw.githubusercontent.com/emutyworks/emutyworks.github.io/master/Learning-GB-Programming/sound/musical_scale_list.png"> 
 
-[(source) GameBoy Sound Table](http://www.devrs.com/gb/files/sndtab.html)  
 [musical_scale_list.xlsx](https://raw.githubusercontent.com/emutyworks/emutyworks.github.io/master/Learning-GB-Programming/sound/musical_scale_list.xlsx)  
 [musical_scale_list.csv](https://raw.githubusercontent.com/emutyworks/emutyworks.github.io/master/Learning-GB-Programming/sound/musical_scale_list.csv)
 
