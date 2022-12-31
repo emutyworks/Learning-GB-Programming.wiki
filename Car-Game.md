@@ -4,7 +4,7 @@ This is a game for Game Boy Color that I am currently developing in Assembly lan
 |---|---|
 |[car_game_v08.gbc](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/car_game/rom/car_game_v08.gbc)|Sound Driver test! :D|
 
-[![Learning Game Boy programming: Car Game](https://img.youtube.com/vi/llAzVh-FCS4/0.jpg)](https://www.youtube.com/watch?v=llAzVh-FCS4)
+[![Learning Game Boy programming: Car Game](https://img.youtube.com/vi/s1LUQZPy6Rs/0.jpg)](https://www.youtube.com/watch?v=s1LUQZPy6Rs)
 
 ## Programming
 * Download this file.  
