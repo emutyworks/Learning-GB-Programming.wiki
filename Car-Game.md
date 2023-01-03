@@ -5,7 +5,7 @@ This is a game for Game Boy Color that I am currently developing in Assembly lan
 |[car_game_v09.gbc](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/car_game/rom/car_game_v09.gbc)|Updated Sound Driver, Added Wave duty change function! :D||
 |[car_game_v08.gbc](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/car_game/rom/car_game_v08.gbc)|Sound Driver test.|[YouTube](https://www.youtube.com/watch?v=s1LUQZPy6Rs)|
 
-[![Learning Game Boy programming: Car Game](https://img.youtube.com/vi/s1LUQZPy6Rs/0.jpg)](https://www.youtube.com/watch?v=s1LUQZPy6Rs)
+[![Learning Game Boy programming: Car Game](https://img.youtube.com/vi/iTmc6xH28FM/0.jpg)](https://www.youtube.com/watch?v=iTmc6xH28FM)
 
 ## Programming
 * Download this file.  
