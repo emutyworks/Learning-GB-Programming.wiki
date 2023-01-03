@@ -3,6 +3,8 @@
 I started developing to Game Boy sound driver in assembly.  
 Please check [[Car Game]] source.
 
+<a href="https://twitter.com/emutyworks/status/1610151100862312449"><img src="https://pbs.twimg.com/media/FlhnUNNakAATQY3?format=jpg&name=medium" width="600"></a> 
+
 ## Reference
 * [Chibiakumas: Lesson P21 - Sound on the Gameboy and GBC](https://www.chibiakumas.com/z80/platform3.php#LessonP21)  
 https://www.youtube.com/watch?v=LCPLGkYJk5M
