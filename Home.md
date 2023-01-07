@@ -10,7 +10,7 @@ This is a game for Game Boy Color that I am currently developing in Assembly lan
 |---|---|---|
 |[car_game_v09.gbc](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/car_game/rom/car_game_v09.gbc)|Updated Sound Driver, Added Wave duty change function! :D|[Wiki](https://github.com/emutyworks/Learning-GB-Programming/wiki/Car-Game) / [Source](https://github.com/emutyworks/Learning-GB-Programming/tree/main/car_game)|
 
-[![Learning Game Boy programming: Car Game](https://img.youtube.com/vi/iTmc6xH28FM/0.jpg)](https://www.youtube.com/watch?v=iTmc6xH28FM)
+[![Learning Game Boy programming: Car Game](https://img.youtube.com/vi/ZdQyZTt1Hr8/0.jpg)](https://www.youtube.com/watch?v=ZdQyZTt1Hr8)
 
 ## Learning GB/GBC Programming
 Learning Game Boy programming step by step. Let's start game programming with Assembly language. :D
