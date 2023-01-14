@@ -18,6 +18,7 @@ rgbfix -v -p 0 -C car_game.gbc
 ```
 
 ## Collision detection processing
+Calculate Collision detection data address from the sprite position.  
 [collision.xlsx](https://raw.githubusercontent.com/emutyworks/emutyworks.github.io/master/Learning-GB-Programming/collision/collision.xlsx)
 
 <img src="https://raw.githubusercontent.com/emutyworks/emutyworks.github.io/master/Learning-GB-Programming/collision/collision.png"> 
