@@ -1,3 +1,5 @@
+A test that directly rewrites the background data. :D
+
 ## Programming
 * Download this file.  
 [hardware.inc](https://raw.githubusercontent.com/gbdev/hardware.inc/master/hardware.inc) ([GitHub](https://github.com/gbdev/hardware.inc/blob/master/hardware.inc))  
