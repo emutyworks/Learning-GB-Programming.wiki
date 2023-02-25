@@ -19,7 +19,7 @@ rgbasm -o main.o main.asm
 rgblink -o rotation_object3.gbc main.o
 rgbfix -v -p 0 -C rotation_object3.gbc
 ```
-* Demo version ROM: [rotation_object3.gb](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/rotation_object3/rotation_object3.gbc)  
+* Demo version ROM: [rotation_object3.gbc](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/rotation_object3/rotation_object3.gbc)  
 
 * Result  
 [![Learning Game Boy programming: Rotation of the object 3](https://img.youtube.com/vi/3k40K5-qCnA/0.jpg)](https://www.youtube.com/watch?v=3k40K5-qCnA)
