@@ -16,6 +16,7 @@ Learning GB/GBC Programming
  9. [[Rotation of the object 1]]
  10. [[Rotation of the object 2]]
  11. [[Rotation of the object 3]] (GBC)
+ 12. [[Direct BG Rendering Test 1]]
 
 [[Documents to check first]]  
 
