@@ -35,6 +35,7 @@ Learning Game Boy programming step by step. Let's start game programming with As
 9. [[Rotation of the object 1]]
 10. [[Rotation of the object 2]]
 11. [[Rotation of the object 3]] (GBC)
+12. [[Direct BG Rendering Test 1]]
 
 * [[Edit GBC data]]  
 Edit GBC data with GBTD and GBMB.
