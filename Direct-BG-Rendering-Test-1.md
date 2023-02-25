@@ -3,7 +3,7 @@ A test that directly rewrites the background data. :D
 ## Programming
 * Download this file.  
 [hardware.inc](https://raw.githubusercontent.com/gbdev/hardware.inc/master/hardware.inc) ([GitHub](https://github.com/gbdev/hardware.inc/blob/master/hardware.inc))  
-https://github.com/emutyworks/Learning-GB-Programming/tree/main/DirectBgRenderingTest1
+https://github.com/emutyworks/Learning-GB-Programming/tree/main/DirectBgRenderingTest1  
 [main.asm](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/DirectBgRenderingTest1/main.asm)  
 ```
 rgbasm -o main.o main.asm
