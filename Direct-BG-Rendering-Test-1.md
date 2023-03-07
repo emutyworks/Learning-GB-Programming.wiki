@@ -13,5 +13,4 @@ rgbfix -v -p 0 -C DirectBgRenderingTest1.gbc
 * Demo version ROM: [DirectBgRenderingTest1.gbc](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/DirectBgRenderingTest1/DirectBgRenderingTest1.gbc)  
 
 * Result  
-The video has dropped frames, but the ROM file works smoothly.  
 [![Learning Game Boy programming: Direct BG Rendering Test 1](https://img.youtube.com/vi/XrLUN19dXDI/0.jpg)](https://www.youtube.com/watch?v=XrLUN19dXDI)
