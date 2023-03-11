@@ -1,5 +1,5 @@
 This is a game for Game Boy Color that I am currently developing in Assembly language. :D
-|Demo version ROM|Notes||
+|Demo version ROM|Notes|
 |---|---|
 |[car_game01_v01.gbc](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/car_game01/rom/car_game01_v01.gbc)|Scroll Test. :D|
 
