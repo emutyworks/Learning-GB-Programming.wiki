@@ -6,6 +6,9 @@ This is a game for Game Boy Color that I am currently developing in Assembly lan
 
 [![Learning Game Boy programming: Car Game](https://img.youtube.com/vi/js0z7bjf9l0/0.jpg)](https://www.youtube.com/watch?v=js0z7bjf9l0)
 
+Compressed road data.  
+<img src="https://raw.githubusercontent.com/emutyworks/emutyworks.github.io/master/Learning-GB-Programming/car_game01/compressed_road_data.png">
+
 ## Programming
 * Download this file.  
 [hardware.inc](https://raw.githubusercontent.com/gbdev/hardware.inc/master/hardware.inc) ([GitHub](https://github.com/gbdev/hardware.inc/blob/master/hardware.inc))  
