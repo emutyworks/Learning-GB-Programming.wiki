@@ -4,7 +4,7 @@ This is a game for Game Boy Color that I am currently developing in Assembly lan
 |[car_game_v013.gbc](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/car_game01/rom/car_game_v013.gbc)|Scroll Test 2, Compressed road data! :D||
 |[car_game_v012.gbc](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/car_game01/rom/car_game_v012.gbc)|Scroll Test. :D|[YouTube](https://www.youtube.com/watch?v=Mts6ODB4lCM)|
 
-[![Learning Game Boy programming: Car Game](https://img.youtube.com/vi/Mts6ODB4lCM/0.jpg)](https://www.youtube.com/watch?v=Mts6ODB4lCM)
+[![Learning Game Boy programming: Car Game](https://img.youtube.com/vi/js0z7bjf9l0/0.jpg)](https://www.youtube.com/watch?v=js0z7bjf9l0)
 
 ## Programming
 * Download this file.  
