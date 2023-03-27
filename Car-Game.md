@@ -1,12 +1,11 @@
 This is a game for Game Boy Color that I am currently developing in Assembly language. :D
 
 ## Compress Map Editor  
-Compress Map Editor for Car Game has released! :D  
+Compress Map Editor for Car Game has updated! :D  
 
 Demo:  
 https://emutyworks.github.io/Learning-GB-Programming/map_editor/  
-https://www.youtube.com/watch?v=4bJ3yOmTW50  
-<img src="https://pbs.twimg.com/media/FsOJmhXakAE95jF?format=png&name=small">
+[![Learning Game Boy programming: Compress Map Editor for Car Game](https://img.youtube.com/vi/Sn4o4TxZ0gs/0.jpg)](https://www.youtube.com/watch?v=Sn4o4TxZ0gs)
 
 Compressed road data: Total 10 bytes per row *Compressed road data into quarters! :D  
 <img src="https://raw.githubusercontent.com/emutyworks/emutyworks.github.io/master/Learning-GB-Programming/car_game01/compressed_road_data-2.png">
