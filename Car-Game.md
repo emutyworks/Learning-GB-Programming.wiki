@@ -8,7 +8,7 @@ Demo:
 https://emutyworks.github.io/Learning-GB-Programming/map_editor/  
 https://www.youtube.com/watch?v=Sn4o4TxZ0gs  
 
-<img src="https://pbs.twimg.com/media/FsTdi7YaMAA3diD?format=png&name=small">
+<img src="https://pbs.twimg.com/media/FsTdi7YaMAA3diD?format=png&name=large">
 
 Compressed road data: Total 10 bytes per row *Compressed road data into quarters! :D  
 <img src="https://raw.githubusercontent.com/emutyworks/emutyworks.github.io/master/Learning-GB-Programming/car_game01/compressed_road_data-2.png">
