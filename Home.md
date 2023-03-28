@@ -17,7 +17,7 @@ Demo:
 https://emutyworks.github.io/Learning-GB-Programming/map_editor/  
 https://www.youtube.com/watch?v=Sn4o4TxZ0gs  
 
-<img src="https://pbs.twimg.com/media/FsTdi7YaMAA3diD?format=png&name=small">
+<img src="https://pbs.twimg.com/media/FsTdi7YaMAA3diD?format=png&name=large">
 
 ## Learning GB/GBC Programming
 Learning Game Boy programming step by step. Let's start game programming with Assembly language. :D
