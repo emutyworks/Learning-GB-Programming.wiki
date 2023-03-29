@@ -4,7 +4,7 @@ This is a game for Game Boy Color that I am currently developing in Assembly lan
 ```
 [Change log]
 - Supports editing 32 tiles.
-- Supports Copy Map Part.
+- Supports copy Map Part.
 ```
 Demo:  
 https://emutyworks.github.io/Learning-GB-Programming/map_editor/  
