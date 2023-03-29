@@ -8,9 +8,8 @@ This is a game for Game Boy Color that I am currently developing in Assembly lan
 ```
 Demo:  
 https://emutyworks.github.io/Learning-GB-Programming/map_editor/  
-https://www.youtube.com/watch?v=Sn4o4TxZ0gs  
 
-<img src="https://pbs.twimg.com/media/FsTdi7YaMAA3diD?format=png&name=large">
+[![Learning Game Boy programming: Compress Map Editor for Car Game](https://img.youtube.com/vi/ScssKl34y-U/0.jpg)](https://www.youtube.com/watch?v=ScssKl34y-U)
 
 Compressed road data: Total 10 bytes per row *Compressed road data into quarters! :D  
 <img src="https://raw.githubusercontent.com/emutyworks/emutyworks.github.io/master/Learning-GB-Programming/car_game01/compressed_road_data-2.png">
