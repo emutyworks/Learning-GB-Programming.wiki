@@ -1,9 +1,11 @@
 This is a game for Game Boy Color that I am currently developing in Assembly language. :D
 
-## Compress Map Editor  
-Compress Map Editor for Car Game has updated.  
-*Supports editing 32 tiles! :D    
-
+## Compress Map Editor
+```
+[Change log]
+- Supports editing 32 tiles.
+- Supports Copy Map Part.
+```
 Demo:  
 https://emutyworks.github.io/Learning-GB-Programming/map_editor/  
 https://www.youtube.com/watch?v=Sn4o4TxZ0gs  
