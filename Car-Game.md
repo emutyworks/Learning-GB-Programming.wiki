@@ -5,6 +5,7 @@ This is a game for Game Boy Color that I am currently developing in Assembly lan
 [Change log]
 - Supports editing 32 tiles.
 - Supports copy Map Part.
+- Supported reverse Map Table order.
 ```
 Demo:  
 https://emutyworks.github.io/Learning-GB-Programming/map_editor/  
