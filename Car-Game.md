@@ -17,6 +17,7 @@ Compressed road data: Total 10 bytes per row *Compressed road data into quarters
 
 |Demo version ROM|Notes||
 |---|---|---|
+|[car_game_v015-2.gbc](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/car_game01/rom/car_game_v015-2.gbc)|Fixed map data drawing||
 |[car_game_v015.gbc](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/car_game01/rom/car_game_v015.gbc)|Scroll Test 4 :D||
 |[car_game_v014.gbc](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/car_game01/rom/car_game_v014.gbc)|Scroll Test 3, Compressed road data into quarters! :D|[YouTube](https://www.youtube.com/watch?v=js0z7bjf9l0)|
 
