@@ -3,9 +3,10 @@ This is a game for Game Boy Color that I am currently developing in Assembly lan
 ## Compress Map Editor
 ```
 [Change log]
-- Supports editing 32 tiles.
-- Supports copy Map Part.
+- Supported editing 32 tiles.
+- Supported copy Map Part.
 - Supported reverse Map Table order.
+- Supported editing for 4 maps (32x2x2).
 ```
 Demo:  
 https://emutyworks.github.io/Learning-GB-Programming/map_editor/  
