@@ -16,7 +16,7 @@ rgblink -o car_game01.gbc main.o
 rgbfix -v -p 0 -C car_game01.gbc
 ```
 
-## Compress Map Editor
+## Compress Map Editor for Car Game
 ```
 [Change log]
 - Supported editing 32 tiles.
