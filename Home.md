@@ -15,9 +15,8 @@ This is a game for Game Boy Color that I am currently developing in Assembly lan
 - Compress Map Editor for Car Game  
 Demo:  
 https://emutyworks.github.io/Learning-GB-Programming/map_editor/  
-https://www.youtube.com/watch?v=Sn4o4TxZ0gs  
 
-<img src="https://pbs.twimg.com/media/FsTdi7YaMAA3diD?format=png&name=large">
+[![Learning Game Boy programming: Compress Map Editor for Car Game](https://img.youtube.com/vi/_GRp_rZ686Q/0.jpg)](https://www.youtube.com/watch?v=_GRp_rZ686Q)
 
 ## Learning GB/GBC Programming
 Learning Game Boy programming step by step. Let's start game programming with Assembly language. :D
