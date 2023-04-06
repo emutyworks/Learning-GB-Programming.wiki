@@ -68,7 +68,7 @@ A precise documentation by AntonioND to make a cycle-accurate Game Boy emulator.
 * [OAM DMA tutorial](https://gbdev.gg8.se/wiki/articles/OAM_DMA_tutorial)
 
 ### Assembly 
-* [RGBDS (Rednex Game Boy Development System)](https://rgbds.gbdev.io/docs/v0.6.1/)  
+* [RGBDS (Rednex Game Boy Development System)](https://rgbds.gbdev.io/)  
 RGBDS is a free assembler/linker package for the Game Boy and Game Boy Color.   
 [GBZ80 CPU instruction set description](https://rgbds.gbdev.io/docs/v0.6.1/gbz80.7)
 * [Pan Docs: Instruction Set](https://gbdev.io/pandocs/CPU_Instruction_Set.html)
