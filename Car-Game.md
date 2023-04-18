@@ -2,11 +2,10 @@ This is a game for Game Boy Color that I am currently developing in Assembly lan
 
 |Demo version ROM|Notes||
 |---|---|---|
-|[car_game_v019.gbc](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/car_game01/rom/car_game_v019.gbc)|Collision detection test2, Add enemy car! :D||
-|[car_game_v018.gbc](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/car_game01/rom/car_game_v018.gbc)|Collision detection test.|[YouTube](https://www.youtube.com/watch?v=MpaiFPCZ49Y)|
-|[car_game_v017.gbc](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/car_game01/rom/car_game_v017.gbc)|BG priority test and improved drawing process.|[YouTube](https://www.youtube.com/watch?v=5GPU-yztnK4)|
+|[car_game_v020.gbc](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/car_game01/rom/car_game_v020.gbc)|Collision detection test3, improved drawing process! :D||
+|[car_game_v019.gbc](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/car_game01/rom/car_game_v019.gbc)|Collision detection test2, Add enemy car.|[YouTube](https://www.youtube.com/watch?v=W31UBJJxOTk)|
 
-[![Learning Game Boy programming: Car Game](https://img.youtube.com/vi/W31UBJJxOTk/0.jpg)](https://www.youtube.com/watch?v=W31UBJJxOTk)
+[![Learning Game Boy programming: Car Game](https://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=)
 
 ## Programming
 * Download this file.  
