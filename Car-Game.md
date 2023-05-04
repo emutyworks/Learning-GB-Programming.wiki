@@ -6,7 +6,7 @@ This is a game for Game Boy Color that I am currently developing in Assembly lan
 |[car_game_v022.gbc](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/car_game02/rom/car_game_v022.gbc)|16 directions test 2, Added speed up and speed down.|[YouTube](https://www.youtube.com/watch?v=shKLQSD1EPk)|
 |[car_game_v021.gbc](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/car_game02/rom/car_game_v021.gbc)|16 directions test.|[YouTube](https://www.youtube.com/watch?v=Rz7KhxncvbE)|
 
-[![Learning Game Boy programming: Car Game](https://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=)
+[![Learning Game Boy programming: Car Game](https://img.youtube.com/vi/2I6PiRMl7wI/0.jpg)](https://www.youtube.com/watch?v=2I6PiRMl7wI)
 
 ## Programming
 * Download this file.  
