@@ -8,9 +8,9 @@ Editor to create Sprite/Tile data for Game Boy.
 This is a game for Game Boy Color that I am currently developing in Assembly language. :D  
 |Demo version ROM|Notes||
 |---|---|---|
-|[car_game_v023.gbc](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/car_game02/rom/car_game_v023.gbc)|Adjust rotation behavior and added smoke! :D|[Wiki](https://github.com/emutyworks/Learning-GB-Programming/wiki/Car-Game) / [Source](https://github.com/emutyworks/Learning-GB-Programming/tree/main/car_game02)|
+|[car_game_v024.gbc](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/car_game02/rom/car_game_v024.gbc)|Drift test! :D|[Wiki](https://github.com/emutyworks/Learning-GB-Programming/wiki/Car-Game) / [Source](https://github.com/emutyworks/Learning-GB-Programming/tree/main/car_game02)|
 
-[![Learning Game Boy programming: Car Game](https://img.youtube.com/vi/561ay5wJq6o/0.jpg)](https://www.youtube.com/watch?v=561ay5wJq6o)
+[![Learning Game Boy programming: Car Game](https://img.youtube.com/vi/9EugrRqc0II/0.jpg)](https://www.youtube.com/watch?v=9EugrRqc0II)
 
 - Compress Map Editor for Car Game  
 Demo:  
