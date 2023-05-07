@@ -2,11 +2,10 @@ This is a game for Game Boy Color that I am currently developing in Assembly lan
 
 |Demo version ROM|Notes||
 |---|---|---|
-|[car_game_v023.gbc](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/car_game02/rom/car_game_v023.gbc)|Adjust rotation behavior and added smoke! :D||
-|[car_game_v022.gbc](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/car_game02/rom/car_game_v022.gbc)|16 directions test 2, Added speed up and speed down.|[YouTube](https://www.youtube.com/watch?v=shKLQSD1EPk)|
-|[car_game_v021.gbc](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/car_game02/rom/car_game_v021.gbc)|16 directions test.|[YouTube](https://www.youtube.com/watch?v=Rz7KhxncvbE)|
+|[car_game_v024.gbc](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/car_game02/rom/car_game_v024.gbc)|||
+|[car_game_v023.gbc](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/car_game02/rom/car_game_v023.gbc)|Adjust rotation behavior and added smoke.|[YouTube](https://www.youtube.com/watch?v=561ay5wJq6o)|
 
-[![Learning Game Boy programming: Car Game](https://img.youtube.com/vi/561ay5wJq6o/0.jpg)](https://www.youtube.com/watch?v=561ay5wJq6o)
+[![Learning Game Boy programming: Car Game](https://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=)
 
 ## Programming
 * Download this file.  
