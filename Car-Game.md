@@ -2,10 +2,11 @@ This is a game for Game Boy Color that I am currently developing in Assembly lan
 
 |Demo version ROM|Notes||
 |---|---|---|
-|[car_game_v024.gbc](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/car_game02/rom/car_game_v024.gbc)|Drift test! :D||
+|[car_game_v025.gbc](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/car_game02/rom/car_game_v025.gbc)|Drift test 2! :D||
+|[car_game_v024.gbc](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/car_game02/rom/car_game_v024.gbc)|Drift test.|[YouTube](https://www.youtube.com/watch?v=oirICdvoue8)|
 |[car_game_v023.gbc](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/car_game02/rom/car_game_v023.gbc)|Adjust rotation behavior and added smoke.|[YouTube](https://www.youtube.com/watch?v=561ay5wJq6o)|
 
-[![Learning Game Boy programming: Car Game](https://img.youtube.com/vi/oirICdvoue8/0.jpg)](https://www.youtube.com/watch?v=oirICdvoue8)
+[![Learning Game Boy programming: Car Game](https://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=)
 
 ## Programming
 * Download this file.  
