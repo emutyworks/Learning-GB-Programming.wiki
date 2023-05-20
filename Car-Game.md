@@ -21,22 +21,6 @@ rgblink -o car_game02.gbc main.o
 rgbfix -v -p 0 -C car_game02.gbc
 ```
 
-## Compress Map Editor for Car Game
-```
-[Change log]
-- Supported editing 32 tiles.
-- Supported copy Map Part.
-- Supported reverse Map Table order.
-- Supported editing for 4 maps (32x2x2).
-```
-Demo:  
-https://emutyworks.github.io/Learning-GB-Programming/map_editor/  
-
-[![Learning Game Boy programming: Compress Map Editor for Car Game](https://img.youtube.com/vi/_GRp_rZ686Q/0.jpg)](https://www.youtube.com/watch?v=_GRp_rZ686Q)
-
-Compressed road data: Total 10 bytes per row *Compressed road data into quarters! :D  
-<img src="https://raw.githubusercontent.com/emutyworks/emutyworks.github.io/master/Learning-GB-Programming/car_game01/compressed_road_data-2.png">
-
 # Archive
 |Demo version ROM|Notes||
 |---|---|---|
@@ -54,6 +38,22 @@ rgbasm -o main.o main.asm
 rgblink -o car_game01.gbc main.o
 rgbfix -v -p 0 -C car_game01.gbc
 ```
+
+## Compress Map Editor for Car Game
+```
+[Change log]
+- Supported editing 32 tiles.
+- Supported copy Map Part.
+- Supported reverse Map Table order.
+- Supported editing for 4 maps (32x2x2).
+```
+Demo:  
+https://emutyworks.github.io/Learning-GB-Programming/map_editor/  
+
+[![Learning Game Boy programming: Compress Map Editor for Car Game](https://img.youtube.com/vi/_GRp_rZ686Q/0.jpg)](https://www.youtube.com/watch?v=_GRp_rZ686Q)
+
+Compressed road data: Total 10 bytes per row *Compressed road data into quarters! :D  
+<img src="https://raw.githubusercontent.com/emutyworks/emutyworks.github.io/master/Learning-GB-Programming/car_game01/compressed_road_data-2.png">
 
 |Demo version ROM|Notes||
 |---|---|---|
