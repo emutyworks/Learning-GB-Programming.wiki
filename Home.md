@@ -1,6 +1,8 @@
 * [Twitter Moments (Not updated)](https://twitter.com/i/events/1466346217642754051)
 ->[Tweet](https://twitter.com/emutyworks/status/1603696734831525888)
 ## Related project
+* [GBCMapEditor](https://github.com/emutyworks/GBCMapEditor/wiki)  
+Editor to Tile Maps for Game Boy Color.
 * [GBPixelEditor](https://github.com/emutyworks/GBPixelEditor/wiki)  
 Editor to create Sprite/Tile data for Game Boy.
 
