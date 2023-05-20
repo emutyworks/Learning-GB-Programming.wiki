@@ -2,7 +2,7 @@
 
 [[Car Game]]  
 [[Sound]]  
-[GBCMapEditor](https://github.com/emutyworks/GBCMapEditor/wiki)
+[GBCMapEditor](https://github.com/emutyworks/GBCMapEditor/wiki)  
 [GBPixelEditor](https://github.com/emutyworks/GBPixelEditor/wiki)
 
 Learning GB/GBC Programming  
