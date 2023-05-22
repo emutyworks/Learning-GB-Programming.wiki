@@ -1,7 +1,8 @@
 This is a game for Game Boy Color that I am currently developing in Assembly language. :D
 
 - Related project  
-[GBCMapEditor](https://github.com/emutyworks/GBCMapEditor/wiki) Editor to Tile Maps for Game Boy Color.
+[GBCMapEditor](https://github.com/emutyworks/GBCMapEditor/wiki)  
+Editor to Tile Maps for Game Boy Color.
 
 |Demo version ROM|Notes||
 |---|---|---|
