@@ -10,7 +10,7 @@ Editor to Tile Maps for Game Boy Color.
 |[car_game_v026.gbc](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/car_game02/rom/car_game_v026.gbc)|Scroll test.|[YouTube](https://www.youtube.com/watch?v=HqH-nsoWGQs)|
 |[car_game_v025.gbc](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/car_game02/rom/car_game_v025.gbc)|Drift test 2.|[YouTube](https://www.youtube.com/watch?v=1kl9AbjLgkQ)|
 
-[![Learning Game Boy programming: Car Game](https://img.youtube.com/vi/KEaz-KsiaZU/0.jpg)](https://www.youtube.com/watch?v=KEaz-KsiaZU)
+[![Learning Game Boy programming: Car Game](https://img.youtube.com/vi/AHZnZi7GnNk/0.jpg)](https://www.youtube.com/watch?v=AHZnZi7GnNk)
 
 ## Programming
 * Download this file.  
