@@ -6,7 +6,7 @@ Editor to Tile Maps for Game Boy Color.
 
 |Demo version ROM|Notes||
 |---|---|---|
-|[car_game_v027.gbc](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/car_game02/rom/car_game_v027.gbc)|Scroll test 2! :D||
+|[car_game_v027.gbc](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/car_game02/rom/car_game_v027.gbc)|4-way scroll test! :D||
 |[car_game_v026.gbc](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/car_game02/rom/car_game_v026.gbc)|Scroll test.|[YouTube](https://www.youtube.com/watch?v=HqH-nsoWGQs)|
 |[car_game_v025.gbc](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/car_game02/rom/car_game_v025.gbc)|Drift test 2.|[YouTube](https://www.youtube.com/watch?v=1kl9AbjLgkQ)|
 
