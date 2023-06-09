@@ -12,7 +12,7 @@ This is a game for Game Boy Color that I am currently developing in Assembly lan
 |---|---|---|
 |[car_game_v027.gbc](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/car_game02/rom/car_game_v027.gbc)|4-way scroll test! :D|[Wiki](https://github.com/emutyworks/Learning-GB-Programming/wiki/Car-Game) / [Source](https://github.com/emutyworks/Learning-GB-Programming/tree/main/car_game02)|
 
-[![Learning Game Boy programming: Car Game](https://img.youtube.com/vi/KEaz-KsiaZU/0.jpg)](https://www.youtube.com/watch?v=KEaz-KsiaZU)
+[![Learning Game Boy programming: Car Game](https://img.youtube.com/vi/AHZnZi7GnNk/0.jpg)](https://www.youtube.com/watch?v=AHZnZi7GnNk)
 
 - Compress Map Editor for Car Game  
 Demo:  
