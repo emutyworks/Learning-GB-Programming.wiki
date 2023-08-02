@@ -6,11 +6,11 @@ Editor to Tile Maps for Game Boy Color.
 
 |Demo version ROM|Notes||
 |---|---|---|
-|[car_game_v028.gbc](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/car_game02/rom/car_game_v028.gbc)|Collision detection test! :D||
+|[car_game_v029.gbc](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/car_game02/rom/car_game_v029.gbc)|Collision detection test 2! :D||
+|[car_game_v028.gbc](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/car_game02/rom/car_game_v028.gbc)|Collision detection test.|[YouTube](https://www.youtube.com/watch?v=nRyN0mVTkmk)|
 |[car_game_v027.gbc](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/car_game02/rom/car_game_v027.gbc)|4-way scroll test.|[YouTube](https://www.youtube.com/watch?v=AHZnZi7GnNk)|
-|[car_game_v026.gbc](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/car_game02/rom/car_game_v026.gbc)|Scroll test.|[YouTube](https://www.youtube.com/watch?v=HqH-nsoWGQs)|
 
-[![Learning Game Boy programming: Car Game](https://img.youtube.com/vi/nRyN0mVTkmk/0.jpg)](https://www.youtube.com/watch?v=nRyN0mVTkmk)
+[![Learning Game Boy programming: Car Game](https://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=)
 
 ## Programming
 * Download this file.  
