@@ -6,11 +6,11 @@ Editor to Tile Maps for Game Boy Color.
 
 |Demo version ROM|Notes||
 |---|---|---|
-|[car_game_v030.gbc](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/car_game02/rom/car_game_v030.gbc)|Sprite and BG priority test! :D||
+|[car_game_v031.gbc](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/car_game02/rom/car_game_v031.gbc)|Sprite and BG priority test 2! :D||
 |[car_game_v029.gbc](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/car_game02/rom/car_game_v029.gbc)|Collision detection test 2.|[YouTube](https://www.youtube.com/watch?v=0ahXaAyaYtg)|
 |[car_game_v028.gbc](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/car_game02/rom/car_game_v028.gbc)|Collision detection test.|[YouTube](https://www.youtube.com/watch?v=nRyN0mVTkmk)|
 
-[![Learning Game Boy programming: Car Game](https://img.youtube.com/vi/V0GHG9TbFvk/0.jpg)](https://www.youtube.com/watch?v=V0GHG9TbFvk)
+[![Learning Game Boy programming: Car Game](https://img.youtube.com/vi/w3MzMFB90wY/0.jpg)](https://www.youtube.com/watch?v=w3MzMFB90wY)
 
 ## Programming
 * Download this file.  
