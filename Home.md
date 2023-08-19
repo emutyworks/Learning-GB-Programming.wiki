@@ -3,6 +3,8 @@
 ## Related project
 * [GBCMapEditor](https://github.com/emutyworks/GBCMapEditor/wiki)  
 Editor to Tile Maps for Game Boy Color.
+* [GBAddClockCyclesTool](https://github.com/emutyworks/GBAddClockCyclesTool/wiki)  
+This tool to add clock cycles of CPU (LR35902) to Game Boy assembly code.
 * [GBPixelEditor](https://github.com/emutyworks/GBPixelEditor/wiki)  
 Editor to create Sprite/Tile data for Game Boy.
 
