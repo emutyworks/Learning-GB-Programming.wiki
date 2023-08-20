@@ -1,10 +1,10 @@
 This is a game for Game Boy Color that I am currently developing in Assembly language. :D
 
 - Related project  
-[GBCMapEditor](https://github.com/emutyworks/GBCMapEditor/wiki)  
-Editor to Tile Maps for Game Boy Color.  
 [GBAddClockCyclesTool](https://github.com/emutyworks/GBAddClockCyclesTool/wiki)  
-This tool to add clock cycles of CPU (LR35902) to Game Boy assembly code.
+This tool to add clock cycles of CPU (LR35902) to Game Boy assembly code.  
+[GBCMapEditor](https://github.com/emutyworks/GBCMapEditor/wiki)  
+Editor to Tile Maps for Game Boy Color.
 
 |Demo version ROM|Notes||
 |---|---|---|
