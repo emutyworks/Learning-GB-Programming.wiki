@@ -16,7 +16,7 @@ Editor to Tile Maps for Game Boy Color.
 [hardware.inc](https://raw.githubusercontent.com/gbdev/hardware.inc/master/hardware.inc) ([GitHub](https://github.com/gbdev/hardware.inc/blob/master/hardware.inc))  
 https://github.com/emutyworks/Learning-GB-Programming/tree/main/car_game03  
 ```
-rgbasm -o main.o main.asm
+rgbasm -H -o main.o main.asm
 rgblink -o car_game03.gbc main.o
 rgbfix -v -p 0 -C car_game03.gbc
 ```
