@@ -19,7 +19,7 @@ Editor to Tile Maps for Game Boy Color.
 [![Learning Game Boy programming: Car Game](https://img.youtube.com/vi/-tUHYlUAnBM/0.jpg)](https://www.youtube.com/watch?v=-tUHYlUAnBM)
 
 [Optimized HBlank Handler processing.]  
-<a href="https://pbs.twimg.com/media/F6irdgAasAARu8q?format=png&name=4096x4096"><img src="https://pbs.twimg.com/media/F6irdgAasAARu8q?format=png&name=4096x4096" width="700px"></a>  
+<a target="_blank" href="https://pbs.twimg.com/media/F6irdgAasAARu8q?format=png&name=4096x4096"><img src="https://pbs.twimg.com/media/F6irdgAasAARu8q?format=png&name=4096x4096" width="700px"></a>  
 
 ## Programming
 * Download this file.  
