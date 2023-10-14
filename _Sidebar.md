@@ -1,8 +1,8 @@
 [[Home]]  
 
 [[Car Game]]  
-[GBAddClockCyclesTool](https://github.com/emutyworks/GBAddClockCyclesTool/wiki)  
 [[Sound]]  
+[GBAddClockCyclesTool](https://github.com/emutyworks/GBAddClockCyclesTool/wiki)  
 [GBCMapEditor](https://github.com/emutyworks/GBCMapEditor/wiki)  
 [GBPixelEditor](https://github.com/emutyworks/GBPixelEditor/wiki)
 
