@@ -6,6 +6,8 @@
 [GBCMapEditor](https://github.com/emutyworks/GBCMapEditor/wiki)  
 [GBPixelEditor](https://github.com/emutyworks/GBPixelEditor/wiki)
 
+[[Documents to check first]]  
+
 Learning GB/GBC Programming  
  1. [[Installing Development Tool]]  
  2. [[Move Sprite]]
@@ -19,8 +21,6 @@ Learning GB/GBC Programming
  10. [[Rotation of the object 2]]
  11. [[Rotation of the object 3]]
  12. [[Direct BG Rendering Test 1]]
-
-[[Documents to check first]]  
 
 [[Edit GBC data]]  
 [[Creating Map Data]]  
