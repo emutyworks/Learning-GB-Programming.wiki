@@ -1,5 +1,5 @@
 * [Twitter Moments (Not updated)](https://twitter.com/i/events/1466346217642754051)
-->[Tweet](https://twitter.com/emutyworks/status/1603696734831525888)
+->[Tweet](https://twitter.com/emutyworks/status/1603696734831525888) -> [X Highlights](https://twitter.com/emutyworks/highlights)
 ## Related project
 * [GBCMapEditor](https://github.com/emutyworks/GBCMapEditor/wiki)  
 Editor to Tile Maps for Game Boy Color.
