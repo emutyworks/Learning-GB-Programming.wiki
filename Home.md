@@ -12,8 +12,13 @@ Editor to create Sprite/Tile data for Game Boy.
 This is a game for Game Boy Color that I am currently developing in Assembly language. :D  
 |Demo version ROM|Notes||
 |---|---|---|
-|[car_game_v040.gbc](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/car_game03/rom/car_game_v040.gbc)|Added engine sound and tire dust! :D|[Wiki](https://github.com/emutyworks/Learning-GB-Programming/wiki/Car-Game) / [Source](https://github.com/emutyworks/Learning-GB-Programming/tree/main/car_game03)|
+|[car_game_v041-test01.gbc](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/car_game03/rom/car_game_v041-test01.gbc)|Test to draw curves smoothly! :D||
+|[car_game_v040.gbc](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/car_game03/rom/car_game_v040.gbc)|Added engine sound and tire dust.|[Wiki](https://github.com/emutyworks/Learning-GB-Programming/wiki/Car-Game) / [Source](https://github.com/emutyworks/Learning-GB-Programming/tree/main/car_game03)|
 
+[Ver 0.41-test01]  
+[![Learning Game Boy programming: Car Game](https://img.youtube.com/vi/E6L4QwxMCbc/0.jpg)](https://www.youtube.com/watch?v=E6L4QwxMCbc)  
+
+[Ver 0.40]  
 [![Learning Game Boy programming: Car Game](https://img.youtube.com/vi/epy-bwdxGHA/0.jpg)](https://www.youtube.com/watch?v=epy-bwdxGHA)
 
 ## Learning GB/GBC Programming
