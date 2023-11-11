@@ -15,6 +15,10 @@ This is a game for Game Boy Color that I am currently developing in Assembly lan
 |[car_game_v042-test01.gbc](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/car_game03/rom/car_game_v042-test01.gbc)|Rival car drawing test! :D||
 |[car_game_v041.gbc](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/car_game03/rom/car_game_v041.gbc)|Centrifugal force is applied at the curves! :D|[Wiki](https://github.com/emutyworks/Learning-GB-Programming/wiki/Car-Game) / [Source](https://github.com/emutyworks/Learning-GB-Programming/tree/main/car_game03)|
 
+[Ver 0.42-test01]  
+[![Learning Game Boy programming: Car Game](https://img.youtube.com/vi/UzK0hN5vCMc/0.jpg)](https://www.youtube.com/watch?v=UzK0hN5vCMc)
+
+[Ver 0.41]  
 [![Learning Game Boy programming: Car Game](https://img.youtube.com/vi/vpNG7jLuHV8/0.jpg)](https://www.youtube.com/watch?v=vpNG7jLuHV8)
 
 ## Learning GB/GBC Programming
