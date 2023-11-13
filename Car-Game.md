@@ -8,7 +8,7 @@ Editor to Tile Maps for Game Boy Color.
 
 |Demo version ROM|Notes||
 |---|---|---|
-|[car_game_v042.gbc](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/car_game03/rom/car_game_v042.gbc)|Added Rival car! :D||
+|[car_game_v042.gbc](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/car_game03/rom/car_game_v042.gbc)|Added Rival car! :D|[Source](https://github.com/emutyworks/Learning-GB-Programming/tree/main/car_game03)|
 
 [![Learning Game Boy programming: Car Game](https://img.youtube.com/vi/rScHZj4gGKk/0.jpg)](https://www.youtube.com/watch?v=rScHZj4gGKk)
 
