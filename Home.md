@@ -9,7 +9,7 @@ This tool to add clock cycles of CPU (LR35902) to Game Boy assembly code.
 Editor to create Sprite/Tile data for Game Boy.
 
 ## Car game
-This is a game for Game Boy Color that I am currently developing in Assembly language. :D  
+This is a Game Boy game currently developing in Assembly language. :D  
 |Demo version ROM|Notes||
 |---|---|---|
 |[car_game_v042.gbc](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/car_game03/rom/car_game_v042.gbc)|Added Rival car! :D|[Wiki](https://github.com/emutyworks/Learning-GB-Programming/wiki/Car-Game) / [Source](https://github.com/emutyworks/Learning-GB-Programming/tree/main/car_game03)|
