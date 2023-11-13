@@ -1,4 +1,4 @@
-This is a game for Game Boy Color that I am currently developing in Assembly language. :D
+This is a Game Boy game currently developing in Assembly language. :D
 
 - Related project  
 [GBAddClockCyclesTool](https://github.com/emutyworks/GBAddClockCyclesTool/wiki)  
