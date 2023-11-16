@@ -12,8 +12,13 @@ Editor to create Sprite/Tile data for Game Boy.
 This is a Game Boy game currently developing in Assembly language. :D  
 |Demo version ROM|Notes||
 |---|---|---|
+|[car_game_v043-test01.gbc](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/car_game03/rom/car_game_v043-test01.gbc)|Drawing test of multiple rival cars! :D||
 |[car_game_v042.gbc](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/car_game03/rom/car_game_v042.gbc)|Added Rival car! :D|[Wiki](https://github.com/emutyworks/Learning-GB-Programming/wiki/Car-Game) / [Source](https://github.com/emutyworks/Learning-GB-Programming/tree/main/car_game03)|
 
+[Ver 0.43-test01]  
+[![Learning Game Boy programming: Car Game](https://img.youtube.com/vi/6TLU-YGJIEs/0.jpg)](https://www.youtube.com/watch?v=6TLU-YGJIEs)
+
+[Ver 0.42]  
 [![Learning Game Boy programming: Car Game](https://img.youtube.com/vi/rScHZj4gGKk/0.jpg)](https://www.youtube.com/watch?v=rScHZj4gGKk)
 
 ## Learning GB/GBC Programming
