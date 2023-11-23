@@ -8,12 +8,13 @@ Editor to Tile Maps for Game Boy Color.
 
 |Demo version ROM|Notes||
 |---|---|---|
-|[car_game_v044-test02.gbc](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/car_game03/rom/car_game_v044-test02.gbc)|Added Lap time! :D||
+|[car_game_v044-test03.gbc](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/car_game03/rom/car_game_v044-test03.gbc)|Added Lap time(Fixed curve handling)! :D||
+|[car_game_v044-test02.gbc](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/car_game03/rom/car_game_v044-test02.gbc)|Added Lap time.|[YouTube](https://www.youtube.com/watch?v=slCoCof1-kE)|
 |[car_game_v044-test01.gbc](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/car_game03/rom/car_game_v044-test01.gbc)|Updated rival car counter.|[YouTube](https://www.youtube.com/watch?v=xfMuk3cgkyE)|
 |[car_game_v043.gbc](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/car_game03/rom/car_game_v043.gbc)|Added 4 rival cars and rival car counter.|[Source](https://github.com/emutyworks/Learning-GB-Programming/tree/main/car_game03) / [YouTube](https://www.youtube.com/watch?v=fk9R4LwF5nk)|
 
-[Ver 0.44-test02]  
-[![Learning Game Boy programming: Car Game](https://img.youtube.com/vi/slCoCof1-kE/0.jpg)](https://www.youtube.com/watch?v=slCoCof1-kE)
+[Ver 0.44-test03]  
+[![Learning Game Boy programming: Car Game](https://img.youtube.com/vi/CYr67ikaZ9A/0.jpg)](https://www.youtube.com/watch?v=CYr67ikaZ9A)
 
 ## Programming
 * Download this file.  
