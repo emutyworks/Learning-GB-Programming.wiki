@@ -1,6 +1,8 @@
 This is a Game Boy game currently developing in Assembly language. :D
 
 - Related project  
+[[RunLengthEncodeDecode]]  
+Run-length encode binary data with php and decode it with assembly code.  
 [GBAddClockCyclesTool](https://github.com/emutyworks/GBAddClockCyclesTool/wiki)  
 This tool to add clock cycles of CPU (LR35902) to Game Boy assembly code.  
 [GBCMapEditor](https://github.com/emutyworks/GBCMapEditor/wiki)  
