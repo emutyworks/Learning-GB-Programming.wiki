@@ -4,6 +4,7 @@ Run-length encode binary data with php and decode it with assembly code.
 * [Run-length encoding](https://en.wikipedia.org/wiki/Run-length_encoding)
 
 ## Run-length encoding
+https://github.com/emutyworks/Learning-GB-Programming/tree/main/RunLengthEncodeDecode/RunLengthEncoder.php  
 ```
 Usage:
 php RunLengthEncoder.php <input filename(bin)> <output filename(compression)>
@@ -19,4 +20,4 @@ php RunLengthEncoder.php bg_tile0_1024.bin bg_tile0_compress.bin
 <img src="https://raw.githubusercontent.com/emutyworks/emutyworks.github.io/master/Learning-GB-Programming/RunLengthEncodeDecode/encoding.png"> 
 
 ## Run-length decoding
-https://github.com/emutyworks/Learning-GB-Programming/blob/main/RunLengthEncodeDecode/main.asm#L89C10-L89C10
+https://github.com/emutyworks/Learning-GB-Programming/tree/main/RunLengthEncodeDecode/main.asm#L89C10-L89C10
