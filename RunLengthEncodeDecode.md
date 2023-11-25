@@ -17,3 +17,6 @@ php RunLengthEncoder.php bg_tile0_1024.bin bg_tile0_compress.bin
 |Attributes Data|1024 bytes -> 151 Bytes (15%)|
 
 <img src="https://raw.githubusercontent.com/emutyworks/emutyworks.github.io/master/Learning-GB-Programming/RunLengthEncodeDecode/encoding.png"> 
+
+## Run-length decoding
+https://github.com/emutyworks/Learning-GB-Programming/blob/main/RunLengthEncodeDecode/main.asm#L89C10-L89C10
