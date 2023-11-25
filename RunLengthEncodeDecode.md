@@ -11,4 +11,9 @@ php RunLengthEncoder.php <input filename(bin)> <output filename(compression)>
 Example:
 php RunLengthEncoder.php bg_tile0_1024.bin bg_tile0_compress.bin
 ```
+|Data type|Compression data size|
+|---|---|
+|Tile Maps Data|1024 bytes -> 337 Bytes (33%)|
+|Attributes Data|1024 bytes -> 151 Bytes (15%)|
+
 <img src="https://raw.githubusercontent.com/emutyworks/emutyworks.github.io/master/Learning-GB-Programming/RunLengthEncodeDecode/encoding.png"> 
