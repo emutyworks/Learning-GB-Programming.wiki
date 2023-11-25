@@ -4,7 +4,7 @@
 [[Sound]]  
 [GBAddClockCyclesTool](https://github.com/emutyworks/GBAddClockCyclesTool/wiki)  
 [GBCMapEditor](https://github.com/emutyworks/GBCMapEditor/wiki)  
-[GBPixelEditor](https://github.com/emutyworks/GBPixelEditor/wiki)
+[GBPixelEditor](https://github.com/emutyworks/GBPixelEditor/wiki)  
 [RunLengthEncodeDecode](https://github.com/emutyworks/Learning-GB-Programming/wiki/RunLengthEncodeDecode)
 
 [[Documents to check first]]  
