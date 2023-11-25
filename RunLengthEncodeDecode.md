@@ -3,6 +3,11 @@ Run-length encode binary data with php and decode it with assembly code.
 ## Reference
 * [Run-length encoding](https://en.wikipedia.org/wiki/Run-length_encoding)
 
+## Change log
+```
+- Fixed a bug in RunLengthEncoder.php
+```
+
 ## Run-length encoding
 https://github.com/emutyworks/Learning-GB-Programming/tree/main/RunLengthEncodeDecode/RunLengthEncoder.php  
 ```
