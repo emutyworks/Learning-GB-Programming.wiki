@@ -5,6 +5,7 @@ Run-length encode binary data with php and decode it with assembly code.
 
 ## Change log
 ```
+- Fixed a bug in main.asm(CopyDecompressionData:)
 - Fixed a bug in RunLengthEncoder.php
 ```
 
