@@ -25,5 +25,13 @@ php RunLengthEncoder.php bg_tile0_1024.bin bg_tile0_compress.bin
 
 <img src="https://raw.githubusercontent.com/emutyworks/emutyworks.github.io/master/Learning-GB-Programming/RunLengthEncodeDecode/encoding.png"> 
 
+|(Car Game) Data type|Compression data size|
+|---|---|
+|Sprites Data|2048 bytes -> 634 bytes(%)|
+|Tiles Data|2048 bytes -> 1377 bytes(%)|
+|Tile Maps Data|1024 bytes -> 260 bytes (%)|
+|Attributes Data|1024 bytes -> 154 bytes (%)|
+<img src="https://raw.githubusercontent.com/emutyworks/emutyworks.github.io/master/Learning-GB-Programming/RunLengthEncodeDecode/encoding-2.png"> 
+
 ## Run-length decoding
 https://github.com/emutyworks/Learning-GB-Programming/tree/main/RunLengthEncodeDecode/main.asm#L89C10-L89C10
