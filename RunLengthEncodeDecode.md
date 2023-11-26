@@ -18,7 +18,7 @@ php RunLengthEncoder.php <input filename(bin)> <output filename(compression)>
 Example:
 php RunLengthEncoder.php bg_tile0_1024.bin bg_tile0_compress.bin
 ```
-|(Example: Car Game) Data type|Compression data size|
+|(Compression example: Car Game) Data type|Compression data size|
 |---|---|
 |Tile Maps data|1024 bytes -> 260 bytes (26%)|
 |Attributes data|1024 bytes -> 154 bytes (15%)|
