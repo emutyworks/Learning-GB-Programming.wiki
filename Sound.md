@@ -13,6 +13,10 @@ https://www.youtube.com/watch?v=LCPLGkYJk5M
 ## Tools
 * [DefleMask](https://www.deflemask.com/)  
 DefleMask is a cross-platform chiptune music tracker. You can produce video game music for many soundchips and old school game-consoles and computers. 
+* [HUGETracker](https://nickfa.ro/index.php/HUGETracker)  
+hUGETracker is a music tracker program for the original Game Boy, focused on ease of use, compact output, and embeddability in homebrew Game Boy games.  
+[fortISSimO](https://github.com/ISSOtm/fortISSimO)  
+A speed- and size-focused Game Boy music driver, intended for use with [hUGETracker](https://nickfa.ro/index.php/HUGETracker).
 
 ## Musical Scale
 [Channel wavelength low](https://gbdev.io/pandocs/Audio_Registers.html#ff13--nr13-channel-1-wavelength-low-write-only)  
