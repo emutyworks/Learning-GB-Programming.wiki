@@ -87,6 +87,10 @@ With the Gameboy Tile Designer ("GBTD"), you can draw tiles which you can incorp
 With the Gameboy Map Builder ("GBMB"), you can make maps which you can incorporate in your own Gameboy productions.
 * [Aseprite](https://aseprite.org/)  
 Aseprite lets you create 2D animations for videogames. From sprites, to pixel-art, retro style graphics, and whatever you like about the 8-bit and 16-bit era.
+* [HUGETracker](https://nickfa.ro/index.php/HUGETracker)  
+hUGETracker is a music tracker program for the original Game Boy, focused on ease of use, compact output, and embeddability in homebrew Game Boy games.  
+[fortISSimO](https://github.com/ISSOtm/fortISSimO)  
+A speed- and size-focused Game Boy music driver, intended for use with [hUGETracker](https://nickfa.ro/index.php/HUGETracker).
 * [DefleMask](https://www.deflemask.com/)  
 DefleMask is a cross-platform chiptune music tracker. You can produce video game music for many soundchips and old school game-consoles and computers.  
 [-DeflemaskGBVGM-](https://github.com/Pegmode/-DeflemaskGBVGM-)  
