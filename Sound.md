@@ -12,7 +12,10 @@ https://www.youtube.com/watch?v=LCPLGkYJk5M
 
 ## Tools
 * [DefleMask](https://www.deflemask.com/)  
-DefleMask is a cross-platform chiptune music tracker. You can produce video game music for many soundchips and old school game-consoles and computers. 
+DefleMask is a cross-platform chiptune music tracker. You can produce video game music for many soundchips and old school game-consoles and computers.   
+[-DeflemaskGBVGM-](https://github.com/Pegmode/-DeflemaskGBVGM-)  
+Custom Deflemask .vgm based playback engine for the Nintendo Game Boy. Now the official Deflemask ROM exporter.  
+[Specs for DMF (DefleMask Module Format, for DefleMask v1.0.0 and above)](https://www.deflemask.com/DMF_SPECS.txt)
 * [HUGETracker](https://nickfa.ro/index.php/HUGETracker)  
 hUGETracker is a music tracker program for the original Game Boy, focused on ease of use, compact output, and embeddability in homebrew Game Boy games.  
 [fortISSimO](https://github.com/ISSOtm/fortISSimO)  
