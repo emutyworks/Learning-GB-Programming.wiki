@@ -10,15 +10,12 @@ Editor to create Sprite/Tile data for Game Boy.
 
 ## Car game
 This is a Game Boy game currently developing in Assembly language. :D  
-|Demo version ROM|Notes||
-|---|---|---|
-|[car_game_v044-test03.gbc](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/car_game03/rom/car_game_v044-test03.gbc)|Added Lap time(Fixed curve handling)! :D||
-|[car_game_v044-test02.gbc](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/car_game03/rom/car_game_v044-test02.gbc)|Added Lap time.|[YouTube](https://www.youtube.com/watch?v=slCoCof1-kE)|
-|[car_game_v044-test01.gbc](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/car_game03/rom/car_game_v044-test01.gbc)|Updated rival car counter.|[YouTube](https://www.youtube.com/watch?v=xfMuk3cgkyE)|
-|[car_game_v043.gbc](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/car_game03/rom/car_game_v043.gbc)|Added 4 rival cars and rival car counter.|[Wiki](https://github.com/emutyworks/Learning-GB-Programming/wiki/Car-Game) / [Source](https://github.com/emutyworks/Learning-GB-Programming/tree/main/car_game03) / [YouTube](https://www.youtube.com/watch?v=fk9R4LwF5nk)|
 
-[Ver 0.44-test03]  
-[![Learning Game Boy programming: Car Game](https://img.youtube.com/vi/CYr67ikaZ9A/0.jpg)](https://www.youtube.com/watch?v=CYr67ikaZ9A)
+|Demo version ROM||
+|---|---|
+|[car_game_v044.gbc](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/car_game03/rom/car_game_v044.gbc)|[Source](https://github.com/emutyworks/Learning-GB-Programming/tree/main/car_game03)|
+
+[![Learning Game Boy programming: Car Game](https://img.youtube.com/vi/nawXbR_-l2Q/0.jpg)](https://www.youtube.com/watch?v=nawXbR_-l2Q)
 
 ## Learning GB/GBC Programming
 Learning Game Boy programming step by step. Let's start game programming with Assembly language. :D
