@@ -10,7 +10,7 @@ Editor to Tile Maps for Game Boy Color.
 
 # Car Game
 [Change log]
-- Compress data with run-length encoding.
+- Compressed data with run-length encoding.
 - Added Lap time.
 - Updated rival car counter.
 
