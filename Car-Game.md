@@ -10,7 +10,7 @@ Editor to Tile Maps for Game Boy Color.
 
 ##
 [Change log]
-- Compressed data with run-length encoding.
+- [Compressed data with run-length encoding.](https://github.com/emutyworks/Learning-GB-Programming/wiki/RunLengthEncodeDecode)
 - Added Lap time.
 - Updated rival car counter.
 
