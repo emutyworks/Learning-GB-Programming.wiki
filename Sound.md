@@ -15,13 +15,7 @@ https://www.youtube.com/watch?v=LCPLGkYJk5M
 DefleMask is a cross-platform chiptune music tracker. You can produce video game music for many soundchips and old school game-consoles and computers.   
 
 ## Analysis DefleMask Data
-Specs for DMF (DefleMask Module Format, for DefleMask v1.0.0 and above)  
-https://www.deflemask.com/DMF_SPECS.txt
-
-Decompressed and display a .DMF file compressed with zlib. (*I've only implemented it halfway.)  
-https://github.com/emutyworks/Learning-GB-Programming/tree/main/AnalysisDefleMaskData
-
-<img src="https://raw.githubusercontent.com/emutyworks/emutyworks.github.io/master/Learning-GB-Programming/sound/AnalysisDefleMaskData-1.png">
+This topic has been moved [here](https://github.com/emutyworks/Learning-GB-Programming/wiki/AnalysisDefleMaskData).
 
 ## Convert DefleMask sound data to Assembly
 <img src="https://raw.githubusercontent.com/emutyworks/emutyworks.github.io/master/Learning-GB-Programming/sound/volume_envelope.png">  
