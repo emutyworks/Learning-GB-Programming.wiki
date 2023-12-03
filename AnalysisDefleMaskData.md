@@ -10,10 +10,8 @@ Example:
 php AnalysisDefleMaskData.php test.dmf test.bin
 ```
 
-## Analysis DefleMask Data
 Specs for DMF (DefleMask Module Format, for DefleMask v1.0.0 and above)  
 https://www.deflemask.com/DMF_SPECS.txt
-
 
 <img src="https://raw.githubusercontent.com/emutyworks/emutyworks.github.io/master/Learning-GB-Programming/sound/AnalysisDefleMaskData-1.png">
 
