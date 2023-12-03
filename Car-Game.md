@@ -1,6 +1,8 @@
 This is a Game Boy game currently developing in Assembly language. :D
 
 - Related project  
+[[AnalysisDefleMaskData]]  
+Decompressed and display a .DMF file compressed with zlib.  
 [[RunLengthEncodeDecode]]  
 Run-length encode binary data with php and decode it with assembly code.  
 [GBAddClockCyclesTool](https://github.com/emutyworks/GBAddClockCyclesTool/wiki)  
