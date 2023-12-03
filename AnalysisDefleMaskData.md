@@ -4,7 +4,7 @@ Decompressed and display a .DMF file compressed with zlib.
 
 ## Plans
 ```
-- I plan to create a low-function, lightweight sound driver using assembler.
+- I plan to create a low-function, lightweight sound driver using assembler. :D
 ```
 
 ## Source
