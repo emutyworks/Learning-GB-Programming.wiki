@@ -1,4 +1,4 @@
-Decompressed and display a .DMF file compressed with zlib. Tools being developed for Game Boy. :D  
+Decompressed and display a .DMF file compressed with zlib. :D  
 
 [Analysis result sample](https://github.com/emutyworks/Learning-GB-Programming/wiki/AnalysisDefleMaskData-Sample)
 
