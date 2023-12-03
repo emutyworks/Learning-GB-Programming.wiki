@@ -1,5 +1,7 @@
 Decompressed and display a .DMF file compressed with zlib.  
 
+[Analysis result sample](https://github.com/emutyworks/Learning-GB-Programming/wiki/AnalysisDefleMaskData-Sample)
+
 ## Source
 https://github.com/emutyworks/Learning-GB-Programming/tree/main/AnalysisDefleMaskData
 ```
