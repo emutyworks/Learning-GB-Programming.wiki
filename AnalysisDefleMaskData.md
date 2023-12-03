@@ -4,7 +4,7 @@ Decompressed and display a .DMF file compressed with zlib. Tools being developed
 
 ## Plans
 ```
-- I plan to create a low-function, lightweight sound driver using assembler. :D
+- I plan to develop a low-performance, lightweight sound driver for Game Boy. :D
 ```
 
 ## Source
