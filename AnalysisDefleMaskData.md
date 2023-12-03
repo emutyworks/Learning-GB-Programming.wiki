@@ -2,6 +2,15 @@ Decompressed and display a .DMF file compressed with zlib.
 
 [Analysis result sample](https://github.com/emutyworks/Learning-GB-Programming/wiki/AnalysisDefleMaskData-Sample)
 
+## Change log
+```
+- Released the function to unzip and display DMF files.
+```
+## Plans
+```
+- I plan to create a low-function, lightweight sound driver using assembler.
+```
+
 ## Source
 https://github.com/emutyworks/Learning-GB-Programming/tree/main/AnalysisDefleMaskData
 ```
