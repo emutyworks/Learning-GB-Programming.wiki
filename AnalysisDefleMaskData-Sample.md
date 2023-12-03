@@ -1,4 +1,4 @@
-[[AnalysisDefleMaskData]] Sample Data  
+[[AnalysisDefleMaskData]] Analysis result sample.  
 Decompressed and display a .DMF file compressed with zlib.
 ```
 *This tool only targets SYSTEM_GAMEBOY (SYSTEM_SET = 0x04)
