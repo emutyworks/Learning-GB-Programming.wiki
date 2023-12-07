@@ -1,11 +1,8 @@
-Decompressed and display a .DMF file compressed with zlib. :D  
+Decompressed and display a .DMF file compressed with zlib.  
 
-[Analysis result sample](https://github.com/emutyworks/Learning-GB-Programming/wiki/AnalysisDefleMaskData-Sample)
-
-## Plans
-```
-- I plan to develop a low-performance, lightweight sound driver for Game Boy. :D
-```
+- Related project  
+[[SoundDriver]]  
+Sound driver for Game Boy developed in Assembly language.
 
 ## Source
 https://github.com/emutyworks/Learning-GB-Programming/tree/main/AnalysisDefleMaskData
@@ -16,6 +13,7 @@ php AnalysisDefleMaskData.php <input filename(dmf)> <output filename(bin)>
 Example:
 php AnalysisDefleMaskData.php test.dmf test.bin
 ```
+[Analysis result sample](https://github.com/emutyworks/Learning-GB-Programming/wiki/AnalysisDefleMaskData-Sample)
 
 Specs for DMF (DefleMask Module Format, for DefleMask v1.0.0 and above)  
 https://www.deflemask.com/DMF_SPECS.txt
