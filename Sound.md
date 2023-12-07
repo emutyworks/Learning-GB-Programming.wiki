@@ -1,4 +1,4 @@
-I started developing to Game Boy sound driver in assembly. Please check [[SoundDriver]]. :D  
+I started developing to Game Boy sound driver in Assembly language. Please check [[SoundDriver]]. :D  
 
 ## Reference
 * [Chibiakumas: Lesson P21 - Sound on the Gameboy and GBC](https://www.chibiakumas.com/z80/platform3.php#LessonP21)  
