@@ -1,4 +1,4 @@
-This is a Game Boy game currently developing in Assembly language. :D
+This is a Game Boy game currently developing in Assembly language.
 
 - Related project  
 [[SoundDriver]]  
