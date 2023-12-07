@@ -1,4 +1,4 @@
-Sound driver for Game Boy developed in Assembly language.
+I started developing to Game Boy sound driver in Assembly language.
 
 - Related project  
 [[AnalysisDefleMaskData]]  
