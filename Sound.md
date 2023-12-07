@@ -1,4 +1,4 @@
-I started developing to New Game Boy sound driver in assembly. Comming soon, Please check [[AnalysisDefleMaskData]] :D.  
+I started developing to New Game Boy sound driver in assembly. Please check [[SoundDriver]]. :D  
 
 *Old Version [Source](https://github.com/emutyworks/Learning-GB-Programming/tree/main/car_game) | [YouTube](https://www.youtube.com/watch?v=ZdQyZTt1Hr8)
 
