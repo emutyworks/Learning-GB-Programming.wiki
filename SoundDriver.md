@@ -1,4 +1,4 @@
-I started developing to Game Boy sound driver in Assembly language. 
+Sound driver for Game Boy developed in Assembly language.
 |Demo version ROM||
 |---|---|
 |[sound_driver_v01.gbc](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/SoundDriver/rom/sound_driver_v01.gb)|Started development, this is a test that makes a sound! :D|
