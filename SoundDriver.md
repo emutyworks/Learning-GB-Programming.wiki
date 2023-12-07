@@ -18,6 +18,12 @@ rgblink -o sound_driver.gb main.o
 rgbfix -v -p 0 sound_driver.gb
 ```
 
+## Analysis DefleMask Data
+Decompressed and display a .DMF file compressed with zlib. Please check [[AnalysisDefleMaskData]].
+
+## Convert DefleMask sound data to Assembly
+<img src="https://raw.githubusercontent.com/emutyworks/emutyworks.github.io/master/Learning-GB-Programming/sound/volume_envelope.png">  
+
 ## Musical Scale
 [Channel wavelength low](https://gbdev.io/pandocs/Audio_Registers.html#ff13--nr13-channel-1-wavelength-low-write-only)  
 <img src="https://raw.githubusercontent.com/emutyworks/emutyworks.github.io/master/Learning-GB-Programming/sound/musical_scale_list.png"> 
