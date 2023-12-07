@@ -18,4 +18,8 @@ rgblink -o sound_driver.gb main.o
 rgbfix -v -p 0 sound_driver.gb
 ```
 
-*Old Version [Source](https://github.com/emutyworks/Learning-GB-Programming/tree/main/car_game) | [YouTube](https://www.youtube.com/watch?v=ZdQyZTt1Hr8)
+## Musical Scale
+[Channel wavelength low](https://gbdev.io/pandocs/Audio_Registers.html#ff13--nr13-channel-1-wavelength-low-write-only)  
+<img src="https://raw.githubusercontent.com/emutyworks/emutyworks.github.io/master/Learning-GB-Programming/sound/musical_scale_list.png"> 
+
+[musical_scale_list.xlsx](https://raw.githubusercontent.com/emutyworks/emutyworks.github.io/master/Learning-GB-Programming/sound/musical_scale_list.xlsx)  
