@@ -1,7 +1,5 @@
-*I've just started analyzing it, and I'll be adding information little by little. :D
-
-I started developing to Game Boy sound driver in assembly.  
-Please check [[Car Game]] source.
+I started developing to New Game Boy sound driver in assembly. Comming soon, Please check [[AnalysisDefleMaskData]] :D.  
+*[Old Version source](https://github.com/emutyworks/Learning-GB-Programming/tree/main/car_game)
 
 ## Reference
 * [Chibiakumas: Lesson P21 - Sound on the Gameboy and GBC](https://www.chibiakumas.com/z80/platform3.php#LessonP21)  
@@ -13,9 +11,6 @@ https://www.youtube.com/watch?v=LCPLGkYJk5M
 ## Tools
 * [DefleMask](https://www.deflemask.com/)  
 DefleMask is a cross-platform chiptune music tracker. You can produce video game music for many soundchips and old school game-consoles and computers.   
-
-## Analysis DefleMask Data
-This topic has been moved [here](https://github.com/emutyworks/Learning-GB-Programming/wiki/AnalysisDefleMaskData).
 
 ## Convert DefleMask sound data to Assembly
 <img src="https://raw.githubusercontent.com/emutyworks/emutyworks.github.io/master/Learning-GB-Programming/sound/volume_envelope.png">  
