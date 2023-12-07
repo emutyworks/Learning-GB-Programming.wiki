@@ -10,7 +10,7 @@ https://github.com/emutyworks/Learning-GB-Programming/tree/main/SoundDriver
 ```
 rgbasm -o main.o main.asm
 rgblink -o sound_driver.gb main.o
-rgbfix -v -p 0 gb_sound_driver.gb
+rgbfix -v -p 0 sound_driver.gb
 ```
 
 *Old Version [Source](https://github.com/emutyworks/Learning-GB-Programming/tree/main/car_game) | [YouTube](https://www.youtube.com/watch?v=ZdQyZTt1Hr8)
