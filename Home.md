@@ -1,15 +1,15 @@
 * [Twitter Moments](https://twitter.com/i/events/1466346217642754051)
 ->[Tweet](https://twitter.com/emutyworks/status/1603696734831525888) -> [X Highlights](https://twitter.com/emutyworks/highlights)
 ## Related project
-[[SoundDriver]]  
+* [[SoundDriver]]  
 Sound driver for Game Boy developed in Assembly language.  
-[[AnalysisDefleMaskData]]  
+* [[AnalysisDefleMaskData]]  
 Decompressed and display a .DMF file compressed with zlib.  
-[[RunLengthEncodeDecode]]  
+* [[RunLengthEncodeDecode]]  
 Run-length encode binary data with php and decode it with assembly code.  
-[GBAddClockCyclesTool](https://github.com/emutyworks/GBAddClockCyclesTool/wiki)  
+* [GBAddClockCyclesTool](https://github.com/emutyworks/GBAddClockCyclesTool/wiki)  
 This tool to add clock cycles of CPU (LR35902) to Game Boy assembly code.  
-[GBCMapEditor](https://github.com/emutyworks/GBCMapEditor/wiki)  
+* [GBCMapEditor](https://github.com/emutyworks/GBCMapEditor/wiki)  
 Editor to Tile Maps for Game Boy Color.
 
 ## Car game
