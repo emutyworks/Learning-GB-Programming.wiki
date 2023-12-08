@@ -11,6 +11,7 @@ Decompressed and display a .DMF file compressed with zlib.
 
 ## Change log
 ```
+- Started DefleMask .DMF file convert test.
 - Started development, this is a test that makes a sound.
 ```
 
