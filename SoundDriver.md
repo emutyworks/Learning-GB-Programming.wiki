@@ -8,6 +8,11 @@ Decompressed and display a .DMF file compressed with zlib.
 |---|---|
 |[sound_driver_v01.gbc](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/SoundDriver/rom/sound_driver_v01.gb)|Started development, this is a test that makes a sound.|
 
+## Change log
+```
+- Started development, this is a test that makes a sound.
+```
+
 ## Programming
 * Download this file.  
 [hardware.inc](https://raw.githubusercontent.com/gbdev/hardware.inc/master/hardware.inc) ([GitHub](https://github.com/gbdev/hardware.inc/blob/master/hardware.inc))  
