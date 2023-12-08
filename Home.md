@@ -12,7 +12,7 @@ This tool to add clock cycles of CPU (LR35902) to Game Boy assembly code.
 [GBCMapEditor](https://github.com/emutyworks/GBCMapEditor/wiki)  
 Editor to Tile Maps for Game Boy Color.
 
-## Car game
+## Car Game
 This is a Game Boy game currently developing in Assembly language. :D  
 
 |Demo version ROM||
