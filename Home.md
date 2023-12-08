@@ -3,8 +3,7 @@
 - Related project  
 [[SoundDriver]]  
 Sound driver for Game Boy developed in Assembly language.  
-[[AnalysisDefleMaskData]]  
-Decompressed and display a .DMF file compressed with zlib.  
+(AnalysisDefleMaskData: Decompressed and display a .DMF file compressed with zlib.)  
 [[RunLengthEncodeDecode]]  
 Run-length encode binary data with php and decode it with assembly code.  
 [GBAddClockCyclesTool](https://github.com/emutyworks/GBAddClockCyclesTool/wiki)  
