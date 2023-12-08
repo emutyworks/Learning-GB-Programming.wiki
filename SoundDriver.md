@@ -23,6 +23,19 @@ rgblink -o sound_driver.gb main.o
 rgbfix -v -p 0 sound_driver.gb
 ```
 
+## Conver to DefleMask .DMF file
+https://github.com/emutyworks/Learning-GB-Programming/tree/main/SoundDriver/tools
+```
+Usage:
+php convDMF2Hex.php <input filename(dmf)>
+
+Example:
+php convDMF2Hex.php test.dmf
+```
+
+<img src="https://raw.githubusercontent.com/emutyworks/emutyworks.github.io/master/Learning-GB-Programming/SoundDriver/convDMF2Hex-1.png"> 
+
+
 ## Reference
 * [Chibiakumas: Lesson P21 - Sound on the Gameboy and GBC](https://www.chibiakumas.com/z80/platform3.php#LessonP21)  
 https://www.youtube.com/watch?v=LCPLGkYJk5M
