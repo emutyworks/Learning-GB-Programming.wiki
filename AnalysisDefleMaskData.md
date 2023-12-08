@@ -5,7 +5,7 @@ Decompressed and display a .DMF file compressed with zlib.
 Sound driver for Game Boy developed in Assembly language.
 
 ## Source
-https://github.com/emutyworks/Learning-GB-Programming/tree/main/AnalysisDefleMaskData
+https://github.com/emutyworks/Learning-GB-Programming/tree/main/SoundDriver/tools
 ```
 Usage:
 php AnalysisDefleMaskData.php <input filename(dmf)> <output filename(bin)>
