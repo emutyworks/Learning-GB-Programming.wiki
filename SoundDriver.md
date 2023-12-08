@@ -29,7 +29,7 @@ https://www.youtube.com/watch?v=LCPLGkYJk5M
 [Channel wavelength low](https://gbdev.io/pandocs/Audio_Registers.html#ff13--nr13-channel-1-wavelength-low-write-only)  
 <img src="https://raw.githubusercontent.com/emutyworks/emutyworks.github.io/master/Learning-GB-Programming/sound/musical_scale_list.png"> 
 
-[musical_scale_list.xlsx](https://raw.githubusercontent.com/emutyworks/emutyworks.github.io/master/Learning-GB-Programming/sound/musical_scale_list.xlsx)  
+[musical_scale_list.xlsx](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/SoundDriver/resource/musical_scale_list.xlsx)  
 
 ## Tools
 * [DefleMask](https://www.deflemask.com/)  
