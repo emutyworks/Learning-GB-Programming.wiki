@@ -9,6 +9,16 @@ Decompressed and display a .DMF file compressed with zlib.
 |[sound_driver_v02.gbc](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/SoundDriver/rom/sound_driver_v02.gb)|DefleMask .DMF file convert test.|
 |[sound_driver_v01.gbc](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/SoundDriver/rom/sound_driver_v01.gb)|Started development, this is a test that makes a sound.|
 
+```
+[SoundDriver specifications] 
+Range that can be set for SoundDriver.
+
+- Number of scales: 64 out of 72 scales.
+- Scale range: C2-B7
+
+*This is the planned specification, it is subject to change.
+```
+
 ## Change log
 ```
 - Started DefleMask .DMF file convert test. (Currently scales can be converted)
@@ -24,6 +34,7 @@ rgbasm -o main.o main.asm
 rgblink -o sound_driver.gb main.o
 rgbfix -v -p 0 sound_driver.gb
 ```
+
 
 ## Conver to DefleMask .DMF file
 https://github.com/emutyworks/Learning-GB-Programming/tree/main/SoundDriver/tools  
