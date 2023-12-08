@@ -1,8 +1,5 @@
 Decompressed and display a .DMF file compressed with zlib.  
-
-- Related project  
-[[SoundDriver]]  
-Sound driver for Game Boy developed in Assembly language.
+*Please refer to [[SoundDriver]] for the latest information.
 
 ## Source
 https://github.com/emutyworks/Learning-GB-Programming/tree/main/SoundDriver/tools
