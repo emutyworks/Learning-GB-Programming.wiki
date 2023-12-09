@@ -35,6 +35,9 @@ Range that can be set for SoundDriver.
 ```
 <img src="https://raw.githubusercontent.com/emutyworks/emutyworks.github.io/master/Learning-GB-Programming/SoundDriver/convDMF2Hex-1.png"> 
 
+* [DefleMask](https://www.deflemask.com/)  
+DefleMask is a cross-platform chiptune music tracker. You can produce video game music for many soundchips and old school game-consoles and computers. 
+
 ## Programming
 * Download this file.  
 [hardware.inc](https://raw.githubusercontent.com/gbdev/hardware.inc/master/hardware.inc) ([GitHub](https://github.com/gbdev/hardware.inc/blob/master/hardware.inc))  
@@ -57,10 +60,6 @@ https://www.youtube.com/watch?v=LCPLGkYJk5M
 <img src="https://raw.githubusercontent.com/emutyworks/emutyworks.github.io/master/Learning-GB-Programming/sound/musical_scale_list.png"> 
 
 [musical_scale_list.xlsx](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/SoundDriver/resource/musical_scale_list.xlsx)  
-
-## Tools
-* [DefleMask](https://www.deflemask.com/)  
-DefleMask is a cross-platform chiptune music tracker. You can produce video game music for many soundchips and old school game-consoles and computers. 
 
 ## Convert DefleMask sound data to Assembly
 <img src="https://raw.githubusercontent.com/emutyworks/emutyworks.github.io/master/Learning-GB-Programming/sound/volume_envelope.png">  
