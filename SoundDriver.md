@@ -6,14 +6,13 @@ Decompressed and display a .DMF file compressed with zlib.
 
 |Demo version ROM||
 |---|---|
-|[sound_driver_v03.gbc](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/SoundDriver/rom/sound_driver_v03.gb)|DefleMask .DMF file convert test. (Converted Scale/Volume)|
+|[sound_driver_v03.gbc](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/SoundDriver/rom/sound_driver_v03.gb)|DefleMask .DMF file convert test. (Converted Scale and Volume)|
 |[sound_driver_v02.gbc](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/SoundDriver/rom/sound_driver_v02.gb)|DefleMask .DMF file convert test. (Converted Scale)|
 |[sound_driver_v01.gbc](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/SoundDriver/rom/sound_driver_v01.gb)|Started development, this is a test that makes a sound.|
 
 ## Change log
 ```
-- Fixed a bug in convDMF2Hex.php. 
-- Started DefleMask .DMF file convert test. (Currently scales can be converted)
+- Started DefleMask .DMF file convert test. (Converted Scale and Volume)
 - Started development, this is a test that makes a sound.
 ```
 
