@@ -35,7 +35,7 @@ Range that can be set for SoundDriver.
 ```
 <img src="https://raw.githubusercontent.com/emutyworks/emutyworks.github.io/master/Learning-GB-Programming/SoundDriver/convDMF2Hex-1.png"> 
 
-* [DefleMask](https://www.deflemask.com/)  
+[DefleMask](https://www.deflemask.com/)  
 DefleMask is a cross-platform chiptune music tracker. You can produce video game music for many soundchips and old school game-consoles and computers. 
 
 ## Programming
