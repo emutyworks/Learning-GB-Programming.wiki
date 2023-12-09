@@ -11,6 +11,7 @@ Decompressed and display a .DMF file compressed with zlib.
 
 ## Change log
 ```
+- Fixed a bug in convDMF2Hex.php. 
 - Started DefleMask .DMF file convert test. (Currently scales can be converted)
 - Started development, this is a test that makes a sound.
 ```
