@@ -8,6 +8,10 @@ Decompressed and display a .DMF file compressed with zlib.
 |---|---|---|
 |[sound_driver_v04.gbc](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/SoundDriver/rom/sound_driver_v04.gb)|DefleMask .DMF file convert test. (Converted Scale/Volume/Empty)|[YouTube](https://www.youtube.com/watch?v=hUyoitz9GYY)|
 
+## Plan
+```
+- I plan to develop a low-performance, lightweight sound driver. :D
+```
 ## Change log
 ```
 - Started DefleMask .DMF file convert test. (Converted Scale/Volume/Empty)
