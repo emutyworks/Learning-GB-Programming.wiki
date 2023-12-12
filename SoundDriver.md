@@ -13,6 +13,18 @@ Decompressed and display a .DMF file compressed with zlib.
 - I plan to develop a low-performance, lightweight sound driver. :D
 ```
 
+## SoundDriver specifications
+```
+Range that can be set for SoundDriver:
+- Number of scales: 64 out of 72 scales.
+- Scale range: C2-B7
+
+Resources consume:
+Scales Table: WRAM 128 bytes
+
+*This is the planned specification, it is subject to change.
+```
+
 ## Change log
 ```
 - Started DefleMask .DMF file convert test. (Converted Scale/Volume/Empty)
@@ -30,13 +42,8 @@ php convDMF2Hex.php test.dmf
 
 Creating "musical_scale_tbl.inc" and "sound_data_tbl.inc".
 ```
-```
-[SoundDriver specifications] 
-Range that can be set for SoundDriver.
-- Number of scales: 64 out of 72 scales.
-- Scale range: C2-B7
-*This is the planned specification, it is subject to change.
-```
+<img src="https://raw.githubusercontent.com/emutyworks/emutyworks.github.io/master/Learning-GB-Programming/SoundDriver/convDMF2Hex-2.png"> 
+
 <img src="https://raw.githubusercontent.com/emutyworks/emutyworks.github.io/master/Learning-GB-Programming/SoundDriver/convDMF2Hex-1.png"> 
 
 [DefleMask](https://www.deflemask.com/)  
