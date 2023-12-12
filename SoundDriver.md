@@ -27,6 +27,7 @@ Scales Table: WRAM 128 bytes
 
 ## Change log
 ```
+- Compressed Musical scale table.
 - Started DefleMask .DMF file convert test. (Converted Scale/Volume/Empty)
 - Started development, this is a test that makes a sound.
 ```
