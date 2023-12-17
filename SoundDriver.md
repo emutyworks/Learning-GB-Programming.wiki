@@ -1,4 +1,4 @@
-Sound driver for Game Boy developed in Assembly language. I plan to develop a low-performance, lightweight sound driver.
+Sound driver for Game Boy developed in Assembly language. (Convert DefleMask .DMF file to sound data)
 
 |Demo version ROM|||
 |---|---|---|
@@ -6,6 +6,8 @@ Sound driver for Game Boy developed in Assembly language. I plan to develop a lo
 |[sound_driver_v04.gbc](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/SoundDriver/rom/sound_driver_v04.gb)|DefleMask .DMF file convert test. (Converted Scale/Volume/Empty)||
 
 ```
+*I plan to develop a low-performance, lightweight sound driver.
+
 [SoundDriver specifications]
 Range that can be set for SoundDriver:
 - Number of scales: 72 scales
