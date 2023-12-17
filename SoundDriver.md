@@ -1,8 +1,5 @@
 Sound driver for Game Boy developed in Assembly language. I plan to develop a low-performance, lightweight sound driver. :D
 
-- Related project  
-[[AnalysisDefleMaskData]] Decompressed and display a .DMF file compressed with zlib. 
-
 ```
 [SoundDriver specifications]
 Range that can be set for SoundDriver:
@@ -41,6 +38,7 @@ Creating "musical_scale_tbl.inc" and "sound_data_tbl.inc".
 <img src="https://raw.githubusercontent.com/emutyworks/emutyworks.github.io/master/Learning-GB-Programming/SoundDriver/convDMF2Hex-3.png"> 
 
 [Converted DefleMask .DMF file to assembly code]  
+[[AnalysisDefleMaskData]] Decompressed and display a .DMF file compressed with zlib. 
 <img src="https://raw.githubusercontent.com/emutyworks/emutyworks.github.io/master/Learning-GB-Programming/SoundDriver/convDMF2Hex-1.png"> 
 
 [DefleMask](https://www.deflemask.com/)  
