@@ -1,5 +1,10 @@
 Sound driver for Game Boy developed in Assembly language. I plan to develop a low-performance, lightweight sound driver. :D
 
+|Demo version ROM|||
+|---|---|---|
+|[sound_driver_v05.gbc](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/SoundDriver/rom/sound_driver_v05.gb)|Compressed Sound data table. (Test compress 96 bytes to 22 bytes)|[YouTube](https://www.youtube.com/watch?v=Icuds7385_U)|
+|[sound_driver_v04.gbc](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/SoundDriver/rom/sound_driver_v04.gb)|DefleMask .DMF file convert test. (Converted Scale/Volume/Empty)||
+
 ```
 [SoundDriver specifications]
 Range that can be set for SoundDriver:
@@ -18,10 +23,6 @@ WRAM usage:
 - Started DefleMask .DMF file convert test. (Converted Scale/Volume/Empty)
 - Started development, this is a test that makes a sound.
 ```
-|Demo version ROM|||
-|---|---|---|
-|[sound_driver_v05.gbc](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/SoundDriver/rom/sound_driver_v05.gb)|Compressed Sound data table. (Test compress 96 bytes to 22 bytes)|[YouTube](https://www.youtube.com/watch?v=Icuds7385_U)|
-|[sound_driver_v04.gbc](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/SoundDriver/rom/sound_driver_v04.gb)|DefleMask .DMF file convert test. (Converted Scale/Volume/Empty)||
 
 ## Conver to DefleMask .DMF file
 https://github.com/emutyworks/Learning-GB-Programming/tree/main/SoundDriver/tools  
