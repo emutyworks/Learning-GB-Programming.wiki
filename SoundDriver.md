@@ -33,7 +33,7 @@ php convDMF2Hex.php <input filename(dmf)>
 Example:
 php convDMF2Hex.php test.dmf
 
-Creating "musical_scale_tbl.inc" and "sound_data_tbl.inc".
+Creating "sound_data_tbl.inc".
 ```
 [Compressed Sound data table]  
 <img src="https://raw.githubusercontent.com/emutyworks/emutyworks.github.io/master/Learning-GB-Programming/SoundDriver/convDMF2Hex-3.png"> 
