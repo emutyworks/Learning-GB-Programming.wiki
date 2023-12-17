@@ -16,11 +16,12 @@ Decompressed and display a .DMF file compressed with zlib.
 ## SoundDriver specifications
 ```
 Range that can be set for SoundDriver:
-- Number of scales: 64 out of 72 scales.
+- Number of scales: 72 scales
 - Scale range: C2-B7
 
-Resources consume:
-Scales Table: WRAM 128 bytes
+WRAM usage:
+- Scales table: 145 bytes
+- Sound Data: 2 bytes for 1 note
 
 *This is the planned specification, it is subject to change.
 ```
