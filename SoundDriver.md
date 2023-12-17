@@ -9,13 +9,10 @@ Decompressed and display a .DMF file compressed with zlib.
 |[sound_driver_v05.gbc](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/SoundDriver/rom/sound_driver_v05.gb)|Compressed Sound data table. (Test compress 96 bytes to 22 bytes)|[YouTube](https://www.youtube.com/watch?v=Icuds7385_U)|
 |[sound_driver_v04.gbc](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/SoundDriver/rom/sound_driver_v04.gb)|DefleMask .DMF file convert test. (Converted Scale/Volume/Empty)||
 
-## Plan
 ```
-- I plan to develop a low-performance, lightweight sound driver. :D
-```
+I plan to develop a low-performance, lightweight sound driver. :D
 
-## SoundDriver specifications
-```
+[SoundDriver specifications]
 Range that can be set for SoundDriver:
 - Number of scales: 72 scales
 - Scale range: C2-B7
@@ -25,10 +22,8 @@ WRAM usage:
 - Sound Data: 2 bytes for 1 note
 
 *This is the planned specification, it is subject to change.
-```
 
-## Change log
-```
+[Change log]
 - Compressed Sound data table.
 - Compressed Musical scale table.
 - Started DefleMask .DMF file convert test. (Converted Scale/Volume/Empty)
