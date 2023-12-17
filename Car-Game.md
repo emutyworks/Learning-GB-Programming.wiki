@@ -2,8 +2,7 @@ This is a Game Boy game currently developing in Assembly language.
 
 - Related project  
 [[SoundDriver]]  
-Sound driver for Game Boy developed in Assembly language.  
-(AnalysisDefleMaskData: Decompressed and display a .DMF file compressed with zlib.)  
+Sound driver for Game Boy developed in Assembly language. (Convert DefleMask .DMF file to sound data)  
 [[RunLengthEncodeDecode]]  
 Run-length encode binary data with php and decode it with assembly code.  
 [GBAddClockCyclesTool](https://github.com/emutyworks/GBAddClockCyclesTool/wiki)  
