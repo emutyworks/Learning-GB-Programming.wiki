@@ -20,10 +20,8 @@ WRAM usage:
 *This is the planned specification, it is subject to change.
 
 [Change log]
-- Compressed Sound data table.
-- Compressed Musical scale table.
+- Compressed Sound and Musical scale data table.
 - Started DefleMask .DMF file convert test. (Converted Scale/Volume/Empty)
-- Started development, this is a test that makes a sound.
 ```
 
 ## Conver to DefleMask .DMF file
