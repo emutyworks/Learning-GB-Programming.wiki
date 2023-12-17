@@ -28,6 +28,7 @@ WRAM usage:
 
 ## Change log
 ```
+- Compressed Sound data table.
 - Compressed Musical scale table.
 - Started DefleMask .DMF file convert test. (Converted Scale/Volume/Empty)
 - Started development, this is a test that makes a sound.
@@ -44,8 +45,8 @@ php convDMF2Hex.php test.dmf
 
 Creating "musical_scale_tbl.inc" and "sound_data_tbl.inc".
 ```
-[Compressed Musical scale table]  
-<img src="https://raw.githubusercontent.com/emutyworks/emutyworks.github.io/master/Learning-GB-Programming/SoundDriver/convDMF2Hex-2.png"> 
+[Compressed Sound data table]  
+<img src="https://raw.githubusercontent.com/emutyworks/emutyworks.github.io/master/Learning-GB-Programming/SoundDriver/convDMF2Hex-3.png"> 
 
 [Converted DefleMask .DMF file to assembly code]  
 <img src="https://raw.githubusercontent.com/emutyworks/emutyworks.github.io/master/Learning-GB-Programming/SoundDriver/convDMF2Hex-1.png"> 
