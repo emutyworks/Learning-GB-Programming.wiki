@@ -31,7 +31,7 @@ Usage:
 php convDMF2Hex.php <input filename(dmf)>
 
 Example:
-php convDMF2Hex.php test.dmf
+php tools/convDMF2Hex.php tools/test.dmf
 
 Creating "sound_data_tbl.inc".
 ```
