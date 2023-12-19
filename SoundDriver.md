@@ -2,7 +2,16 @@ Sound driver for Game Boy developed in Assembly language. (Convert DefleMask .DM
 
 |Demo version ROM|||
 |---|---|---|
-|[sound_driver_v05.gbc](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/SoundDriver/rom/sound_driver_v05.gb)|Compressed Sound data table. (Test compress 96 bytes to 22 bytes)|[YouTube](https://www.youtube.com/watch?v=Icuds7385_U)|
+|[sound_driver_v05.gbc](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/SoundDriver/rom/sound_driver_v05.gb)|Compressed Sound data table. (Test compress 96 bytes to 22 bytes)|[Source](https://github.com/emutyworks/Learning-GB-Programming/tree/main/SoundDriver) /  [YouTube](https://www.youtube.com/watch?v=Icuds7385_U)|
+
+* Download this file.  
+[hardware.inc](https://raw.githubusercontent.com/gbdev/hardware.inc/master/hardware.inc) ([GitHub](https://github.com/gbdev/hardware.inc/blob/master/hardware.inc))  
+https://github.com/emutyworks/Learning-GB-Programming/tree/main/SoundDriver
+```
+rgbasm -o main.o main.asm
+rgblink -o sound_driver.gb main.o
+rgbfix -v -p 0 sound_driver.gb
+```
 
 <img src="https://raw.githubusercontent.com/emutyworks/emutyworks.github.io/master/Learning-GB-Programming/SoundDriver/convDMF2Hex-3.png"> 
 
@@ -106,16 +115,6 @@ https://www.youtube.com/watch?v=LCPLGkYJk5M
 * [Music Note To Frequency Chart](https://mixbutton.com/mixing-articles/music-note-to-frequency-chart/)  
 * [DefleMask](https://www.deflemask.com/)  
 DefleMask is a cross-platform chiptune music tracker. You can produce video game music for many soundchips and old school game-consoles and computers. 
-
-## Programming
-* Download this file.  
-[hardware.inc](https://raw.githubusercontent.com/gbdev/hardware.inc/master/hardware.inc) ([GitHub](https://github.com/gbdev/hardware.inc/blob/master/hardware.inc))  
-https://github.com/emutyworks/Learning-GB-Programming/tree/main/SoundDriver
-```
-rgbasm -o main.o main.asm
-rgblink -o sound_driver.gb main.o
-rgbfix -v -p 0 sound_driver.gb
-```
 
 ## Convert DefleMask sound data to Assembly
 <img src="https://raw.githubusercontent.com/emutyworks/emutyworks.github.io/master/Learning-GB-Programming/sound/volume_envelope.png">
