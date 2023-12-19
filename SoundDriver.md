@@ -64,14 +64,45 @@ ld a,%76xxxxxx ; - Wave Pattern Duty (00:12.5% 01:25% 10:50% 11:75%)
      %xx543210 ; SoundLength - Sound length data (# 0-63)
 ldh [rAUD1LEN],a
 ```
-[Specs for DMF (DefleMask Module Format, for DefleMask v1.0.0 and above)](https://www.deflemask.com/DMF_SPECS.txt)  
-[Pan Docs: Audio Registers](https://gbdev.io/pandocs/Audio_Registers.html)  
-[hardware.inc: Gameboy Hardware definitions](https://github.com/gbdev/hardware.inc/tree/master)
+
+<img src="https://raw.githubusercontent.com/emutyworks/emutyworks.github.io/master/Learning-GB-Programming/sound/musical_scale_list.png"> 
+
+[GameBoy Sound Table](http://www.devrs.com/gb/files/sndtab.html) ([musical_scale_list.xlsx](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/SoundDriver/resource/musical_scale_list.xlsx)
+)  
+[Pan Docs: Channel wavelength low](https://gbdev.io/pandocs/Audio_Registers.html#ff13--nr13-channel-1-wavelength-low-write-only)  
+```
+[PATTERNS_DATA][SQ1][0][PATTERN_MATRIX] => Array
+(
+  [0] => Array
+    (
+      [NoteForThisIndex] => 0100
+      [OctaveForThisIndex] => 0100
+      [VolumeForThisIndex] => 0100
+    )
+)
+
+; [Envelope]
+ld a,%7654xxxx ; VolumeForThisIndex - Initial value of envelope
+ldh [rAUD1ENV],a
+
+; NoteForThisIndex + OctaveForThisIndex -> GameBoy Sound Table
+ld a,%76543210
+ldh [rAUD1LOW],a ; Frequency low byte
+ld a,%xxxxx210
+ldh [rAUD1HIGH],a ; Frequency high byte
+
+- Reference
+Specs for DMF (DefleMask Module Format, for DefleMask v1.0.0 and above)
+https://www.deflemask.com/DMF_SPECS.txt
+Pan Docs: Audio Registers
+https://gbdev.io/pandocs/Audio_Registers.html
+hardware.inc: Gameboy Hardware definitions
+https://github.com/gbdev/hardware.inc/tree/master
+```
 
 ## Reference
 * [Chibiakumas: Lesson P21 - Sound on the Gameboy and GBC](https://www.chibiakumas.com/z80/platform3.php#LessonP21)  
 https://www.youtube.com/watch?v=LCPLGkYJk5M
-* [GameBoy Sound Table](http://www.devrs.com/gb/files/sndtab.html)  
 * [Music Note To Frequency Chart](https://mixbutton.com/mixing-articles/music-note-to-frequency-chart/)  
 * [DefleMask](https://www.deflemask.com/)  
 DefleMask is a cross-platform chiptune music tracker. You can produce video game music for many soundchips and old school game-consoles and computers. 
@@ -85,12 +116,6 @@ rgbasm -o main.o main.asm
 rgblink -o sound_driver.gb main.o
 rgbfix -v -p 0 sound_driver.gb
 ```
-
-## Musical Scale
-[Channel wavelength low](https://gbdev.io/pandocs/Audio_Registers.html#ff13--nr13-channel-1-wavelength-low-write-only)  
-<img src="https://raw.githubusercontent.com/emutyworks/emutyworks.github.io/master/Learning-GB-Programming/sound/musical_scale_list.png"> 
-
-[musical_scale_list.xlsx](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/SoundDriver/resource/musical_scale_list.xlsx)  
 
 ## Convert DefleMask sound data to Assembly
 <img src="https://raw.githubusercontent.com/emutyworks/emutyworks.github.io/master/Learning-GB-Programming/sound/volume_envelope.png">
