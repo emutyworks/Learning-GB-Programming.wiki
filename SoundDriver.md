@@ -36,7 +36,7 @@ I plan to develop a low-performance, lightweight sound driver.
 - Started DefleMask .DMF file convert test. (Converted Scale/Volume/Empty)
 ```
 
-## Conver to DefleMask .DMF file
+## Converting data in DefleMask .DMF file to assembly code
 https://github.com/emutyworks/Learning-GB-Programming/tree/main/SoundDriver/tools  
 ```
 Usage:
