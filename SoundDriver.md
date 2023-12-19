@@ -4,21 +4,25 @@ Sound driver for Game Boy developed in Assembly language. (Convert DefleMask .DM
 |---|---|---|
 |[sound_driver_v05.gbc](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/SoundDriver/rom/sound_driver_v05.gb)|Compressed Sound data table. (Test compress 96 bytes to 22 bytes)|[YouTube](https://www.youtube.com/watch?v=Icuds7385_U)|
 
-```
-*I plan to develop a low-performance, lightweight sound driver.
+<img src="https://raw.githubusercontent.com/emutyworks/emutyworks.github.io/master/Learning-GB-Programming/SoundDriver/convDMF2Hex-3.png"> 
 
-[SoundDriver specifications]
-Range that can be set for SoundDriver:
+## Specifications
+```
+I plan to develop a low-performance, lightweight sound driver.
+
+[Range that can be set for SoundDriver]
 - Number of scales: 72 scales
 - Scale range: C2-B7
 
-WRAM usage:
+[WRAM usage]
 - Scales table: 145 bytes
 - Sound Data: 2 bytes for 1 note
 
 *This is the planned specification, it is subject to change.
+```
 
-[Change log]
+## Change log
+```
 - Compressed Sound and Musical scale data table.
 - Started DefleMask .DMF file convert test. (Converted Scale/Volume/Empty)
 ```
@@ -34,15 +38,10 @@ php tools/convDMF2Hex.php tools/test.dmf
 
 Creating "sound_data_tbl.inc".
 ```
-[Compressed Sound data table]  
-<img src="https://raw.githubusercontent.com/emutyworks/emutyworks.github.io/master/Learning-GB-Programming/SoundDriver/convDMF2Hex-3.png"> 
 
 [Converted DefleMask .DMF file to assembly code]  
 [[AnalysisDefleMaskData]] Decompressed and display a .DMF file compressed with zlib. 
 <img src="https://raw.githubusercontent.com/emutyworks/emutyworks.github.io/master/Learning-GB-Programming/SoundDriver/convDMF2Hex-1.png"> 
-
-[DefleMask](https://www.deflemask.com/)  
-DefleMask is a cross-platform chiptune music tracker. You can produce video game music for many soundchips and old school game-consoles and computers. 
 
 ## Programming
 * Download this file.  
@@ -60,6 +59,8 @@ https://www.youtube.com/watch?v=LCPLGkYJk5M
 * [Pan Docs: Audio](https://gbdev.io/pandocs/Audio.html)
 * [GameBoy Sound Table](http://www.devrs.com/gb/files/sndtab.html)  
 * [Music Note To Frequency Chart](https://mixbutton.com/mixing-articles/music-note-to-frequency-chart/)  
+* [DefleMask](https://www.deflemask.com/)  
+DefleMask is a cross-platform chiptune music tracker. You can produce video game music for many soundchips and old school game-consoles and computers. 
 
 ## Musical Scale
 [Channel wavelength low](https://gbdev.io/pandocs/Audio_Registers.html#ff13--nr13-channel-1-wavelength-low-write-only)  
