@@ -3,7 +3,6 @@ Sound driver for Game Boy developed in Assembly language. (Convert DefleMask .DM
 |Demo version ROM|||
 |---|---|---|
 |[sound_driver_v05.gbc](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/SoundDriver/rom/sound_driver_v05.gb)|Compressed Sound data table. (Test compress 96 bytes to 22 bytes)|[YouTube](https://www.youtube.com/watch?v=Icuds7385_U)|
-|[sound_driver_v04.gbc](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/SoundDriver/rom/sound_driver_v04.gb)|DefleMask .DMF file convert test. (Converted Scale/Volume/Empty)||
 
 ```
 *I plan to develop a low-performance, lightweight sound driver.
