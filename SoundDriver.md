@@ -40,8 +40,9 @@ Creating "sound_data_tbl.inc".
 ```
 <img src="https://raw.githubusercontent.com/emutyworks/emutyworks.github.io/master/Learning-GB-Programming/SoundDriver/convDMF2Hex-1.png">  
 
-## 
-[Analysis results of DefleMask .DMF file](https://github.com/emutyworks/Learning-GB-Programming/wiki/AnalysisDefleMaskData-Sample)  
+## Result of converting data in DefleMask .DMF file to assembly code
+*This is the result of the current analysis and may be incorrect. We will publish the program code soon.  
+Please check [Analysis results of DefleMask .DMF file](https://github.com/emutyworks/Learning-GB-Programming/wiki/AnalysisDefleMaskData-Sample)  
 <img src="https://raw.githubusercontent.com/emutyworks/emutyworks.github.io/master/Learning-GB-Programming/SoundDriver/volume_envelope.png">  
 ```
 [INSTRUMENTS_DATA][0][PER_SYSTEM_DATA]=> Array
