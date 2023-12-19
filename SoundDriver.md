@@ -38,10 +38,37 @@ php tools/convDMF2Hex.php tools/test.dmf
 
 Creating "sound_data_tbl.inc".
 ```
+<img src="https://raw.githubusercontent.com/emutyworks/emutyworks.github.io/master/Learning-GB-Programming/SoundDriver/convDMF2Hex-1.png">  
 
-[Converted DefleMask .DMF file to assembly code]  
-[[AnalysisDefleMaskData]] Decompressed and display a .DMF file compressed with zlib. 
-<img src="https://raw.githubusercontent.com/emutyworks/emutyworks.github.io/master/Learning-GB-Programming/SoundDriver/convDMF2Hex-1.png"> 
+## 
+[Analysis results of DefleMask .DMF file](https://github.com/emutyworks/Learning-GB-Programming/wiki/AnalysisDefleMaskData-Sample)  
+<img src="https://raw.githubusercontent.com/emutyworks/emutyworks.github.io/master/Learning-GB-Programming/SoundDriver/volume_envelope.png">  
+```
+[INSTRUMENTS_DATA][0][PER_SYSTEM_DATA]=> Array
+(
+  [EnvelopeVolume] => 9
+  [EnvelopeDirection] => 1
+  [EnvelopeLength] => 3
+  [SoundLength] => 49
+(
+
+; [Envelope]
+ld a,%7654xxxx ; EnvelopeVolume - Initial value of envelope
+     %xxxx3xxx ; EnvelopeDirection - Envelope 1:UP/0:DOWN 
+     %xxxxx210 ; EnvelopeLength - Number of envelope sweep (# 0-7)
+ldh [rAUD1ENV],a
+
+; [Sound length/Wave pattern duty]
+ld a,%76xxxxxx ; - Wave Pattern Duty (00:12.5% 01:25% 10:50% 11:75%)
+     %xx543210 ; SoundLength - Sound length data (# 0-63)
+ldh [rAUD1LEN],a
+```
+Specs for DMF (DefleMask Module Format, for DefleMask v1.0.0 and above)  
+https://www.deflemask.com/DMF_SPECS.txt  
+Pan Docs: Audio Registers  
+https://gbdev.io/pandocs/Audio_Registers.html  
+hardware.inc: Gameboy Hardware definitions  
+https://github.com/gbdev/hardware.inc/tree/master
 
 ## Programming
 * Download this file.  
@@ -56,7 +83,6 @@ rgbfix -v -p 0 sound_driver.gb
 ## Reference
 * [Chibiakumas: Lesson P21 - Sound on the Gameboy and GBC](https://www.chibiakumas.com/z80/platform3.php#LessonP21)  
 https://www.youtube.com/watch?v=LCPLGkYJk5M
-* [Pan Docs: Audio](https://gbdev.io/pandocs/Audio.html)
 * [GameBoy Sound Table](http://www.devrs.com/gb/files/sndtab.html)  
 * [Music Note To Frequency Chart](https://mixbutton.com/mixing-articles/music-note-to-frequency-chart/)  
 * [DefleMask](https://www.deflemask.com/)  
