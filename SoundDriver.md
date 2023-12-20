@@ -1,8 +1,10 @@
-Sound driver for Game Boy developed in Assembly language. (Convert DefleMask .DMF file to sound data)
+Sound driver for Game Boy developed in Assembly language. (Generate sound data from DefleMask .DMF file)
 
 |Demo version ROM|||
 |---|---|---|
 |[sound_driver_v05.gbc](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/SoundDriver/rom/sound_driver_v05.gb)|Compressed Sound data table. (Test compress 96 bytes to 22 bytes)|[Source](https://github.com/emutyworks/Learning-GB-Programming/tree/main/SoundDriver) /  [YouTube](https://www.youtube.com/watch?v=Icuds7385_U)|
+
+*Ver 0.5 has a flaw in the specifications. It is currently being corrected.  
 
 * Download this file.  
 [hardware.inc](https://raw.githubusercontent.com/gbdev/hardware.inc/master/hardware.inc) ([GitHub](https://github.com/gbdev/hardware.inc/blob/master/hardware.inc))  
@@ -33,10 +35,10 @@ I plan to develop a low-performance, lightweight sound driver.
 ## Change log
 ```
 - Compressed Sound and Musical scale data table.
-- Started DefleMask .DMF file convert test. (Converted Scale/Volume/Empty)
+- Started a test to generate sound data from DefleMask .DMF file. (Generated Scale/Volume/Empty)
 ```
 
-## Converting data in DefleMask .DMF file to assembly code
+## Generate Assembly code from DefleMask .DMF file
 https://github.com/emutyworks/Learning-GB-Programming/tree/main/SoundDriver/tools  
 ```
 Usage:
@@ -45,11 +47,11 @@ php convDMF2Hex.php <input filename(dmf)>
 Example:
 php tools/convDMF2Hex.php tools/test.dmf
 
-Creating "sound_data_tbl.inc".
+*Generating "sound_data_tbl.inc".
 ```
 <img src="https://raw.githubusercontent.com/emutyworks/emutyworks.github.io/master/Learning-GB-Programming/SoundDriver/convDMF2Hex-1.png">  
 
-## Result of converting data in DefleMask .DMF file to assembly code
+## Result of generating assembly code from DefleMask .DMF file
 *This is the result of the current analysis and may be incorrect. We will publish the program code soon.  
 Please check [Analysis results of DefleMask .DMF file](https://github.com/emutyworks/Learning-GB-Programming/wiki/AnalysisDefleMaskData-Sample)  
 <img src="https://raw.githubusercontent.com/emutyworks/emutyworks.github.io/master/Learning-GB-Programming/SoundDriver/volume_envelope.png">  
@@ -85,8 +87,8 @@ ldh [rAUD1LEN],a
   [0] => Array
     (
       [NoteForThisIndex] => 0100
-      [OctaveForThisIndex] => 0100
-      [VolumeForThisIndex] => 0100
+      [OctaveForThisIndex] => 0100 (NoteForThisIndex:0000 + OctaveForThisIndex:0000 = Empty)
+      [VolumeForThisIndex] => 0100 (ffff = Empty)
     )
 )
 
@@ -116,5 +118,5 @@ https://www.youtube.com/watch?v=LCPLGkYJk5M
 * [DefleMask](https://www.deflemask.com/)  
 DefleMask is a cross-platform chiptune music tracker. You can produce video game music for many soundchips and old school game-consoles and computers. 
 
-## Convert DefleMask sound data to Assembly
+## Convert DefleMask sound data to Assembly code
 <img src="https://raw.githubusercontent.com/emutyworks/emutyworks.github.io/master/Learning-GB-Programming/sound/volume_envelope.png">
