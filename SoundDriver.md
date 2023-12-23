@@ -2,9 +2,7 @@ Sound driver for Game Boy developed in Assembly language. (Generate sound data f
 
 |Demo version ROM|||
 |---|---|---|
-|[sound_driver_v05.gbc](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/SoundDriver/rom/sound_driver_v05.gb)|Compressed Sound data table. (Test compress 96 bytes to 22 bytes)|[Source](https://github.com/emutyworks/Learning-GB-Programming/tree/main/SoundDriver) /  [YouTube](https://www.youtube.com/watch?v=Icuds7385_U)|
-
-*Ver 0.5 has a flaw in the specifications. It is currently being corrected.  
+|[sound_driver_v06.gbc](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/SoundDriver/rom/sound_driver_v06.gb)|Generate sound data from DefleMask .DMF file. (Generated Envelope/Octave/Empty/Volume/Note)|[Source](https://github.com/emutyworks/Learning-GB-Programming/tree/main/SoundDriver) /  [YouTube](https://www.youtube.com/watch?v=Icuds7385_U)|
 
 * Download this file.  
 [hardware.inc](https://raw.githubusercontent.com/gbdev/hardware.inc/master/hardware.inc) ([GitHub](https://github.com/gbdev/hardware.inc/blob/master/hardware.inc))  
@@ -26,16 +24,19 @@ I plan to develop a low-performance, lightweight sound driver.
 - Scale range: C2-B7
 
 [WRAM usage]
-- Scales table: 145 bytes
-- Sound Data: 2 bytes for 1 note
+- Scales table: 144 bytes
+- Status: 3 bytes
+- Sound Data: 1 bytes for 1 note
+[HRAM usage]
+- Status: 1 byte
 
 *This is the planned specification, it is subject to change.
 ```
 
 ## Change log
 ```
+- Generate sound data from DefleMask .DMF file. (Generated Envelope/Octave/Empty/Volume/Note)
 - Compressed Sound and Musical scale data table.
-- Started a test to generate sound data from DefleMask .DMF file. (Generated Scale/Volume/Empty)
 ```
 
 ## Generate Assembly code from DefleMask .DMF file
@@ -66,7 +67,7 @@ Please check [Analysis results of DefleMask .DMF file](https://github.com/emutyw
 
 ; [Envelope]
 ld a,%7654xxxx ; EnvelopeVolume - Initial value of envelope
-     %xxxx3xxx ; EnvelopeDirection - Envelope 1:UP/0:DOWN 
+     %xxxx3xxx ; EnvelopeDirection - Envelope 1:UP/0:DOWN
      %xxxxx210 ; EnvelopeLength - Number of envelope sweep (# 0-7)
 ldh [rAUD1ENV],a
 
