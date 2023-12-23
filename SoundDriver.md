@@ -12,8 +12,11 @@ rgbasm -o main.o main.asm
 rgblink -o sound_driver.gb main.o
 rgbfix -v -p 0 sound_driver.gb
 ```
+[Total 25 bytes of data, Uses 23 bytes of WRAM]  
+<img src="https://raw.githubusercontent.com/emutyworks/emutyworks.github.io/master/Learning-GB-Programming/SoundDriver/convDMF2Hex-4.png"> 
 
 <img src="https://raw.githubusercontent.com/emutyworks/emutyworks.github.io/master/Learning-GB-Programming/SoundDriver/convDMF2Hex-3.png"> 
+
 
 ## Specifications
 ```
