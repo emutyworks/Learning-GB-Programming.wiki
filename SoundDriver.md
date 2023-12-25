@@ -2,8 +2,14 @@ Sound driver for Game Boy developed in Assembly language. (Generate sound data f
 
 |Demo version ROM|||
 |---|---|---|
-|[sound_driver_v06.gbc](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/SoundDriver/rom/sound_driver_v06.gb)|Cut WRAM usage in half! :D (Generated Envelope/Octave/Empty/Volume/Note) |[Source](https://github.com/emutyworks/Learning-GB-Programming/tree/main/SoundDriver) /  [YouTube](https://www.youtube.com/watch?v=JzkwKMh2foY)|
-
+|[sound_driver_v07.gbc](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/SoundDriver/rom/sound_driver_v07.gb)|RAM is no longer used when playing song data! :D|[Source](https://github.com/emutyworks/Learning-GB-Programming/tree/main/SoundDriver)|
+|[sound_driver_v06.gbc](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/SoundDriver/rom/sound_driver_v06.gb)|Cut WRAM usage in half. (Generated Envelope/Octave/Empty/Volume/Note) |[YouTube](https://www.youtube.com/watch?v=JzkwKMh2foY)|
+```
+Ver 0.7 ROM 25 Bytes/No uses RAM < New! :D
+Ver 0.6 ROM 25 Bytes/RAM 23 bytes
+Ver 0.5 ROM 22 Bytes/RAM 96 bytes
+Ver 0.4 ROM 96 bytes
+```
 * Download this file.  
 [hardware.inc](https://raw.githubusercontent.com/gbdev/hardware.inc/master/hardware.inc) ([GitHub](https://github.com/gbdev/hardware.inc/blob/master/hardware.inc))  
 https://github.com/emutyworks/Learning-GB-Programming/tree/main/SoundDriver
@@ -12,12 +18,8 @@ rgbasm -o main.o main.asm
 rgblink -o sound_driver.gb main.o
 rgbfix -v -p 0 sound_driver.gb
 ```
-<img src="https://raw.githubusercontent.com/emutyworks/emutyworks.github.io/master/Learning-GB-Programming/SoundDriver/convDMF2Hex-4.png">  
 
-[Total 25 bytes of data, Uses 23 bytes of WRAM]  
-
-<img src="https://raw.githubusercontent.com/emutyworks/emutyworks.github.io/master/Learning-GB-Programming/SoundDriver/convDMF2Hex-3.png">  
-
+<img src="https://raw.githubusercontent.com/emutyworks/emutyworks.github.io/master/Learning-GB-Programming/SoundDriver/convDMF2Hex-3.png"> 
 
 ## Specifications
 ```
@@ -29,17 +31,16 @@ I plan to develop a low-performance, lightweight sound driver.
 
 [WRAM usage]
 - Scales table: 144 bytes
-- Status: 3 bytes
-- Sound Data: 1 bytes for 1 note
+- Status: 2 bytes
 [HRAM usage]
-- Status: 1 byte
+- Status: 2 byte
 
 *This is the planned specification, it is subject to change.
 ```
 
 ## Change log
 ```
-- Cut WRAM usage in half! :D
+- RAM is no longer used when playing song data.
 - Generate sound data from DefleMask .DMF file. (Generated Envelope/Octave/Empty/Volume/Note)
 - Compressed Sound and Musical scale data table.
 ```
