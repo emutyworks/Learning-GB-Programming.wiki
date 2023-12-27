@@ -1,4 +1,6 @@
-Sound driver for Game Boy developed in Assembly language. (Generate sound data from DefleMask .DMF file)
+Sound driver for Game Boy developed in Assembly language. (Generate sound data from DefleMask .DMF file)  
+
+I plan to develop a low-performance, lightweight sound driver :D
 
 |Demo version ROM|||
 |---|---|---|
@@ -21,21 +23,10 @@ rgbfix -v -p 0 sound_driver.gb
 
 <img src="https://raw.githubusercontent.com/emutyworks/emutyworks.github.io/master/Learning-GB-Programming/SoundDriver/convDMF2Hex-3.png"> 
 
-## Specifications
+## Required resources
 ```
-I plan to develop a low-performance, lightweight sound driver.
-
-[Range that can be set for SoundDriver]
-- Number of scales: 72 scales
-- Scale range: C2-B7
-
-[WRAM usage]
-- Scales table: 144 bytes
-- Status: 2 bytes
-[HRAM usage]
-- Status: 2 byte
-
-*This is the planned specification, it is subject to change.
+WRAM: 146 bytes
+HRAM: 2 bytes
 ```
 
 ## Change log
