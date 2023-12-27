@@ -6,12 +6,26 @@ I plan to develop a low-performance, lightweight sound driver :D
 |---|---|---|
 |[sound_driver_v07.gbc](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/SoundDriver/rom/sound_driver_v07.gb)|RAM is no longer used when playing song data! :D|[Source](https://github.com/emutyworks/Learning-GB-Programming/tree/main/SoundDriver)|
 |[sound_driver_v06.gbc](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/SoundDriver/rom/sound_driver_v06.gb)|Cut WRAM usage in half. (Generated Envelope/Octave/Empty/Volume/Note) |[YouTube](https://www.youtube.com/watch?v=JzkwKMh2foY)|
+
+## Required resources
 ```
+WRAM: 146 bytes
+HRAM: 2 bytes
+
+- Generate sound_data_tbl.inc from test.dmf
 Ver 0.7 ROM 25 Bytes/No uses RAM < New! :D
 Ver 0.6 ROM 25 Bytes/RAM 23 bytes
 Ver 0.5 ROM 22 Bytes/RAM 96 bytes
 Ver 0.4 ROM 96 bytes
 ```
+
+## Change log
+```
+- RAM is no longer used when playing song data.
+- Generate sound data from DefleMask .DMF file. (Generated Envelope/Octave/Empty/Volume/Note)
+- Compressed Sound and Musical scale data table.
+```
+
 * Download this file.  
 [hardware.inc](https://raw.githubusercontent.com/gbdev/hardware.inc/master/hardware.inc) ([GitHub](https://github.com/gbdev/hardware.inc/blob/master/hardware.inc))  
 https://github.com/emutyworks/Learning-GB-Programming/tree/main/SoundDriver
@@ -22,19 +36,6 @@ rgbfix -v -p 0 sound_driver.gb
 ```
 
 <img src="https://raw.githubusercontent.com/emutyworks/emutyworks.github.io/master/Learning-GB-Programming/SoundDriver/convDMF2Hex-3.png"> 
-
-## Required resources
-```
-WRAM: 146 bytes
-HRAM: 2 bytes
-```
-
-## Change log
-```
-- RAM is no longer used when playing song data.
-- Generate sound data from DefleMask .DMF file. (Generated Envelope/Octave/Empty/Volume/Note)
-- Compressed Sound and Musical scale data table.
-```
 
 ## Generate Assembly code from DefleMask .DMF file
 https://github.com/emutyworks/Learning-GB-Programming/tree/main/SoundDriver/tools  
