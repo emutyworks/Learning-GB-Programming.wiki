@@ -2,9 +2,9 @@ Sound driver for Game Boy developed in Assembly language. (Generate sound data f
 
 I plan to develop a low-performance, lightweight sound driver :D
 
-|Demo version ROM|||
+|Demo version ROM||[Source](https://github.com/emutyworks/Learning-GB-Programming/tree/main/SoundDriver)|
 |---|---|---|
-|[sound_driver_v08.gbc](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/SoundDriver/rom/sound_driver_v08.gb)|Supports 2 channel playback! :D|[Source](https://github.com/emutyworks/Learning-GB-Programming/tree/main/SoundDriver) / [YouTube](https://www.youtube.com/watch?v=oXMNa5kWeqQ)|
+|[sound_driver_v08.gbc](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/SoundDriver/rom/sound_driver_v08.gb)|Supports 2 channel playback! :D|[YouTube](https://www.youtube.com/watch?v=oXMNa5kWeqQ)|
 |[sound_driver_v07.gbc](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/SoundDriver/rom/sound_driver_v07.gb)|RAM is no longer used when playing song data.||
 |[sound_driver_v06.gbc](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/SoundDriver/rom/sound_driver_v06.gb)|Cut WRAM usage in half. (Generated Envelope/Octave/Empty/Volume/Note) |[YouTube](https://www.youtube.com/watch?v=JzkwKMh2foY)|
 
