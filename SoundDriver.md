@@ -4,16 +4,17 @@ I plan to develop a low-performance, lightweight sound driver :D
 
 |Demo version ROM|||
 |---|---|---|
-|[sound_driver_v07.gbc](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/SoundDriver/rom/sound_driver_v07.gb)|RAM is no longer used when playing song data! :D|[Source](https://github.com/emutyworks/Learning-GB-Programming/tree/main/SoundDriver)|
+|[sound_driver_v08.gbc](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/SoundDriver/rom/sound_driver_v08.gb)|Supports 2 channel playback! :D|[Source](https://github.com/emutyworks/Learning-GB-Programming/tree/main/SoundDriver) / [YouTube](https://www.youtube.com/watch?v=oXMNa5kWeqQ)|
+|[sound_driver_v07.gbc](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/SoundDriver/rom/sound_driver_v07.gb)|RAM is no longer used when playing song data.||
 |[sound_driver_v06.gbc](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/SoundDriver/rom/sound_driver_v06.gb)|Cut WRAM usage in half. (Generated Envelope/Octave/Empty/Volume/Note) |[YouTube](https://www.youtube.com/watch?v=JzkwKMh2foY)|
 
 ## Required resources
 ```
-WRAM: 146 bytes
-HRAM: 2 bytes
+WRAM: 150 bytes
+HRAM: 4 bytes
 
 - Generate sound_data_tbl.inc from test.dmf
-Ver 0.7 ROM 25 Bytes/No uses RAM < New! :D
+Ver 0.7 ROM 25 Bytes/No uses RAM! :D
 Ver 0.6 ROM 25 Bytes/RAM 23 bytes
 Ver 0.5 ROM 22 Bytes/RAM 96 bytes
 Ver 0.4 ROM 96 bytes
@@ -21,8 +22,9 @@ Ver 0.4 ROM 96 bytes
 
 ## Change log
 ```
+- Supports 2 channel playback.
 - RAM is no longer used when playing song data.
-- Generate sound data from DefleMask .DMF file. (Generated Envelope/Octave/Empty/Volume/Note)
+- Generate sound data from DefleMask .DMF file. (Envelope/Octave/Empty/Volume/Note)
 - Compressed Sound and Musical scale data table.
 ```
 
