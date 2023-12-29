@@ -22,7 +22,7 @@ Ver 0.4 ROM 96 bytes
 
 ## Change log
 ```
-- Supports 2 channel playback.
+- Supported 2 channel playback.
 - RAM is no longer used when playing song data.
 - Generate sound data from DefleMask .DMF file. (Envelope/Octave/Empty/Volume/Note)
 - Compressed Sound and Musical scale data table.
