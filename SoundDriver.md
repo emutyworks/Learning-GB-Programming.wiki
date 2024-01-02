@@ -4,14 +4,15 @@ I plan to develop a low-performance, lightweight sound driver :D
 
 |Demo version ROM||[Source](https://github.com/emutyworks/Learning-GB-Programming/tree/main/SoundDriver)|
 |---|---|---|
-|[sound_driver_v09.gbc](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/SoundDriver/rom/sound_driver_v09.gb)|Supported Wave playback! :D|[YouTube](https://www.youtube.com/watch?v=6bClfX9R6P8)|
+|[sound_driver_v010.gbc](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/SoundDriver/rom/sound_driver_v010.gb)|Supported Noise playback! :D|[YouTube](https://www.youtube.com/watch?v=NEa2Kc9yskU)|
+|[sound_driver_v09.gbc](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/SoundDriver/rom/sound_driver_v09.gb)|Supported Wave playback.|[YouTube](https://www.youtube.com/watch?v=6bClfX9R6P8)|
 |[sound_driver_v08.gbc](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/SoundDriver/rom/sound_driver_v08.gb)|Supports 2 channel playback.|[YouTube](https://www.youtube.com/watch?v=oXMNa5kWeqQ)|
 |[sound_driver_v07.gbc](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/SoundDriver/rom/sound_driver_v07.gb)|RAM is no longer used when playing song data.||
 
 ## Required resources
 ```
-WRAM: 152 bytes
-HRAM: 6 bytes
+WRAM: 154 bytes
+HRAM: 8 bytes
 
 - Generate sound_data_tbl.inc from test.dmf
 Ver 0.7 ROM 25 Bytes/No uses RAM! :D
@@ -22,6 +23,7 @@ Ver 0.4 ROM 96 bytes
 
 ## Change log
 ```
+- Supported Noise playback.
 - Supported Wave playback.
 - Supported 2 channel playback.
 - RAM is no longer used when playing song data.
