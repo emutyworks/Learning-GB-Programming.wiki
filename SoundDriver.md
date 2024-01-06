@@ -1,6 +1,8 @@
 Sound driver for Game Boy developed in Assembly language. (Generate sound data from DefleMask .DMF file)  
-
 I plan to develop a low-performance, lightweight sound driver :D
+- Related project  
+[[SoundEditor]]  
+This is a tool to check the sound parameters to set in assembly code.  
 
 |Demo version ROM||[Source](https://github.com/emutyworks/Learning-GB-Programming/tree/main/SoundDriver)|
 |---|---|---|
