@@ -1,5 +1,9 @@
 This is a tool to check the sound parameters to set in assembly code.
 
+- Related project  
+[[SoundDriver]]  
+Sound driver for Game Boy developed in Assembly language. (Generate sound data from DefleMask .DMF file)  
+
 |Demo version ROM||
 |---|---|
 |[sound_editor_v01.gbc](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/SoundEditor/rom/sound_editor_v01.gbc)|[Source](https://github.com/emutyworks/Learning-GB-Programming/tree/main/SoundEditor)|
