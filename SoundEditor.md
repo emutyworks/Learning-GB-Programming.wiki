@@ -1,8 +1,8 @@
-Sound parameter editor for Game Boy Color.
+This is a tool to check the sound parameters to set in assembly code.
 
-|Demo version ROM||[Source](https://github.com/emutyworks/Learning-GB-Programming/tree/main/SoundEditor)|
-|---|---|---|
-|[sound_editor_v01.gbc](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/SoundEditor/rom/sound_editor_v01.gbc)||[YouTube]()|
+|Demo version ROM||
+|---|---|
+|[sound_editor_v01.gbc](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/SoundEditor/rom/sound_editor_v01.gbc)|[Source](https://github.com/emutyworks/Learning-GB-Programming/tree/main/SoundEditor)|
 
 * Download this file.  
 [hardware.inc](https://raw.githubusercontent.com/gbdev/hardware.inc/master/hardware.inc) ([GitHub](https://github.com/gbdev/hardware.inc/blob/master/hardware.inc))  
