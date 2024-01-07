@@ -12,6 +12,11 @@ Sound driver for Game Boy developed in Assembly language. (Generate sound data f
 [Ver 0.2]  
 <img src="https://raw.githubusercontent.com/emutyworks/emutyworks.github.io/master/Learning-GB-Programming/SoundEditor/v02.png"> 
 
+## Change log
+```
+- fixed bug and Supported display of register values.
+```
+
 * Download this file.  
 [hardware.inc](https://raw.githubusercontent.com/gbdev/hardware.inc/master/hardware.inc) ([GitHub](https://github.com/gbdev/hardware.inc/blob/master/hardware.inc))  
 https://github.com/emutyworks/Learning-GB-Programming/tree/main/SoundEditor
