@@ -14,7 +14,7 @@ Sound driver for Game Boy developed in Assembly language. (Generate sound data f
 [hardware.inc](https://raw.githubusercontent.com/gbdev/hardware.inc/master/hardware.inc) ([GitHub](https://github.com/gbdev/hardware.inc/blob/master/hardware.inc))  
 https://github.com/emutyworks/Learning-GB-Programming/tree/main/SoundEditor
 ```
-rgbasm -l -H -o main.o main.asm
+rgbasm -H -o main.o main.asm
 rgblink -t -o sound_editor.gbc main.o
 rgbfix -v -p 0 -C sound_editor.gbc
 ```
