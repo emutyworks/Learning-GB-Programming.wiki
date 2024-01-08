@@ -4,9 +4,9 @@ This is a tool to check the sound parameters to set in assembly code.
 [[SoundDriver]]  
 Sound driver for Game Boy developed in Assembly language. (Generate sound data from DefleMask .DMF file)  
 
-|Demo version ROM|||
+|Demo version ROM||[Source](https://github.com/emutyworks/Learning-GB-Programming/tree/main/SoundEditor)|
 |---|---|--|
-|[sound_editor_v03.gbc](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/SoundEditor/rom/sound_editor_v03.gbc)|Fixed bug and optimized the code! :D|[Source](https://github.com/emutyworks/Learning-GB-Programming/tree/main/SoundEditor)|
+|[sound_editor_v03.gbc](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/SoundEditor/rom/sound_editor_v03.gbc)|Fixed bug and optimized the code! :D||
 |[sound_editor_v01.gbc](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/SoundEditor/rom/sound_editor_v01.gbc)||[YouTube 1](https://www.youtube.com/watch?v=oU2cH8hfN6I) / [YouTube 2](https://www.youtube.com/watch?v=hMALvEXog3Y)|
 
 [Ver 0.3]  
