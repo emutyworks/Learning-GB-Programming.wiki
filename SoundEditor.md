@@ -6,15 +6,16 @@ Sound driver for Game Boy developed in Assembly language. (Generate sound data f
 
 |Demo version ROM|||
 |---|---|--|
-|[sound_editor_v02.gbc](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/SoundEditor/rom/sound_editor_v02.gbc)|Fixed bug and Supported display of register values! :D|[Source](https://github.com/emutyworks/Learning-GB-Programming/tree/main/SoundEditor)|
+|[sound_editor_v03.gbc](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/SoundEditor/rom/sound_editor_v03.gbc)|Fixed bug and optimized the code! :D|[Source](https://github.com/emutyworks/Learning-GB-Programming/tree/main/SoundEditor)|
 |[sound_editor_v01.gbc](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/SoundEditor/rom/sound_editor_v01.gbc)||[YouTube 1](https://www.youtube.com/watch?v=oU2cH8hfN6I) / [YouTube 2](https://www.youtube.com/watch?v=hMALvEXog3Y)|
 
-[Ver 0.2]  
-<img src="https://raw.githubusercontent.com/emutyworks/emutyworks.github.io/master/Learning-GB-Programming/SoundEditor/v02.png"> 
+[Ver 0.3]  
+<img src="https://raw.githubusercontent.com/emutyworks/emutyworks.github.io/master/Learning-GB-Programming/SoundEditor/v03.png"> 
 
 ## Change log
 ```
-- Fixed bug and Supported display of register values.
+- Fixed bug and optimized the code.
+- Fixed bug and supported display of register values.
 ```
 
 * Download this file.  
