@@ -65,6 +65,7 @@ Standard include file containing Game Boy hardware definitions for use in RGBDS 
 Game Boy Development community.
 * [Pan Docs](https://gbdev.io/pandocs/)  
 The single, most comprehensive technical reference to Game Boy available to the public. Corrected, updated and maintained by the community.
+https://problemkaputt.de/pandocs.htm
 * [The Cycle-Accurate Game Boy Docs](https://github.com/AntonioND/giibiiadvance/blob/master/docs/TCAGBD.pdf)  
 A precise documentation by AntonioND to make a cycle-accurate Game Boy emulator.
 * [OAM DMA tutorial](https://gbdev.gg8.se/wiki/articles/OAM_DMA_tutorial)
