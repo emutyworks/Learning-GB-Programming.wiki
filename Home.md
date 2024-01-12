@@ -1,9 +1,10 @@
 * [Twitter Moments](https://twitter.com/i/events/1466346217642754051)
 ->[Tweet](https://twitter.com/emutyworks/status/1603696734831525888) -> [X Highlights](https://twitter.com/emutyworks/highlights)
 - Related project  
+[[SoundEditor]]  
+This is a tool to check the sound parameters to set in assembly code.  
 [[SoundDriver]]  
-Sound driver for Game Boy developed in Assembly language.  
-(AnalysisDefleMaskData: Decompressed and display a .DMF file compressed with zlib.)  
+Sound driver for Game Boy developed in Assembly language. (Generate sound data from DefleMask .DMF file) 
 [[RunLengthEncodeDecode]]  
 Run-length encode binary data with php and decode it with assembly code.  
 [GBAddClockCyclesTool](https://github.com/emutyworks/GBAddClockCyclesTool/wiki)  
