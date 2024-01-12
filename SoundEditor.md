@@ -16,8 +16,7 @@ Sound driver for Game Boy developed in Assembly language. (Generate sound data f
 
 ## Change log
 ```
-- Fixed bug and optimized the code.
-- Fixed bug and supported display of register values.
+- Supported Channel 1 and Noise playback.
 ```
 
 * Download this file.  
