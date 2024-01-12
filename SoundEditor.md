@@ -6,13 +6,10 @@ Sound driver for Game Boy developed in Assembly language. (Generate sound data f
 
 |Demo version ROM||[Source](https://github.com/emutyworks/Learning-GB-Programming/tree/main/SoundEditor)|
 |---|---|--|
-|[sound_editor_v03.gbc](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/SoundEditor/rom/sound_editor_v03.gbc)|Fixed bug and optimized the code! :D|YouTube(Ver 0.1) [1](https://www.youtube.com/watch?v=oU2cH8hfN6I) / [2](https://www.youtube.com/watch?v=hMALvEXog3Y)|
+|[sound_editor_v04.gbc](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/SoundEditor/rom/sound_editor_v04.gbc)|Supported Channel 1 playback.! :D||
+|[sound_editor_v03.gbc](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/SoundEditor/rom/sound_editor_v03.gbc)|Fixed bug and optimized the code.|YouTube(Ver 0.1) [1](https://www.youtube.com/watch?v=oU2cH8hfN6I) / [2](https://www.youtube.com/watch?v=hMALvEXog3Y)|
 
-[Next version, comming soon! :D]  
-[![SoundEditor](https://img.youtube.com/vi/urCL07eMhkM/0.jpg)](https://www.youtube.com/watch?v=urCL07eMhkM)
-
-[Ver 0.3]  
-<img src="https://raw.githubusercontent.com/emutyworks/emutyworks.github.io/master/Learning-GB-Programming/SoundEditor/v03.png"> 
+[![SoundEditor](https://img.youtube.com/vi/58zMTkPwuP0/0.jpg)](https://www.youtube.com/watch?v=58zMTkPwuP0)
 
 ## Change log
 ```
