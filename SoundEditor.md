@@ -7,7 +7,7 @@ Sound driver for Game Boy developed in Assembly language. (Generate sound data f
 |Demo version ROM||[Source](https://github.com/emutyworks/Learning-GB-Programming/tree/main/SoundEditor)|
 |---|---|--|
 |[sound_editor_v05.gbc](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/SoundEditor/rom/sound_editor_v05.gbc)|Supported automatically increases or decreases octave according to notes! :D|[YouTube](https://www.youtube.com/watch?v=djBFK_59I_8)|
-|[sound_editor_v04.gbc](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/SoundEditor/rom/sound_editor_v04.gbc)|Supported Channel 1 playback.||
+|[sound_editor_v04.gbc](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/SoundEditor/rom/sound_editor_v04.gbc)|Supported Channel 1 playback.|[YouTube](https://www.youtube.com/watch?v=58zMTkPwuP0)|
 |[sound_editor_v03.gbc](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/SoundEditor/rom/sound_editor_v03.gbc)|Fixed bug and optimized the code.|YouTube(Ver 0.1) [1](https://www.youtube.com/watch?v=oU2cH8hfN6I) / [2](https://www.youtube.com/watch?v=hMALvEXog3Y)|
 
 [Ver 0.4]  
