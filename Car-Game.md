@@ -5,12 +5,12 @@ This is a Game Boy game currently developing in Assembly language.
 This is a tool to check the sound parameters to set in assembly code.  
 [[SoundDriver]]  
 Sound driver for Game Boy developed in Assembly language. (Generate sound data from DefleMask .DMF file)  
+[GBCMapEditor](https://github.com/emutyworks/GBCMapEditor/wiki)  
+Editor to Tile Maps for Game Boy Color.  
 [[RunLengthEncodeDecode]]  
 Run-length encode binary data with php and decode it with assembly code.  
 [GBAddClockCyclesTool](https://github.com/emutyworks/GBAddClockCyclesTool/wiki)  
 This tool to add clock cycles of CPU (LR35902) to Game Boy assembly code.  
-[GBCMapEditor](https://github.com/emutyworks/GBCMapEditor/wiki)  
-Editor to Tile Maps for Game Boy Color.
 
 ##
 [Change log]
