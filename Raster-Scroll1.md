@@ -12,7 +12,7 @@ https://github.com/emutyworks/Learning-GB-Programming/tree/main/raster_scroll1
 [tiles.bin](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/raster_scroll1/tiles.bin)  
 [map.bin](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/raster_scroll1/map.bin)  
 ```
-rgbasm -o main.o main.asm
+rgbasm -H -l -o main.o main.asm
 rgblink -o raster_scroll1.gb main.o
 rgbfix -v -p 0 raster_scroll1.gb
 ```
