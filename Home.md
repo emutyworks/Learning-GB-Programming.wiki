@@ -4,7 +4,7 @@
 [[SoundEditor]]  
 This is a tool to check the sound parameters to set in assembly code.  
 [[SoundDriver]]  
-Sound driver for Game Boy developed in Assembly language. (Generate sound data from DefleMask .DMF file) 
+Sound driver for Game Boy developed in Assembly language. (Generate sound data from DefleMask .DMF file)  
 [[RunLengthEncodeDecode]]  
 Run-length encode binary data with php and decode it with assembly code.  
 [GBAddClockCyclesTool](https://github.com/emutyworks/GBAddClockCyclesTool/wiki)  
