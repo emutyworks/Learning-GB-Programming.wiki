@@ -16,6 +16,7 @@ Sound driver for Game Boy developed in Assembly language. (Generate sound data f
 
 ## Change log
 ```
+- Supported edit wave data and playback.
 - Supported automatically increases or decreases octave according to notes.
 - Supported Channel 1 playback.
 - Supported Noise playback.
