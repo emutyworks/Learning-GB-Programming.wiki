@@ -14,9 +14,6 @@ Sound driver for Game Boy developed in Assembly language. (Generate sound data f
 *Change mode with SELECT button.  
 <img src="https://raw.githubusercontent.com/emutyworks/emutyworks.github.io/master/Learning-GB-Programming/SoundEditor/v06.png">
 
-[Ver 0.6]  
-[![SoundEditor](https://img.youtube.com/vi/uVSBKgDAgI8/0.jpg)](https://www.youtube.com/watch?v=uVSBKgDAgI8)
-
 ## Change log
 ```
 - Supported automatically increases or decreases octave according to notes.
