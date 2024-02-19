@@ -22,7 +22,7 @@ This is a Game Boy game currently developing in Assembly language. :D
 |[car_game_v044.gbc](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/car_game03/rom/car_game_v044.gbc)||[Source](https://github.com/emutyworks/Learning-GB-Programming/tree/main/car_game03) / [YouTube](https://www.youtube.com/watch?v=nawXbR_-l2Q)|
 
 [Ver 0.45-test02]  
-[![Learning Game Boy programming: Car Game](https://img.youtube.com/vi/wvCcWpy-0a8/0.jpg)](https://www.youtube.com/watch?v=wvCcWpy-0a8)
+[![Learning Game Boy programming: Car Game](https://img.youtube.com/vi/KihbLH6dYXg/0.jpg)](https://www.youtube.com/watch?v=KihbLH6dYXg)
 
 ## Learning GB/GBC Programming
 Learning Game Boy programming step by step. Let's start game programming with Assembly language. :D
