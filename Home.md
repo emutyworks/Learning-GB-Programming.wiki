@@ -105,4 +105,4 @@ Custom Deflemask .vgm based playback engine for the Nintendo Game Boy. Now the o
 * [HUGETracker](https://nickfa.ro/index.php/HUGETracker)  
 hUGETracker is a music tracker program for the original Game Boy, focused on ease of use, compact output, and embeddability in homebrew Game Boy games.  
 [fortISSimO](https://github.com/ISSOtm/fortISSimO)  
-A speed- and size-focused Game Boy music driver, intended for use with [hUGETracker](https://nickfa.ro/index.php/HUGETracker).
+A speed- and size-focused Game Boy music driver, intended for use with hUGETracker.
