@@ -93,6 +93,9 @@ Provides accurate emulation and includes powerful tools such as a profiler and s
 With the Gameboy Tile Designer ("GBTD"), you can draw tiles which you can incorporate in your own Gameboy productions.
 * [Gameboy Map Builder (GBMB)](http://www.devrs.com/gb/hmgd/gbmb.html)  
 With the Gameboy Map Builder ("GBMB"), you can make maps which you can incorporate in your own Gameboy productions.
+* [GameBoyColorPicker](https://github.com/xenophile127/GameBoyColorPicker)  
+A color picker that runs on Super Game Boy, Game Boy Color, and Game Boy Advance.  
+https://www.romhacking.net/homebrew/166/
 * [Aseprite](https://aseprite.org/)  
 Aseprite lets you create 2D animations for videogames. From sprites, to pixel-art, retro style graphics, and whatever you like about the 8-bit and 16-bit era.
 * [DefleMask](https://www.deflemask.com/)  
