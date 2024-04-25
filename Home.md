@@ -15,10 +15,6 @@ Editor to Tile Maps for Game Boy Color.
 ## Car Game
 This is a Game Boy game currently developing in Assembly language. :D  
 
-[Ver 0.45 Change log]
-- Added daytime and nighttime switching.
-- Added scene change between desert and city area.
-
 |Demo version ROM||
 |---|---|
 |[car_game_v046-test01.gbc](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/car_game03/rom/car_game_v046-test01.gbc)||
@@ -29,6 +25,9 @@ This is a Game Boy game currently developing in Assembly language. :D
 <img src="https://raw.githubusercontent.com/emutyworks/emutyworks.github.io/master/Learning-GB-Programming/car_game03/car_game_v046-test01.png">  
 
 [Ver 0.45]  
+- Added daytime and nighttime switching.
+- Added scene change between desert and city area.  
+
 [![Learning Game Boy programming: Car Game](https://img.youtube.com/vi/ZPh7mANdyM4/0.jpg)](https://www.youtube.com/watch?v=ZPh7mANdyM4)  
 
 ## Learning GB/GBC Programming
