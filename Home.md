@@ -17,18 +17,16 @@ This is a Game Boy game currently developing in Assembly language. :D
 
 |Demo version ROM|||
 |---|---|---|
+|[car_game_v046.gbc](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/car_game03/rom/car_game_v046.gbc)||[YouTube](https://www.youtube.com/watch?v=atH6pyrrEwA) / [Source](https://github.com/emutyworks/Learning-GB-Programming/tree/main/car_game03)|
 |[car_game_v046-test03.gbc](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/car_game03/rom/car_game_v046-test03.gbc)|Rival car acceleration change test.|[YouTube](https://www.youtube.com/watch?v=02CxDIgF6WA)|
 |[car_game_v046-test02.gbc](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/car_game03/rom/car_game_v046-test02.gbc)|Road width change test.|[Image](https://raw.githubusercontent.com/emutyworks/emutyworks.github.io/master/Learning-GB-Programming/car_game03/car_game_v046-test01.png)|
-|[car_game_v045.gbc](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/car_game03/rom/car_game_v045.gbc)||[YouTube](https://www.youtube.com/watch?v=ZPh7mANdyM4) / [Source](https://github.com/emutyworks/Learning-GB-Programming/tree/main/car_game03)|
 
-[Ver 0.46 test03]  
-[![Learning Game Boy programming: Car Game](https://img.youtube.com/vi/02CxDIgF6WA/0.jpg)](https://www.youtube.com/watch?v=02CxDIgF6WA)    
+[Ver 0.46]
+- Changed the acceleration of rival cars.
+- Adjusted road surface drawing.
+- Changed road width.
 
-[Ver 0.45]  
-- Added daytime and nighttime switching.
-- Added scene change between desert and city area.  
-
-[![Learning Game Boy programming: Car Game](https://img.youtube.com/vi/ZPh7mANdyM4/0.jpg)](https://www.youtube.com/watch?v=ZPh7mANdyM4)  
+[![Learning Game Boy programming: Car Game](https://img.youtube.com/vi/atH6pyrrEwA/0.jpg)](https://www.youtube.com/watch?v=atH6pyrrEwA)  
 
 ## Learning GB/GBC Programming
 Learning Game Boy programming step by step. Let's start game programming with Assembly language. :D
