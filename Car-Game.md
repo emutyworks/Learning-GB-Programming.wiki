@@ -18,7 +18,7 @@ This tool to add clock cycles of CPU (LR35902) to Game Boy assembly code.
 |[car_game_v047-test01.gbc](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/car_game03/rom/car_game_v047-test01.gbc)|Adjusted road surface drawing.|[YouTube](https://www.youtube.com/watch?v=jLoUsNYcYbQ)|
 |[car_game_v046.gbc](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/car_game03/rom/car_game_v046.gbc)||[YouTube](https://www.youtube.com/watch?v=atH6pyrrEwA) / [Source](https://github.com/emutyworks/Learning-GB-Programming/tree/main/car_game03)|
 
-[Ver 0.47-test01]  
+[← Ver 0.46 | Ver 0.47-test01 →]  
 [![Learning Game Boy programming: Car Game](https://img.youtube.com/vi/jLoUsNYcYbQ/0.jpg)](https://www.youtube.com/watch?v=jLoUsNYcYbQ)  
 
 [Ver 0.46]
