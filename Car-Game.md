@@ -15,9 +15,10 @@ This tool to add clock cycles of CPU (LR35902) to Game Boy assembly code.
 ##
 |Demo version ROM|||
 |---|---|---|
+|[car_game_v047-test01.gbc](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/car_game03/rom/car_game_v047-test01.gbc)|Adjusted road surface drawing.|[YouTube](https://www.youtube.com/watch?v=)|
 |[car_game_v046.gbc](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/car_game03/rom/car_game_v046.gbc)||[YouTube](https://www.youtube.com/watch?v=atH6pyrrEwA) / [Source](https://github.com/emutyworks/Learning-GB-Programming/tree/main/car_game03)|
-|[car_game_v046-test03.gbc](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/car_game03/rom/car_game_v046-test03.gbc)|Rival car acceleration change test.|[YouTube](https://www.youtube.com/watch?v=02CxDIgF6WA)|
-|[car_game_v046-test02.gbc](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/car_game03/rom/car_game_v046-test02.gbc)|Road width change test.|[Image](https://raw.githubusercontent.com/emutyworks/emutyworks.github.io/master/Learning-GB-Programming/car_game03/car_game_v046-test01.png)|
+
+[Ver 0.47-test01]
 
 [Ver 0.46]
 - Changed the acceleration of rival cars.
