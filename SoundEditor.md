@@ -22,6 +22,7 @@ Sound driver for Game Boy developed in Assembly language. (Generate sound data f
 - Supported Noise playback.
 ```
 
+## Programming
 * Download this file.  
 [hardware.inc](https://raw.githubusercontent.com/gbdev/hardware.inc/master/hardware.inc) ([GitHub](https://github.com/gbdev/hardware.inc/blob/master/hardware.inc))  
 https://github.com/emutyworks/Learning-GB-Programming/tree/main/SoundEditor
