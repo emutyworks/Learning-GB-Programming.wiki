@@ -1,3 +1,5 @@
+*The source code on this page assumes you are using rgbds v0.6.1. -> [[Installing Development Tool]]
+
 * [Tweet](https://twitter.com/emutyworks/status/1603696734831525888) -> [X Highlights](https://twitter.com/emutyworks/highlights)
 - Related project  
 [[SoundEditor]]  
