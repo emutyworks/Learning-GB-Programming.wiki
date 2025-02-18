@@ -7,6 +7,10 @@ This is a tool to check the sound parameters to set in assembly code.
 ## Changes from rgbds v0.6.1 to v0.9.1
 The code on this page assumed the use of rgbds [v0.6.1](https://github.com/gbdev/rgbds/releases/tag/v0.6.1). When using rgbds v0.9.1, please modify as follows.
 ```
+- Remove "-H" from options.
+rgbasm -H -o main.o main.asm
+-> rgbasm -o main.o main.asm
+
 - Add DEF to the EQU declaration.
 xxxxx EQU x
 -> DEF xxxxx EQU x
