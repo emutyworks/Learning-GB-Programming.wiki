@@ -1,7 +1,5 @@
 This is a Game Boy game currently developing in Assembly language.
 
-*The source code on this page assumes you are using [rgbds v0.6.1](https://github.com/emutyworks/Learning-GB-Programming/wiki/Installing-Development-Tool).  
-
 - Related project  
 [GBCMapEditor](https://github.com/emutyworks/GBCMapEditor/wiki)  
 Editor to Tile Maps for Game Boy Color.  
@@ -13,6 +11,18 @@ Sound driver for Game Boy developed in Assembly language. (Generate sound data f
 Run-length encode binary data with php and decode it with assembly code.  
 [GBAddClockCyclesTool](https://github.com/emutyworks/GBAddClockCyclesTool/wiki)  
 This tool to add clock cycles of CPU (LR35902) to Game Boy assembly code.  
+
+## Changes from rgbds v0.6.1 to v0.9.1
+The code on this page assumed the use of rgbds [v0.6.1](https://github.com/gbdev/rgbds/releases/tag/v0.6.1). When using rgbds v0.9.1, please modify as follows.
+```
+- Remove "-H" from options.
+rgbasm -H -o main.o main.asm
+-> rgbasm -o main.o main.asm
+
+- Add DEF to the EQU declaration.
+xxxxx EQU x
+-> DEF xxxxx EQU x
+```
 
 ##
 |Demo version ROM|||
@@ -35,7 +45,7 @@ This tool to add clock cycles of CPU (LR35902) to Game Boy assembly code.
 [hardware.inc](https://raw.githubusercontent.com/gbdev/hardware.inc/master/hardware.inc) ([GitHub](https://github.com/gbdev/hardware.inc/blob/master/hardware.inc))  
 https://github.com/emutyworks/Learning-GB-Programming/tree/main/car_game03  
 ```
-rgbasm -H -o main.o main.asm
+rgbasm -o main.o main.asm
 rgblink -t -o car_game03.gbc main.o
 rgbfix -v -p 0 -C car_game03.gbc
 ```
