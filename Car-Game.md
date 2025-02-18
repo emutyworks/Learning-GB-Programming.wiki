@@ -1,5 +1,7 @@
 This is a Game Boy game currently developing in Assembly language.
 
+*The source code on this page assumes you are using [rgbds v0.6.1](https://github.com/emutyworks/Learning-GB-Programming/wiki/Installing-Development-Tool).  
+
 - Related project  
 [GBCMapEditor](https://github.com/emutyworks/GBCMapEditor/wiki)  
 Editor to Tile Maps for Game Boy Color.  
