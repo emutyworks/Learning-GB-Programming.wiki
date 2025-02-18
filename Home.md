@@ -1,5 +1,3 @@
-*The source code on this page assumes you are using [rgbds v0.6.1](https://github.com/emutyworks/Learning-GB-Programming/wiki/Installing-Development-Tool).  
-
 * [Tweet](https://twitter.com/emutyworks/status/1603696734831525888) -> [X Highlights](https://twitter.com/emutyworks/highlights)
 - Related project  
 [[SoundEditor]]  
@@ -12,6 +10,18 @@ Run-length encode binary data with php and decode it with assembly code.
 This tool to add clock cycles of CPU (LR35902) to Game Boy assembly code.  
 [GBCMapEditor](https://github.com/emutyworks/GBCMapEditor/wiki)  
 Editor to Tile Maps for Game Boy Color.
+
+## Changes from rgbds v0.6.1 to v0.9.1
+The code on this page was written with the assumption that you would be using rgbds [v0.6.1](https://github.com/gbdev/rgbds/releases/tag/v0.6.1). If you are using rgbds v0.9.1, please modify it as follows.
+```
+- Remove "-H" from options.
+rgbasm -H -o main.o main.asm
+-> rgbasm -o main.o main.asm
+
+- Add DEF to the EQU declaration.
+xxxxx EQU x
+-> DEF xxxxx EQU x
+```
 
 ## Car Game
 This is a Game Boy game currently developing in Assembly language. :D  
