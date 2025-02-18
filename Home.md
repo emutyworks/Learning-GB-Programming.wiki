@@ -12,7 +12,7 @@ This tool to add clock cycles of CPU (LR35902) to Game Boy assembly code.
 Editor to Tile Maps for Game Boy Color.
 
 ## Changes from rgbds v0.6.1 to v0.9.1
-The code on this page was written with the assumption that you would be using rgbds [v0.6.1](https://github.com/gbdev/rgbds/releases/tag/v0.6.1). If you are using rgbds v0.9.1, please modify it as follows.
+The code on this page assumed the use of rgbds [v0.6.1](https://github.com/gbdev/rgbds/releases/tag/v0.6.1). When using rgbds v0.9.1, please modify as follows.
 ```
 - Remove "-H" from options.
 rgbasm -H -o main.o main.asm
