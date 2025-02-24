@@ -1,4 +1,6 @@
-This is a Game Boy game currently developing in Assembly language.
+I'm planning to develop a new car game for Game Boy in Assembly! :D  
+
+[![Learning Game Boy programming: Car Game](https://img.youtube.com/vi/XOi9MOP--XA/0.jpg)](https://www.youtube.com/watch?v=XOi9MOP--XA)  
 
 - Related project  
 [GBCMapEditor](https://github.com/emutyworks/GBCMapEditor/wiki)  
@@ -12,6 +14,7 @@ Run-length encode binary data with php and decode it with assembly code.
 [GBAddClockCyclesTool](https://github.com/emutyworks/GBAddClockCyclesTool/wiki)  
 This tool to add clock cycles of CPU (LR35902) to Game Boy assembly code.  
 
+# Archive
 ## Changes from rgbds v0.6.1 to v0.9.1
 The code on this page assumed the use of rgbds [v0.6.1](https://github.com/gbdev/rgbds/releases/tag/v0.6.1). When using rgbds v0.9.1, please modify as follows.
 ```
@@ -50,7 +53,6 @@ rgblink -t -o car_game03.gbc main.o
 rgbfix -v -p 0 -C car_game03.gbc
 ```
 
-# Archive
 |Demo version ROM|Notes||
 |---|---|---|
 |[car_game_v031.gbc](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/car_game02/rom/car_game_v031.gbc)|Sprite and BG priority test 2! :D||
