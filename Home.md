@@ -1,4 +1,11 @@
+## Car Game
+I'm planning to develop a new car game for Game Boy in Assembly! :D  
+
+[![Learning Game Boy programming: Car Game](https://img.youtube.com/vi/XOi9MOP--XA/0.jpg)](https://www.youtube.com/watch?v=XOi9MOP--XA)  
+***
+
 * [Tweet](https://twitter.com/emutyworks/status/1603696734831525888) -> [X Highlights](https://twitter.com/emutyworks/highlights)
+
 - Related project  
 [[SoundEditor]]  
 This is a tool to check the sound parameters to set in assembly code.  
@@ -22,24 +29,6 @@ rgbasm -H -o main.o main.asm
 xxxxx EQU x
 -> DEF xxxxx EQU x
 ```
-
-## Car Game
-This is a Game Boy game currently developing in Assembly language. :D  
-
-|Demo version ROM|||
-|---|---|---|
-|[car_game_v047-test01.gbc](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/car_game03/rom/car_game_v047-test01.gbc)|Adjusted road surface drawing.|[YouTube](https://www.youtube.com/watch?v=jLoUsNYcYbQ)|
-|[car_game_v046.gbc](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/car_game03/rom/car_game_v046.gbc)||[YouTube](https://www.youtube.com/watch?v=atH6pyrrEwA) / [Source](https://github.com/emutyworks/Learning-GB-Programming/tree/main/car_game03)|
-
-[← Ver 0.46 | Ver 0.47-test01 →]  
-[![Learning Game Boy programming: Car Game](https://img.youtube.com/vi/jLoUsNYcYbQ/0.jpg)](https://www.youtube.com/watch?v=jLoUsNYcYbQ)  
-
-[Ver 0.46]
-- Changed the acceleration of rival cars.
-- Adjusted road surface drawing.
-- Changed road width.
-
-[![Learning Game Boy programming: Car Game](https://img.youtube.com/vi/atH6pyrrEwA/0.jpg)](https://www.youtube.com/watch?v=atH6pyrrEwA)  
 
 ## Learning GB/GBC Programming
 Learning Game Boy programming step by step. Let's start game programming with Assembly language. :D
