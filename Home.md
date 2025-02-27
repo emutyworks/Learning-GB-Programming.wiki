@@ -1,6 +1,6 @@
 I'm planning to develop a new car game for Game Boy in Assembly! :D  
-
-[![Learning Game Boy programming: Car Game](https://img.youtube.com/vi/hsXGmKQerMA/0.jpg)](https://www.youtube.com/watch?v=hsXGmKQerMA)  
+<- New Version | Old Version ->   
+[![Learning Game Boy programming: Car Game](https://img.youtube.com/vi/YcuG8a2J4jk/0.jpg)](https://www.youtube.com/watch?v=YcuG8a2J4jk)  
 ***
 
 * [Tweet](https://twitter.com/emutyworks/status/1603696734831525888) -> [X Highlights](https://twitter.com/emutyworks/highlights)
