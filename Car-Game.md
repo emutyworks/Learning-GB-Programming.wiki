@@ -1,6 +1,6 @@
 I'm planning to develop a new car game for Game Boy in Assembly! :D  
-
-[![Learning Game Boy programming: Car Game](https://img.youtube.com/vi/hsXGmKQerMA/0.jpg)](https://www.youtube.com/watch?v=hsXGmKQerMA)  
+<- New Version | Old Version ->   
+[![Learning Game Boy programming: Car Game](https://img.youtube.com/vi/YcuG8a2J4jk/0.jpg)](https://www.youtube.com/watch?v=YcuG8a2J4jk)  
 
 - Related project  
 [GBCMapEditor](https://github.com/emutyworks/GBCMapEditor/wiki)  
