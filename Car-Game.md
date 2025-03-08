@@ -4,7 +4,7 @@ I'm planning to develop a new car game for Game Boy in Assembly! :D
 |---|---|---|
 |[car_game04_v01.gbc](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/car_game04/rom/car_game04_v01.gbc)|Added car_game04 first version! :D|[Source](https://github.com/emutyworks/Learning-GB-Programming/tree/main/car_game04)|
 
-[![Learning Game Boy programming: Car Game](https://img.youtube.com/vi/D3ZFIRcQkJw/0.jpg)](https://www.youtube.com/watch?v=D3ZFIRcQkJw)  
+[![Learning Game Boy programming: Car Game](https://img.youtube.com/vi/NPvQhWdVhNQ/0.jpg)](https://www.youtube.com/watch?v=NPvQhWdVhNQ)  
 
 ## Programming
 * Download this file.  
