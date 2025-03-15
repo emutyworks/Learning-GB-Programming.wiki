@@ -2,7 +2,7 @@ I'm planning to develop a new car game for Game Boy in Assembly! :D
 
 |Demo version ROM|||
 |---|---|---|
-|[car_game04_v02.gbc](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/car_game04/rom/car_game04_v02.gbc)|Rival car drawing test (Slow version) :D |[Source](https://github.com/emutyworks/Learning-GB-Programming/tree/main/car_game04)|
+|[car_game04_v02.gbc](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/car_game04/rom/car_game04_v02.gbc)|Rival car drawing test (Slow version)|[Source](https://github.com/emutyworks/Learning-GB-Programming/tree/main/car_game04)|
 |[car_game04_v01.gbc](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/car_game04/rom/car_game04_v01.gbc)|Added car_game04 first version.|[YouTube](https://www.youtube.com/watch?v=NPvQhWdVhNQ)|
 
 [Ver 0.1]  
