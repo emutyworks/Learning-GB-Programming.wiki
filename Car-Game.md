@@ -6,7 +6,7 @@ I'm planning to develop a new car game for Game Boy in Assembly! :D
 |[car_game04_v03.gbc](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/car_game04/rom/car_game04_v03.gbc)|Shake screen left and right test.|[Source](https://github.com/emutyworks/Learning-GB-Programming/tree/main/car_game04)|
 |[car_game04_v02.gbc](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/car_game04/rom/car_game04_v02.gbc)|Rival car drawing test (Slow version)|[YouTube](https://www.youtube.com/watch?v=7foqqqEDL3A)|
 
-[Ver 0.4 test]  
+[Ver 0.4 test01]  
 [![Learning Game Boy programming: Car Game](https://img.youtube.com/vi/QsrhTuGlWZU/0.jpg)](https://www.youtube.com/watch?v=QsrhTuGlWZU)  
 
 [Ver 0.3]  
