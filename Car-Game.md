@@ -6,8 +6,8 @@ I'm planning to develop a new car game for Game Boy in Assembly! :D
 |[car_game04_v06.gbc](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/car_game04/rom/car_game04_v06.gbc)|Multiple scrolling and finish line test.|[Source](https://github.com/emutyworks/Learning-GB-Programming/tree/main/car_game04)|
 |[car_game04_v05.gbc](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/car_game04/rom/car_game04_v05.gbc)|Background scrolling test.|[YouTube](https://www.youtube.com/watch?v=BQpwlOPR-Cg)|
 
-[<- Ver 0.6 | Ver 0.7-test01 ->]  
-<a href="https://pbs.twimg.com/media/Gwxf3CkbcAAqOAL?format=png&name=4096x4096"><img src="https://pbs.twimg.com/media/Gwxf3CkbcAAqOAL?format=png&name=4096x4096" height="400"></a>  
+[Ver 0.7 test 02]  
+[![Learning Game Boy programming: Car Game](https://img.youtube.com/vi/Z6ZHtBr8IZw/0.jpg)](https://www.youtube.com/watch?v=Z6ZHtBr8IZw)  
 
 [Ver 0.6]  
 [![Learning Game Boy programming: Car Game](https://img.youtube.com/vi/Pg2YaHSO1X8/0.jpg)](https://www.youtube.com/watch?v=Pg2YaHSO1X8)  
