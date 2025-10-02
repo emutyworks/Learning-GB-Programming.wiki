@@ -2,14 +2,11 @@ I'm planning to develop a new car game for Game Boy in Assembly! :D
 
 |Demo version ROM|||
 |---|---|---|
-|[car_game04_v07-test02.gbc](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/car_game04/rom/car_game04_v07-test02.gbc)|Changed road and car design.||
+|[car_game04_v07-test02.gbc](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/car_game04/rom/car_game04_v07-test02.gbc)|Changed road and car design.|[YouTube](https://www.youtube.com/watch?v=Z6ZHtBr8IZw)|
 |[car_game04_v06.gbc](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/car_game04/rom/car_game04_v06.gbc)|Multiple scrolling and finish line test.|[Source](https://github.com/emutyworks/Learning-GB-Programming/tree/main/car_game04) / [YouTube](https://www.youtube.com/watch?v=Pg2YaHSO1X8)|
 
-[Ver 0.7 Curve Drawing Test 3 (Slow drawing)]  
-[![Learning Game Boy programming: Car Game](https://img.youtube.com/vi/JxWcH1OlIOs/0.jpg)](https://www.youtube.com/watch?v=JxWcH1OlIOs)  
-
-[Ver 0.7 test 02]  
-[![Learning Game Boy programming: Car Game](https://img.youtube.com/vi/Z6ZHtBr8IZw/0.jpg)](https://www.youtube.com/watch?v=Z6ZHtBr8IZw)  )  
+[Ver 0.7 Curve Drawing Test 4]  
+[![Learning Game Boy programming: Car Game](https://img.youtube.com/vi/upZv9Q2NA2M/sddefault.jpg)](https://www.youtube.com/watch?v=upZv9Q2NA2M)   
 
 ***
 
@@ -49,7 +46,7 @@ Learning Game Boy programming step by step. Let's start game programming with As
 |[[Move Speed Control]]|[download](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/move_speed_control/move_speed_control.gb)|
 |[[Rotation of the object 3]] (GBC)|[download](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/rotation_object3/rotation_object3.gbc)|
 
-[![Learning Game Boy programming: move_speed_control](https://img.youtube.com/vi/X5ma4r0QYR4/0.jpg)](https://www.youtube.com/watch?v=X5ma4r0QYR4)
+[![Learning Game Boy programming: move_speed_control](https://img.youtube.com/vi/X5ma4r0QYR4/sddefault.jpg)](https://www.youtube.com/watch?v=X5ma4r0QYR4)
 
 1. [[Installing Development Tool]]
 2. [[Move Sprite]]
