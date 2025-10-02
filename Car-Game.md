@@ -48,14 +48,14 @@ xxxxx EQU x
 |[car_game_v046.gbc](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/car_game03/rom/car_game_v046.gbc)||[YouTube](https://www.youtube.com/watch?v=atH6pyrrEwA) / [Source](https://github.com/emutyworks/Learning-GB-Programming/tree/main/car_game03)|
 
 [← Ver 0.46 | Ver 0.47-test01 →]  
-[![Learning Game Boy programming: Car Game](https://img.youtube.com/vi/jLoUsNYcYbQ/0.jpg)](https://www.youtube.com/watch?v=jLoUsNYcYbQ)  
+[![Learning Game Boy programming: Car Game](https://img.youtube.com/vi/jLoUsNYcYbQ/sddefault.jpg)](https://www.youtube.com/watch?v=jLoUsNYcYbQ)  
 
 [Ver 0.46]
 - Changed the acceleration of rival cars.
 - Adjusted road surface drawing.
 - Changed road width.
 
-[![Learning Game Boy programming: Car Game](https://img.youtube.com/vi/atH6pyrrEwA/0.jpg)](https://www.youtube.com/watch?v=atH6pyrrEwA)  
+[![Learning Game Boy programming: Car Game](https://img.youtube.com/vi/atH6pyrrEwA/sddefault.jpg)](https://www.youtube.com/watch?v=atH6pyrrEwA)  
 
 ## Programming
 * Download this file.  
@@ -73,7 +73,7 @@ rgbfix -v -p 0 -C car_game03.gbc
 |[car_game_v029.gbc](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/car_game02/rom/car_game_v029.gbc)|Collision detection test 2.|[YouTube](https://www.youtube.com/watch?v=0ahXaAyaYtg)|
 |[car_game_v028.gbc](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/car_game02/rom/car_game_v028.gbc)|Collision detection test.|[YouTube](https://www.youtube.com/watch?v=nRyN0mVTkmk)|
 
-[![Learning Game Boy programming: Car Game](https://img.youtube.com/vi/w3MzMFB90wY/0.jpg)](https://www.youtube.com/watch?v=w3MzMFB90wY)
+[![Learning Game Boy programming: Car Game](https://img.youtube.com/vi/w3MzMFB90wY/sddefault.jpg)](https://www.youtube.com/watch?v=w3MzMFB90wY)
 
 ## Programming
 * Download this file.  
@@ -90,7 +90,7 @@ rgbfix -v -p 0 -C car_game02.gbc
 |[car_game_v020.gbc](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/car_game01/rom/car_game_v020.gbc)|Collision detection test3, improved drawing process! :D||
 |[car_game_v019.gbc](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/car_game01/rom/car_game_v019.gbc)|Collision detection test2, Add enemy car.|[YouTube](https://www.youtube.com/watch?v=W31UBJJxOTk)|
 
-[![Learning Game Boy programming: Car Game](https://img.youtube.com/vi/niJlt-AJZ54/0.jpg)](https://www.youtube.com/watch?v=niJlt-AJZ54)
+[![Learning Game Boy programming: Car Game](https://img.youtube.com/vi/niJlt-AJZ54/sddefault.jpg)](https://www.youtube.com/watch?v=niJlt-AJZ54)
 
 ## Programming
 * Download this file.  
@@ -123,7 +123,7 @@ Compressed road data: Total 10 bytes per row *Compressed road data into quarters
 |[car_game_v011.gbc](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/car_game/rom/car_game_v011.gbc)|Collision detection processing test! :D||
 |[car_game_v010.gbc](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/car_game/rom/car_game_v010.gbc)|Updated Sound Driver, Scroll synchronization test for multiple sprites.|[YouTube](https://www.youtube.com/watch?v=ZdQyZTt1Hr8)|
 
-[![Learning Game Boy programming: Car Game](https://img.youtube.com/vi/xDAO1SjnJyc/0.jpg)](https://www.youtube.com/watch?v=xDAO1SjnJyc)
+[![Learning Game Boy programming: Car Game](https://img.youtube.com/vi/xDAO1SjnJyc/sddefault.jpg)](https://www.youtube.com/watch?v=xDAO1SjnJyc)
 
 ## Programming
 * Download this file.  
