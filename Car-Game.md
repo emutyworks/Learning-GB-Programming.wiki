@@ -10,7 +10,6 @@ I'm planning to develop a new car game for Game Boy in Assembly! :D
 
 ## Programming
 * Download this file.  
-[hardware.inc](https://raw.githubusercontent.com/gbdev/hardware.inc/master/hardware.inc) ([GitHub](https://github.com/gbdev/hardware.inc/blob/master/hardware.inc))  
 https://github.com/emutyworks/Learning-GB-Programming/tree/main/car_game04  
 ```
 ./a.sh main car_game04
