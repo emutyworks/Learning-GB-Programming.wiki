@@ -29,6 +29,9 @@ This tool to add clock cycles of CPU (LR35902) to Game Boy assembly code.
 # Archive
 ## Changes from rgbds v0.6.1 to v0.9.1
 The code on this page assumed the use of rgbds [v0.6.1](https://github.com/gbdev/rgbds/releases/tag/v0.6.1). When using rgbds v0.9.1, please modify as follows.
+
+*Please use this older version when assembling the source for this page. -> [hardware.inc](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/refs/heads/main/car_game04/hardware.inc)
+
 ```
 - Remove "-H" from options.
 rgbasm -H -o main.o main.asm
