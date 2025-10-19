@@ -71,7 +71,8 @@ Register the color of GBTD to BGB.
 
 * Programming Base File  
 [hardware.inc](https://github.com/gbdev/hardware.inc)  
-Standard include file containing Game Boy hardware definitions for use in RGBDS projects.
+Standard include file containing Game Boy hardware definitions for use in RGBDS projects.  
+*Please use this older version when assembling the source for this page. -> [hardware.inc](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/refs/heads/main/car_game04/hardware.inc)
 
 ***
 
