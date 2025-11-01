@@ -17,7 +17,6 @@ xxxxx EQU x
 
 ## Reference
 * [Run-length encoding](https://en.wikipedia.org/wiki/Run-length_encoding)
-* [PackBits](https://en.wikipedia.org/wiki/PackBits)
 
 ## Change log
 ```
