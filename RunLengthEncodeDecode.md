@@ -1,20 +1,5 @@
 Run-length encode binary data with php and decode it with assembly code.
 
-## Changes from rgbds v0.6.1 to v0.9.1
-The code on this page assumed the use of rgbds [v0.6.1](https://github.com/gbdev/rgbds/releases/tag/v0.6.1). When using rgbds v0.9.1, please modify as follows.
-
-*Please use this older version when assembling the source for this page. -> [hardware.inc](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/refs/heads/main/car_game04/hardware.inc)
-
-```
-- Remove "-H" from options.
-rgbasm -H -o main.o main.asm
--> rgbasm -o main.o main.asm
-
-- Add DEF to the EQU declaration.
-xxxxx EQU x
--> DEF xxxxx EQU x
-```
-
 ## Reference
 * [Run-length encoding](https://en.wikipedia.org/wiki/Run-length_encoding)
 
@@ -42,4 +27,4 @@ php RunLengthEncoder.php bg_tile0_1024.bin bg_tile0_compress.bin
 <img src="https://raw.githubusercontent.com/emutyworks/emutyworks.github.io/master/Learning-GB-Programming/RunLengthEncodeDecode/encoding-2.png"> 
 
 ## Run-length decoding
-https://github.com/emutyworks/Learning-GB-Programming/tree/main/RunLengthEncodeDecode/main.asm#L89C10-L89C10
+https://github.com/emutyworks/Learning-GB-Programming/blob/e01f69f1c64f4392751877e280cd8b9480abc68f/RunLengthEncodeDecode/main.asm#L116
