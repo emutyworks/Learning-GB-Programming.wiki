@@ -2,14 +2,12 @@ I'm planning to develop a new car game for Game Boy in Assembly! :D
 
 |Demo version ROM|||
 |---|---|---|
-|[car_game04_v08-test01.gbc](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/car_game04/rom/car_game04_v08-test01.gbc)|Smooth left and right movement.||
-|[car_game04_v07.gbc](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/car_game04/rom/car_game04_v07.gbc)|Smooth curve drawing test.|[Source](https://github.com/emutyworks/Learning-GB-Programming/tree/main/car_game04)|
+|[car_game04_v08-test02.gbc](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/car_game04/rom/car_game04_v08-test02.gbc)|||
+|[car_game04_v08-test01.gbc](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/car_game04/rom/car_game04_v08-test01.gbc)|Smooth left and right movement.|[YouTube](https://www.youtube.com/watch?v=piUmw7PzXHo)|
+|[car_game04_v07.gbc](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/car_game04/rom/car_game04_v07.gbc)|Smooth curve drawing test.|[Source](https://github.com/emutyworks/Learning-GB-Programming/tree/main/car_game04) / [YouTube](https://www.youtube.com/watch?v=VO3be1o5pLc)|
 
 [Ver 0.8-test01]  
 [![Learning Game Boy programming: Car Game](https://img.youtube.com/vi/piUmw7PzXHo/sddefault.jpg)](https://www.youtube.com/watch?v=piUmw7PzXHo)  
-
-[Ver 0.7]  
-[![Learning Game Boy programming: Car Game](https://img.youtube.com/vi/VO3be1o5pLc/sddefault.jpg)](https://www.youtube.com/watch?v=VO3be1o5pLc)  
 
 ## Programming
 * Download this file.  
