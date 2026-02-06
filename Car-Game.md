@@ -7,10 +7,11 @@ I'm planning to develop a new car game for Game Boy in Assembly! :D
 |[car_game04_v07.gbc](https://raw.githubusercontent.com/emutyworks/Learning-GB-Programming/main/car_game04/rom/car_game04_v07.gbc)|Smooth curve drawing test.|[Source](https://github.com/emutyworks/Learning-GB-Programming/tree/main/car_game04) / [YouTube](https://www.youtube.com/watch?v=VO3be1o5pLc)|
 
 [Ver 0.8-test04]  
+Smooth acceleration and 1-pixel horizontal screen panning test.  
 [![Learning Game Boy programming: Car Game](https://img.youtube.com/vi/gCPEUsMrsQI/sddefault.jpg)](https://www.youtube.com/watch?v=gCPEUsMrsQI)  
 
 [Ver 0.8-test03]  
-*Generating data using Bresenham's algorithm at game startup. Smooth 1-pixel horizontal screen panning.   
+Generating data using Bresenham's algorithm at game startup. Smooth 1-pixel horizontal screen panning.   
 [![Learning Game Boy programming: Car Game](https://img.youtube.com/vi/bfiLc3nEqO8/sddefault.jpg)](https://www.youtube.com/watch?v=bfiLc3nEqO8)  
 
 ## Programming
