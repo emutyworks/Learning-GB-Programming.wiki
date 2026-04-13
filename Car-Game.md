@@ -20,8 +20,7 @@ https://github.com/emutyworks/Learning-GB-Programming/tree/main/car_game04
 ```
 ./a.sh main car_game04
 ```
-*This was created using RGBDS v0.9.1.  
-https://github.com/gbdev/rgbds/releases/v0.9.1
+*This was created using RGBDS v0.9.1. https://github.com/gbdev/rgbds/releases/v0.9.1
 
 ## Related project
 [GBCMapEditor](https://github.com/emutyworks/GBCMapEditor/wiki)  
