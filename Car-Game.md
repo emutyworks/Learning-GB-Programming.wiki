@@ -15,11 +15,13 @@ Generating data using Bresenham's algorithm at game startup. Smooth 1-pixel hori
 [![Learning Game Boy programming: Car Game](https://img.youtube.com/vi/bfiLc3nEqO8/sddefault.jpg)](https://www.youtube.com/watch?v=bfiLc3nEqO8)  
 
 ## Programming
-* Download this file.  
+Download this file.  
 https://github.com/emutyworks/Learning-GB-Programming/tree/main/car_game04  
 ```
 ./a.sh main car_game04
 ```
+*This was created using RGBDS v0.9.1.  
+https://github.com/gbdev/rgbds/releases/v0.9.1
 
 ## Related project
 [GBCMapEditor](https://github.com/emutyworks/GBCMapEditor/wiki)  
